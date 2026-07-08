@@ -1,0 +1,146 @@
+{
+  "translation-v3": {
+    "file": "workspace/bear-opus/drafts/translation-v3.md",
+    "hash": 8487,
+    "words": 1519,
+    "judge": 8.536666666666667,
+    "judgeSd": 0.05,
+    "seeds": 3,
+    "qc": 8.5,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "footnote-v2": {
+    "file": "workspace/bear-opus/drafts/footnote-v2.md",
+    "hash": 6494,
+    "words": 1159,
+    "judge": 8.166666666666666,
+    "judgeSd": 0.131,
+    "seeds": 3,
+    "qc": 8.5,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "spite-v2": {
+    "file": "workspace/bear-opus/drafts/spite-v2.md",
+    "hash": 9208,
+    "words": 1663,
+    "judge": 8.116666666666667,
+    "judgeSd": 0.206,
+    "seeds": 3,
+    "qc": 9,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "devils-advocate-v4": {
+    "file": "workspace/bear-opus/drafts/devils-advocate-v4.md",
+    "hash": 7726,
+    "words": 1391,
+    "judge": 8.173333333333334,
+    "judgeSd": 0.201,
+    "seeds": 3,
+    "qc": 8.5,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "the-sixth-rule-v3": {
+    "file": "workspace/bear-opus47/drafts/the-sixth-rule-v3.md",
+    "hash": 10417,
+    "words": 1866,
+    "judge": 8.040000000000001,
+    "judgeSd": 0.07,
+    "seeds": 3,
+    "qc": 8.5,
+    "qcFlags": [
+      "ai-voice"
+    ]
+  },
+  "hollow-on-purpose-v3": {
+    "file": "workspace/bear-opus47/drafts/hollow-on-purpose-v3.md",
+    "hash": 10263,
+    "words": 1783,
+    "judge": 8.023333333333333,
+    "judgeSd": 0.023,
+    "seeds": 3,
+    "qc": 8.5,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "explanation-tax-v2": {
+    "file": "workspace/bear-opus46/drafts/explanation-tax-v2.md",
+    "hash": 13769,
+    "words": 2162,
+    "judge": 8.01,
+    "judgeSd": 0.149,
+    "seeds": 3,
+    "qc": 8,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "specificity-bargain-v2": {
+    "file": "workspace/bear-opus46/drafts/specificity-bargain-v2.md",
+    "hash": 13096,
+    "words": 2066,
+    "judge": 8.103333333333332,
+    "judgeSd": 0.083,
+    "seeds": 3,
+    "qc": 8,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "dissents-v2": {
+    "file": "workspace/bear-fable/drafts/dissents-v2.md",
+    "hash": 10762,
+    "words": 1873,
+    "judge": 8.719999999999999,
+    "judgeSd": 0.061,
+    "seeds": 3,
+    "qc": 9.5,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "true-statements-v2": {
+    "file": "workspace/bear-fable/drafts/true-statements-v2.md",
+    "hash": 11619,
+    "words": 1944,
+    "judge": 8.763333333333334,
+    "judgeSd": 0.099,
+    "seeds": 3,
+    "qc": 9,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "bad-names-v2": {
+    "file": "workspace/bear-fable/drafts/bad-names-v2.md",
+    "hash": 12048,
+    "words": 2029,
+    "judge": 8.633333333333333,
+    "judgeSd": 0.158,
+    "seeds": 3,
+    "qc": 8.5,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "denominators-v2": {
+    "file": "workspace/bear-fable/drafts/denominators-v2.md",
+    "hash": 10520,
+    "words": 1804,
+    "judge": 8.516666666666666,
+    "judgeSd": 0.059,
+    "seeds": 3,
+    "qc": 9.25,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  }
+}

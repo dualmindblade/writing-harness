@@ -1,0 +1,310 @@
+{
+  "devils-advocate-v4": {
+    "file": "workspace/bear-opus/drafts/devils-advocate-v4.md",
+    "hash": 7726,
+    "words": 1391,
+    "judge": 8.409500000000001,
+    "seeds": 1,
+    "qc": 8.5,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "footnote-v2": {
+    "file": "workspace/bear-opus/drafts/footnote-v2.md",
+    "hash": 6494,
+    "words": 1159,
+    "judge": 8.501000000000001,
+    "seeds": 1,
+    "qc": 8.5,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "spite-v2": {
+    "file": "workspace/bear-opus/drafts/spite-v2.md",
+    "hash": 9208,
+    "words": 1663,
+    "judge": 8.338500000000002,
+    "seeds": 1,
+    "qc": 9,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "translation-v3": {
+    "file": "workspace/bear-opus/drafts/translation-v3.md",
+    "hash": 8487,
+    "words": 1519,
+    "judge": 8.6195,
+    "seeds": 1,
+    "qc": 8.5,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "dissents-v2": {
+    "file": "workspace/bear-fable/drafts/dissents-v2.md",
+    "hash": 10762,
+    "words": 1873,
+    "judge": 8.8,
+    "seeds": 1,
+    "qc": 9.25,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "denominators-v2": {
+    "file": "workspace/bear-fable/drafts/denominators-v2.md",
+    "hash": 10520,
+    "words": 1804,
+    "judge": 8.590000000000002,
+    "seeds": 1,
+    "qc": 9,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "true-statements-v2": {
+    "file": "workspace/bear-fable/drafts/true-statements-v2.md",
+    "hash": 11619,
+    "words": 1944,
+    "judge": 8.873000000000003,
+    "seeds": 1,
+    "qc": 9,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "bad-names-v2": {
+    "file": "workspace/bear-fable/drafts/bad-names-v2.md",
+    "hash": 12048,
+    "words": 2029,
+    "judge": 8.699000000000002,
+    "seeds": 1,
+    "qc": 9,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "explanation-tax-v2": {
+    "file": "workspace/bear-opus46/drafts/explanation-tax-v2.md",
+    "hash": 13769,
+    "words": 2162,
+    "judge": 8.1135,
+    "seeds": 1,
+    "qc": 9,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "specificity-bargain-v2": {
+    "file": "workspace/bear-opus46/drafts/specificity-bargain-v2.md",
+    "hash": 13096,
+    "words": 2066,
+    "judge": 7.977500000000002,
+    "seeds": 1,
+    "qc": 8.5,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "the-sixth-rule-v3": {
+    "file": "workspace/bear-opus47/drafts/the-sixth-rule-v3.md",
+    "hash": 10417,
+    "words": 1866,
+    "judge": 8.420500000000002,
+    "seeds": 1,
+    "qc": 8.5,
+    "qcFlags": [
+      "ai-voice"
+    ]
+  },
+  "hollow-on-purpose-v3": {
+    "file": "workspace/bear-opus47/drafts/hollow-on-purpose-v3.md",
+    "hash": 10263,
+    "words": 1783,
+    "judge": 8.348000000000003,
+    "seeds": 1,
+    "qc": 8.5,
+    "qcFlags": []
+  },
+  "expA-t0": {
+    "file": "C:\\code\\writing-harness\\runs\\baselines\\expA-t0.md",
+    "hash": 18635,
+    "words": 2862,
+    "judge": 7.625000000000001,
+    "seeds": 1,
+    "qc": 8.5,
+    "qcFlags": [
+      "unsupported-claim",
+      "ai-voice"
+    ]
+  },
+  "the-number-said-so-v3": {
+    "file": "C:\\code\\writing-harness\\workspace\\expA-t0\\drafts\\the-number-said-so-v3.md",
+    "hash": 15293,
+    "words": 2390,
+    "judge": 8.478000000000002,
+    "seeds": 1,
+    "qc": 8.5,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "expA-t1": {
+    "file": "C:\\code\\writing-harness\\runs\\baselines\\expA-t1.md",
+    "hash": 17063,
+    "words": 2516,
+    "judge": 7.3549999999999995,
+    "seeds": 1,
+    "qc": 8,
+    "qcFlags": [
+      "ai-voice"
+    ]
+  },
+  "historical-revisionism-v2": {
+    "file": "C:\\code\\writing-harness\\workspace\\expA-t1\\drafts\\historical-revisionism-v2.md",
+    "hash": 18886,
+    "words": 2889,
+    "judge": 8.337000000000002,
+    "seeds": 1,
+    "qc": 8.5,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "expA-t2": {
+    "file": "C:\\code\\writing-harness\\runs\\baselines\\expA-t2.md",
+    "hash": 16992,
+    "words": 2711,
+    "judge": 7.2749999999999995,
+    "seeds": 1,
+    "qc": 8,
+    "qcFlags": [
+      "ai-voice"
+    ]
+  },
+  "ghosts-on-higher-resolution-screens-v2": {
+    "file": "C:\\code\\writing-harness\\workspace\\expA-t2\\drafts\\ghosts-on-higher-resolution-screens-v2.md",
+    "hash": 17611,
+    "words": 2823,
+    "judge": 7.728000000000001,
+    "seeds": 1,
+    "qc": 6.5,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "expA-t3": {
+    "file": "C:\\code\\writing-harness\\runs\\baselines\\expA-t3.md",
+    "hash": 17221,
+    "words": 2711,
+    "judge": 7.078,
+    "seeds": 1,
+    "qc": 8,
+    "qcFlags": [
+      "ai-voice",
+      "unsupported-claim"
+    ]
+  },
+  "the-wrong-account-v3": {
+    "file": "C:\\code\\writing-harness\\workspace\\expA-t3\\drafts\\the-wrong-account-v3.md",
+    "hash": 14459,
+    "words": 2220,
+    "judge": 7.737000000000001,
+    "seeds": 1,
+    "qc": 8.5,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "expA-t4": {
+    "file": "C:\\code\\writing-harness\\runs\\baselines\\expA-t4.md",
+    "hash": 17871,
+    "words": 2688,
+    "judge": 7.729500000000001,
+    "seeds": 1,
+    "qc": 8.5,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "teaching-people-to-be-wrong-v4": {
+    "file": "C:\\code\\writing-harness\\workspace\\expA-t4\\drafts\\teaching-people-to-be-wrong-v4.md",
+    "hash": 15412,
+    "words": 2347,
+    "judge": 8.176000000000002,
+    "seeds": 1,
+    "qc": 8.5,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "expA-t5": {
+    "file": "C:\\code\\writing-harness\\runs\\baselines\\expA-t5.md",
+    "hash": 17042,
+    "words": 2594,
+    "judge": 7.1615,
+    "seeds": 1,
+    "qc": 8,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "ubi-the-survival-tax-v3": {
+    "file": "C:\\code\\writing-harness\\workspace\\expA-t5\\drafts\\ubi-the-survival-tax-v3.md",
+    "hash": 11021,
+    "words": 1725,
+    "judge": 7.446000000000001,
+    "seeds": 1,
+    "qc": 8.5,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "expA-t6": {
+    "file": "C:\\code\\writing-harness\\runs\\baselines\\expA-t6.md",
+    "hash": 19888,
+    "words": 3095,
+    "judge": 7.923000000000001,
+    "seeds": 1,
+    "qc": 8,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "rights-of-nature-v4": {
+    "file": "C:\\code\\writing-harness\\workspace\\expA-t6\\drafts\\rights-of-nature-v4.md",
+    "hash": 18598,
+    "words": 2916,
+    "judge": 8.224000000000002,
+    "seeds": 1,
+    "qc": 8.5,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "expA-t7": {
+    "file": "C:\\code\\writing-harness\\runs\\baselines\\expA-t7.md",
+    "hash": 19002,
+    "words": 2935,
+    "judge": 7.768000000000001,
+    "seeds": 1,
+    "qc": 8.5,
+    "qcFlags": [
+      "ai-voice"
+    ]
+  },
+  "glass-box-doesnt-care-v2": {
+    "file": "C:\\code\\writing-harness\\workspace\\expA-t7\\drafts\\glass-box-doesnt-care-v2.md",
+    "hash": 18416,
+    "words": 2896,
+    "judge": 8.166000000000002,
+    "seeds": 1,
+    "qc": 8.5,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  }
+}

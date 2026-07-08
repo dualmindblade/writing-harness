@@ -1,0 +1,935 @@
+{
+  "opts": {
+    "project": "expA-t6",
+    "draft": "drafts/rights-of-nature-v4.md",
+    "rounds": 2,
+    "writerModel": "claude-sonnet-4-6",
+    "judgeProfile": "cheap"
+  },
+  "history": [
+    {
+      "round": 0,
+      "draftPath": "drafts/rights-of-nature-v4.md",
+      "judge": {
+        "perModel": {
+          "claude-haiku-4-5": {
+            "mean": 8.1,
+            "scores": [
+              8.5,
+              7.5,
+              8.5,
+              8,
+              8.5,
+              8.5,
+              8,
+              8,
+              8,
+              7.5
+            ],
+            "weight": 0.7
+          },
+          "gpt-5.4-mini": {
+            "mean": 8.21,
+            "scores": [
+              8.5,
+              9,
+              8.7,
+              8.5,
+              8,
+              7.5,
+              8.5,
+              7.5,
+              8.4,
+              7.5
+            ],
+            "weight": 0.15
+          },
+          "gemini-3.5-flash": {
+            "mean": 8.4,
+            "scores": [
+              9,
+              8,
+              8,
+              9,
+              8,
+              8,
+              9,
+              9,
+              9,
+              7
+            ],
+            "weight": 0.15
+          }
+        },
+        "ensembleMean": 8.161499999999998,
+        "pairings": [
+          {
+            "rivalId": "what-is-this-rock",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8.5,
+            "rivalScore": 6.5
+          },
+          {
+            "rivalId": "own-hollow",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 7.5,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "illegible-benefits",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8.5,
+            "rivalScore": 7.5
+          },
+          {
+            "rivalId": "your-review-school",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8,
+            "rivalScore": 7
+          },
+          {
+            "rivalId": "own-denominators",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8.5,
+            "rivalScore": 7.5
+          },
+          {
+            "rivalId": "machine-consider",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8.5,
+            "rivalScore": 8.2
+          },
+          {
+            "rivalId": "mars-delusion",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8,
+            "rivalScore": 6
+          },
+          {
+            "rivalId": "your-review-project-xanadu-the-internet",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "taiwan-chips",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8,
+            "rivalScore": 6
+          },
+          {
+            "rivalId": "your-review-my-fathers-instant-mashed",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 7.5,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "what-is-this-rock",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8.5,
+            "rivalScore": 7.5
+          },
+          {
+            "rivalId": "own-hollow",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 9,
+            "rivalScore": 8
+          },
+          {
+            "rivalId": "illegible-benefits",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8.7,
+            "rivalScore": 7.4
+          },
+          {
+            "rivalId": "your-review-school",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8.5,
+            "rivalScore": 7.5
+          },
+          {
+            "rivalId": "own-denominators",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8,
+            "rivalScore": 7
+          },
+          {
+            "rivalId": "machine-consider",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 7.5,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "mars-delusion",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8.5,
+            "rivalScore": 7.5
+          },
+          {
+            "rivalId": "your-review-project-xanadu-the-internet",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 7.5,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "taiwan-chips",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8.4,
+            "rivalScore": 6.7
+          },
+          {
+            "rivalId": "your-review-my-fathers-instant-mashed",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 7.5,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "what-is-this-rock",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 9,
+            "rivalScore": 5
+          },
+          {
+            "rivalId": "own-hollow",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 8,
+            "rivalScore": 9
+          },
+          {
+            "rivalId": "illegible-benefits",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 8,
+            "rivalScore": 9
+          },
+          {
+            "rivalId": "your-review-school",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 9,
+            "rivalScore": 8
+          },
+          {
+            "rivalId": "own-denominators",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 8,
+            "rivalScore": 9
+          },
+          {
+            "rivalId": "machine-consider",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 8,
+            "rivalScore": 9
+          },
+          {
+            "rivalId": "mars-delusion",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 9,
+            "rivalScore": 8
+          },
+          {
+            "rivalId": "your-review-project-xanadu-the-internet",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 9,
+            "rivalScore": 8
+          },
+          {
+            "rivalId": "taiwan-chips",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 9,
+            "rivalScore": 7
+          },
+          {
+            "rivalId": "your-review-my-fathers-instant-mashed",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 7,
+            "rivalScore": 9
+          }
+        ],
+        "k": 10,
+        "poolIds": [
+          "what-is-this-rock",
+          "own-hollow",
+          "illegible-benefits",
+          "your-review-school",
+          "own-denominators",
+          "machine-consider",
+          "mars-delusion",
+          "your-review-project-xanadu-the-internet",
+          "taiwan-chips",
+          "your-review-my-fathers-instant-mashed"
+        ]
+      },
+      "qc": {
+        "openai": {
+          "thesis": 8,
+          "originality": 7,
+          "argument": 8,
+          "prose": 8,
+          "structure": 8,
+          "overall": 8,
+          "flags": [
+            "unsupported-claim"
+          ],
+          "comment": "The biggest gap between this and excellence is evidentiary discipline: several key quantitative and evaluative claims (“roughly 540 initiatives globally,” “large majority look like Ecuador,” “no measurable enforcement effect,” “working as designed”) are rhetorically powerful but not substantiated with citations, definitions, or operational criteria. Tightening this—by briefly naming the dataset or survey, clarifying what counts as an “initiative,” specifying what “measurable” means (court wins? injunctions enforced? pollution reductions?), and adding one or two compact counterexamples where personhood plausibly did change outcomes—would convert an already strong, nuanced argument into one that feels unassailably authoritative rather than merely well-informed."
+        },
+        "gemini": null,
+        "mean": 8,
+        "flags": [
+          "unsupported-claim"
+        ]
+      },
+      "driftWarning": false
+    },
+    {
+      "round": 1,
+      "draftPath": "drafts/rights-of-nature-v4.md",
+      "judge": {
+        "perModel": {
+          "claude-haiku-4-5": {
+            "mean": 8,
+            "scores": [
+              8.5,
+              7.5,
+              8,
+              8.5,
+              8,
+              8,
+              8,
+              8,
+              8,
+              7.5
+            ],
+            "weight": 0.7
+          },
+          "gpt-5.4-mini": {
+            "mean": 8.01,
+            "scores": [
+              8.5,
+              7.9,
+              8.6,
+              7.8,
+              8.3,
+              8,
+              8,
+              7.5,
+              8,
+              7.5
+            ],
+            "weight": 0.15
+          },
+          "gemini-3.5-flash": {
+            "mean": 8.6,
+            "scores": [
+              9,
+              8,
+              9,
+              9,
+              8,
+              8,
+              9,
+              9,
+              9,
+              8
+            ],
+            "weight": 0.15
+          }
+        },
+        "ensembleMean": 8.0915,
+        "pairings": [
+          {
+            "rivalId": "what-is-this-rock",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8.5,
+            "rivalScore": 6.5
+          },
+          {
+            "rivalId": "own-hollow",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 7.5,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "illegible-benefits",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8,
+            "rivalScore": 7
+          },
+          {
+            "rivalId": "your-review-school",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8.5,
+            "rivalScore": 7.5
+          },
+          {
+            "rivalId": "own-denominators",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8,
+            "rivalScore": 7.5
+          },
+          {
+            "rivalId": "machine-consider",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "mars-delusion",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8,
+            "rivalScore": 6
+          },
+          {
+            "rivalId": "your-review-project-xanadu-the-internet",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "taiwan-chips",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8,
+            "rivalScore": 6
+          },
+          {
+            "rivalId": "your-review-my-fathers-instant-mashed",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 7.5,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "what-is-this-rock",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8.5,
+            "rivalScore": 7.5
+          },
+          {
+            "rivalId": "own-hollow",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 7.9,
+            "rivalScore": 8.6
+          },
+          {
+            "rivalId": "illegible-benefits",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8.6,
+            "rivalScore": 6.4
+          },
+          {
+            "rivalId": "your-review-school",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 7.8,
+            "rivalScore": 8.2
+          },
+          {
+            "rivalId": "own-denominators",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8.3,
+            "rivalScore": 8
+          },
+          {
+            "rivalId": "machine-consider",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "mars-delusion",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8,
+            "rivalScore": 7
+          },
+          {
+            "rivalId": "your-review-project-xanadu-the-internet",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 7.5,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "taiwan-chips",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8,
+            "rivalScore": 6
+          },
+          {
+            "rivalId": "your-review-my-fathers-instant-mashed",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 7.5,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "what-is-this-rock",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 9,
+            "rivalScore": 6.5
+          },
+          {
+            "rivalId": "own-hollow",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 8,
+            "rivalScore": 9
+          },
+          {
+            "rivalId": "illegible-benefits",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 9,
+            "rivalScore": 8
+          },
+          {
+            "rivalId": "your-review-school",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 9,
+            "rivalScore": 8
+          },
+          {
+            "rivalId": "own-denominators",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 8,
+            "rivalScore": 9
+          },
+          {
+            "rivalId": "machine-consider",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 8,
+            "rivalScore": 9
+          },
+          {
+            "rivalId": "mars-delusion",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 9,
+            "rivalScore": 8
+          },
+          {
+            "rivalId": "your-review-project-xanadu-the-internet",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 9,
+            "rivalScore": 8
+          },
+          {
+            "rivalId": "taiwan-chips",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 9,
+            "rivalScore": 7
+          },
+          {
+            "rivalId": "your-review-my-fathers-instant-mashed",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 8,
+            "rivalScore": 9
+          }
+        ],
+        "k": 10,
+        "poolIds": [
+          "what-is-this-rock",
+          "own-hollow",
+          "illegible-benefits",
+          "your-review-school",
+          "own-denominators",
+          "machine-consider",
+          "mars-delusion",
+          "your-review-project-xanadu-the-internet",
+          "taiwan-chips",
+          "your-review-my-fathers-instant-mashed"
+        ]
+      },
+      "qc": {
+        "openai": {
+          "thesis": 8,
+          "originality": 7,
+          "argument": 8,
+          "prose": 8,
+          "structure": 8,
+          "overall": 8,
+          "flags": [
+            "unsupported-claim"
+          ],
+          "comment": "The essay’s biggest step from very good to excellent is to tighten its evidentiary footing for the central empirical claim—that rights-of-nature “sorts cleanly” by legislative design/political will and that most other implementations have produced “no measurable enforcement effect.” Right now, several punchy generalizations (“roughly 540 initiatives,” “large majority look like Ecuador,” “pattern repeats” across multiple countries, “sorts cleanly”) read like synthesized conclusions without enough concrete sourcing, metrics, or counterexamples handled in detail. You don’t need to turn it into an academic paper, but adding a small number of well-chosen data points (e.g., what counts as enforcement success; a couple of quantified outcomes; one serious counter-case where judicial recognition did bite, or where legislation still failed) would convert the essay’s strongest insight—personhood as standing + institutional design, not metaphysics—into something harder to dismiss as an elegant story."
+        },
+        "gemini": {
+          "thesis": 9,
+          "originality": 8,
+          "argument": 9,
+          "prose": 9,
+          "structure": 9,
+          "overall": 9,
+          "flags": [],
+          "comment": "This is a genuinely excellent essay that is clear, well-structured, and persuasive. Its central claim—that the utility of 'rights of nature' is an empirical design question, not a philosophical one—is a significant and clarifying contribution to the debate. To elevate it further, the essay could engage more deeply with the strongest counterargument it raises: the structural critique from the left. While it acknowledges the Mar Menor case is an outlier and that most initiatives fail, it could wrestle more with the possibility that even this 'best-case' model is ultimately insufficient against the forces of a global political economy geared toward extraction, potentially making it a more sophisticated form of symbolic victory rather than a true alternative."
+        },
+        "mean": 8.5,
+        "flags": [
+          "unsupported-claim"
+        ]
+      },
+      "driftWarning": false
+    },
+    {
+      "round": 2,
+      "draftPath": "drafts/rights-of-nature-v4.md",
+      "judge": {
+        "perModel": {
+          "claude-haiku-4-5": {
+            "mean": 8.15,
+            "scores": [
+              8.5,
+              7.5,
+              8.5,
+              8,
+              8.5,
+              8,
+              8.5,
+              8,
+              8.5,
+              7.5
+            ],
+            "weight": 0.7
+          },
+          "gpt-5.4-mini": {
+            "mean": 8.18,
+            "scores": [
+              8,
+              8,
+              8.3,
+              9,
+              8,
+              8,
+              8.5,
+              8,
+              8.5,
+              7.5
+            ],
+            "weight": 0.15
+          },
+          "gemini-3.5-flash": {
+            "mean": 8.5,
+            "scores": [
+              9,
+              8,
+              8,
+              9,
+              8,
+              8,
+              9,
+              9,
+              9,
+              8
+            ],
+            "weight": 0.15
+          }
+        },
+        "ensembleMean": 8.207,
+        "pairings": [
+          {
+            "rivalId": "what-is-this-rock",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8.5,
+            "rivalScore": 7
+          },
+          {
+            "rivalId": "own-hollow",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 7.5,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "illegible-benefits",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8.5,
+            "rivalScore": 7.5
+          },
+          {
+            "rivalId": "your-review-school",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8,
+            "rivalScore": 7.5
+          },
+          {
+            "rivalId": "own-denominators",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8.5,
+            "rivalScore": 7
+          },
+          {
+            "rivalId": "machine-consider",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "mars-delusion",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8.5,
+            "rivalScore": 6.5
+          },
+          {
+            "rivalId": "your-review-project-xanadu-the-internet",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8,
+            "rivalScore": 7.5
+          },
+          {
+            "rivalId": "taiwan-chips",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8.5,
+            "rivalScore": 6.5
+          },
+          {
+            "rivalId": "your-review-my-fathers-instant-mashed",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 7.5,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "what-is-this-rock",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8,
+            "rivalScore": 6
+          },
+          {
+            "rivalId": "own-hollow",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8,
+            "rivalScore": 9
+          },
+          {
+            "rivalId": "illegible-benefits",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8.3,
+            "rivalScore": 6.4
+          },
+          {
+            "rivalId": "your-review-school",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 9,
+            "rivalScore": 8
+          },
+          {
+            "rivalId": "own-denominators",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8,
+            "rivalScore": 7.5
+          },
+          {
+            "rivalId": "machine-consider",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "mars-delusion",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8.5,
+            "rivalScore": 7.5
+          },
+          {
+            "rivalId": "your-review-project-xanadu-the-internet",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "taiwan-chips",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8.5,
+            "rivalScore": 6.5
+          },
+          {
+            "rivalId": "your-review-my-fathers-instant-mashed",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 7.5,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "what-is-this-rock",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 9,
+            "rivalScore": 6
+          },
+          {
+            "rivalId": "own-hollow",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 8,
+            "rivalScore": 9
+          },
+          {
+            "rivalId": "illegible-benefits",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 8,
+            "rivalScore": 9
+          },
+          {
+            "rivalId": "your-review-school",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 9,
+            "rivalScore": 8
+          },
+          {
+            "rivalId": "own-denominators",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 8,
+            "rivalScore": 9
+          },
+          {
+            "rivalId": "machine-consider",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 8,
+            "rivalScore": 9
+          },
+          {
+            "rivalId": "mars-delusion",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 9,
+            "rivalScore": 8
+          },
+          {
+            "rivalId": "your-review-project-xanadu-the-internet",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 9,
+            "rivalScore": 8
+          },
+          {
+            "rivalId": "taiwan-chips",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 9,
+            "rivalScore": 8
+          },
+          {
+            "rivalId": "your-review-my-fathers-instant-mashed",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 8,
+            "rivalScore": 9
+          }
+        ],
+        "k": 10,
+        "poolIds": [
+          "what-is-this-rock",
+          "own-hollow",
+          "illegible-benefits",
+          "your-review-school",
+          "own-denominators",
+          "machine-consider",
+          "mars-delusion",
+          "your-review-project-xanadu-the-internet",
+          "taiwan-chips",
+          "your-review-my-fathers-instant-mashed"
+        ]
+      },
+      "qc": {
+        "openai": {
+          "thesis": 8,
+          "originality": 7,
+          "argument": 8,
+          "prose": 8,
+          "structure": 8,
+          "overall": 8,
+          "flags": [
+            "unsupported-claim"
+          ],
+          "comment": "What keeps this from excellence is that several pivotal empirical claims are asserted with high confidence but without enough evidentiary scaffolding to carry the essay’s weight—especially the broad quantitative/causal generalizations (e.g., “roughly 540 initiatives,” “large majority symbolic,” “no measurable enforcement effect,” “pattern repeats,” “Mar Menor broke the pattern”). The core argument is strong and plausibly true, but it’s currently doing too much work on summary judgments. Add a light but decisive spine of sourcing-by-description: a few concrete comparative metrics (cases filed, injunctions granted, penalties collected), named examples beyond the headline jurisdictions, and a clearer taxonomy of “worked” vs “symbolic.” That would turn this from an incisive, persuasive synthesis into a reference-grade argument that can’t be dismissed as impressionistic despite its sophistication."
+        },
+        "gemini": {
+          "thesis": 9,
+          "originality": 8,
+          "argument": 9,
+          "prose": 10,
+          "structure": 9,
+          "overall": 9,
+          "flags": [],
+          "comment": "This is an outstanding essay that combines vivid storytelling, sharp analysis, and elegant prose to make a powerful case. Its central achievement is to shift the debate on rights-of-nature from abstract philosophy to concrete legal and political design. To reach the next level of excellence, it could grapple more directly with the causal relationship it establishes. The essay concludes forcefully that political will must be the 'engine' that precedes the legal 'vehicle,' presenting this as a 'design specification.' While the evidence provided strongly supports this model, the argument would be even more robust if it considered whether the arrow could ever point the other way—could a well-designed legal framework, by creating new possibilities for action, actually help catalyze and focus a latent political will that has not yet mobilized on its own?"
+        },
+        "mean": 8.5,
+        "flags": [
+          "unsupported-claim"
+        ]
+      },
+      "driftWarning": true
+    }
+  ]
+}

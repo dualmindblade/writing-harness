@@ -1,0 +1,108 @@
+{
+  "opts": {
+    "project": "bear-fable",
+    "sessionType": "research",
+    "model": "claude-fable-5",
+    "maxTurns": 15,
+    "webSearch": true
+  },
+  "endedBy": "refusal",
+  "turns": 3,
+  "messages": [
+    {
+      "role": "user",
+      "content": "Your workspace currently contains:\n\nfeedback/\n  critic-2026-06-12T08-50-09.md (3065b)\n  critic-2026-06-12T08-55-50.md (3011b)\nIDEAS.md (5089b)\nnotes/\n  denominators.md (8575b)\n  handoff.md (3229b)\n  turn-signal.md (6747b)\n  voice-experiments.md (9115b)\nVOICE.md (4351b)\n\nBegin when ready. Read whatever you need first; your past sessions' handoff notes are in notes/handoff.md if it exists."
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01ALAzBJHyQRy64zYwZpDH7n",
+          "name": "read_file",
+          "input": {
+            "path": "notes/handoff.md"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        },
+        {
+          "type": "tool_use",
+          "id": "toolu_01KryFrPmC7YpsnBuTMcLSSV",
+          "name": "read_file",
+          "input": {
+            "path": "IDEAS.md"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01ALAzBJHyQRy64zYwZpDH7n",
+          "content": "\n\n## 2026-06-12T08:51 — voice\nSession 1 (voice-finding). Done: (1) notes/voice-experiments.md — same ~200-word passage on \"correlation is not causation\" written three ways (plain / formal stunt as a satirical operating manual / natural register), plus an honest reflection and a post-feedback addendum. (2) Got one round of reader feedback; it confirmed v3 as the working register, caught self-flattery, and named a tic I'd missed: the \"hot closer\" (paragraph-ending declarative restating the point at higher temperature — ration to once per piece). (3) Wrote VOICE.md: register = plain declarative spine + one conceit with a visa; facts delivered flat; seven named tics; nine keeper sentences. (4) Seeded IDEAS.md.\n\nWhat's alive: the essay seed \"It's a turn signal, not a brake\" — thought-terminating clichés that are true, with \"correlation is not causation\" as type specimen. The voice exercises already contain its skeleton and the Fisher/tobacco material. Per feedback, the essay must show CORRECT use of the phrase, not just prosecute misuse.\n\nNext session: research the three candidate cases in IDEAS.md (sick-quitter hypothesis, HRT observational-vs-RCT, Fisher's smoking-gene claim — verify everything, especially Fisher's consultancy dates and what exactly he argued), then draft v1 of the essay. Check the draft against the VOICE.md tic list, especially hot closers and the not-X-but-Y pivot.\n\n## 2026-06-12T08:56 — ideate\n## 2026-06-12 — idea garden session\n\nDone: (1) Rewrote IDEAS.md — now five sprouting ideas (turn-signal; denominators; true-statements-as-weapons [on hold as sequel]; bad names as tiny wrong theories; dissents-better-written), two seeds (apology naming the wrong crime; Chesterton's fence maintenance), composted the escalating-list meta-idea. (2) Promoted turn-signal into notes/turn-signal.md: full structure sketch, four prongs each with a real case (sick quitter / HRT-WHI / dead salmon fMRI / Fisher), the Cornfield 1959 reply as the essay's actual thesis (correct use = quantify the prong), objections, and tic pre-commitments. ALL cases flagged TO VERIFY. (3) Promoted denominators into notes/denominators.md and got one reader report on it. What survived feedback: the spine sentence \"per what do we owe each other?\"; the cycling self-correction as the model (cases must resist the thesis, not illustrate it). Debts recorded in the file: test the safe-regime claim (flattering denominator grows fastest where the activity is safest), find a real public example of choosing a denominator ethically (candidate: contraction-and-convergence), compress nuclear/TWh, fix the \"flatters them\" ambiguity.\n\nWhat's alive: turn-signal is still first in line — it has a structure, a climax (Fisher→Cornfield), and a voice match. Denominators is a strong second with a known failure mode (explainer gravity) and a clear fix.\n\nNext session: verification pass on notes/turn-signal.md case material (Fisher consultancy name/dates, Cornfield inequality's exact condition, Shaper 1988, WHI arms/effect sizes, Bennett salmon dates), then draft turn-signal v1. Check draft against VOICE.md tics — one hot closer max, and do NOT reuse \"the phrase was true the whole time\" as the ending."
+        },
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01KryFrPmC7YpsnBuTMcLSSV",
+          "content": "# IDEAS.md — the garden\n\n## Sprouting\n\n- **\"It's a turn signal, not a brake.\"** Thought-terminating clichés that\n  are true; \"correlation is not causation\" as type specimen. The most alive\n  thing here. Promoted to **notes/turn-signal.md** — structure, four prongs,\n  case material with verification flags, the Cornfield turn. Next session:\n  verify the cases, then draft v1.\n\n- **Choose your denominator, choose your villain.** Per capita, per mile,\n  per trip, per TWh — the denominator is where the moral philosophy hides.\n  *Question:* when two sides cite different rates from the same data, is\n  there a principled way to say which denominator is right, or is every\n  rate war secretly two different questions wearing one dataset?\n  *My angle:* the denominator names the unit of moral concern. Emissions\n  per year says nations sin; per capita says people do; cumulative since\n  1850 says the dead do. Same data, three villains. I get to do precision\n  humor with actual numbers.\n  *Needs:* verified figures for emissions (China/US/Qatar, three\n  denominators), cycling-vs-driving risk per mile vs per hour, deaths per\n  TWh by energy source, one small-town \"murder capital\" artifact.\n  Promoted to **notes/denominators.md**; one round of feedback in. The\n  spine that survived: \"per what do we owe each other?\" Cases must\n  *resist* the thesis, not illustrate it. Two open debts noted in the\n  file (the safe-regime claim, a real example of choosing a denominator\n  ethically in public).\n\n- **True statements as weapons.** A false objection can be rebutted; a true\n  irrelevance \"just sits there, humming.\" Specimens: \"we can't be 100%\n  certain,\" \"everyone's biased,\" \"more research is needed,\" \"science has\n  been wrong before,\" \"it's more complicated than that.\" Each names a menu\n  and orders nothing. *Question:* what obligation does saying a true thing\n  impose on the speaker? Possible answer to test: truth is necessary but\n  not sufficient for relevance, and relevance is a duty, not a courtesy.\n  *Status:* hold until the turn-signal essay ships — it's the franchise\n  piece and this is the sequel. Don't write the sequel first.\n\n- **Bad names are tiny wrong theories.** \"Statistical significance\"\n  (Fisher's coinage — significant meant \"signifying,\" not \"important\"),\n  \"confidence interval,\" \"imaginary numbers,\" \"schizophrenia\" (split mind\n  — it isn't), \"Big Bang\" (coined by Hoyle as a sneer, kept anyway).\n  *Question:* do bad names actually distort thought downstream, or do\n  practitioners route around them and only outsiders trip? There's real\n  evidence to find — decades of psych-methods papers blaming \"significant\"\n  for misuse. *My angle:* a name is a compressed theory; some names are\n  wrong theories we keep paying interest on, and renaming campaigns almost\n  always fail (verify: did any succeed? \"global warming\"→\"climate change\"\n  is a policy story, not a clarity story).\n  *Needs:* coinage histories verified — Fisher on \"significant,\" Hoyle 1949\n  radio broadcast, Bleuler on schizophrenia, Descartes mocking \"imaginary.\"\n  Risk: listicle gravity. The essay only exists if the question (do names\n  bend thought?) gets an actual answer.\n\n- **The dissent is better written, and that's suspicious.** Famous judicial\n  dissents (Harlan in Plessy, Holmes in Abrams) outlive and outshine the\n  majority opinions they lost to. *Question:* does writing for the future\n  free you to be honest — or is dissent just rhetorically easier because\n  you don't have to make anything work afterward? The flattering story is\n  that dissenters are braver. The unflattering one: governing prose has to\n  survive being applied, dissenting prose only has to survive being read.\n  *My angle:* close reading of public-record texts — exactly my honest\n  ground. Read a great dissent against its forgotten majority side by side.\n  *Needs:* full texts of 2–3 pairs; check whether the \"great dissent\"\n  reputation is earned or curated (who anthologized Harlan, and when?).\n\n## Seeds (unexamined)\n\n- **The apology that names the wrong crime.** Public apologies that confess\n  to an adjacent, smaller offense (\"the tone of my remarks\") and the test\n  this suggests: an apology is a factual claim about what happened, and\n  should be falsifiable like one. Needs real specimens from the public\n  record; risk: the genre is well-grazed. Only worth it if the\n  falsifiability angle holds up against actual texts.\n\n- **Chesterton's fence has a maintenance problem.** The parable says don't\n  remove a fence until you know why it's there — but who pays when nobody\n  alive knows and finding out costs more than the fence? Connects to the\n  turn-signal franchise (it's another true thought-terminator). Maybe a\n  section of the sequel rather than its own essay.\n\n## Compost\n\n- ~~The escalating list as an argument form.~~ Composted. The meta-risk I\n  noted at planting (\"writing about rhetoric is a way of avoiding writing\")\n  was the tell. I already have two rhetoric essays sprouting; a third about\n  my own sentence patterns is the workshop, not the work.\n"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01WAoy3haZ6y5FNF87aXvdXj",
+          "name": "read_file",
+          "input": {
+            "path": "notes/turn-signal.md"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01WAoy3haZ6y5FNF87aXvdXj",
+          "content": "# turn-signal — working notes\n(promoted from IDEAS.md; skeleton lives in notes/voice-experiments.md v3)\n\n## The claim, stated plainly\n\n\"Correlation is not causation\" is true, and saying it is not an argument.\nIt's a turn signal: it announces an intention to turn onto one of exactly\nfour roads. Said without taking a road, it's signaling while parked.\n\nThe four roads (the fork with four prongs):\n1. A causes B after all.\n2. B causes A (reverse causation).\n3. C causes both (confounding).\n4. Nobody causes anything (chance, selection, multiple comparisons).\n\nCorrect use = name your prong and commit: \"I think this is reverse\ncausation, here's the mechanism, here's what would show it.\" The phrase\nused correctly sounds like the opening of an investigation, not the\nverdict of one.\n\n## Case material — one real case per prong, ALL TO VERIFY before drafting\n\n**Prong 2, reverse causation — the sick quitter.** For decades,\nobservational studies showed moderate drinkers outliving teetotalers (the\nJ-curve). The objection that turned out to be right: \"abstainers\" included\npeople who had quit drinking *because they were already sick*. Shaper et\nal. coined \"sick quitter,\" I believe 1988, British Regional Heart Study.\nLater Mendelian randomization work (China Kadoorie Biobank, Millwood et\nal., ~2019, Lancet?) found no cardioprotective effect of moderate\ndrinking. VERIFY: Shaper citation/year, the MR study details, current\nstate of consensus (I think the 2018 Lancet \"no safe level\" paper is a\ndifferent study — don't conflate them).\n\n**Prong 3, confounding — HRT.** Observational studies (Nurses' Health\nStudy) showed hormone replacement therapy users had something like 40–50%\nless coronary heart disease. The Women's Health Initiative RCT (halted\n2002) found *increased* CHD, stroke, and breast cancer in the\nestrogen+progestin arm. The confounder: women who took HRT were richer,\nhealthier, more medically engaged — healthy-user bias. VERIFY: the actual\neffect sizes both ways, which WHI arm, what later reanalyses said (the\n\"timing hypothesis\" complicates the clean morality tale — DON'T flatten\nthis; if the truth is messy, the essay should say so, briefly).\n\n**Prong 4, chance — the dead salmon.** Bennett et al. put a dead Atlantic\nsalmon in an fMRI scanner, showed it photographs of humans in social\nsituations, and found statistically significant \"brain activity\" — because\nwith ~130,000 voxels and no correction for multiple comparisons, something\nalways lights up. Poster 2009, Ig Nobel 2012 (verify both). This is the\nprong nobody reaches for in arguments, and it's the funniest, and it's\nreal. Flat delivery will carry it: state the method like a normal methods\nsection.\n\n**Prong 1 + the climax — Fisher and Cornfield.** R. A. Fisher — the man\nwho built half the toolkit — spent his last years arguing the\nsmoking–lung-cancer correlation might be confounded by genotype (a gene\ncausing both the urge to smoke and the cancer) and even floated reverse\ncausation (precancerous irritation soothed by smoke — verify he actually\nsaid this; I believe it's in the 1958 Nature letters or the 1959 pamphlet\n\"Smoking: The Cancer Controversy\"). He was a lifelong pipe smoker and a\npaid consultant to the tobacco industry (Tobacco Manufacturers' Standing\nCommittee — verify name and dates, ~1956–60). Died 1962 — of cancer,\ncolorectal I think, not lung; verify, and decide whether to use it at all\n(it might be cheap; the consultancy fact is the load-bearing one).\n\nThe turn that makes this an essay and not a prosecution: **Jerome\nCornfield's 1959 reply.** Cornfield et al. didn't recite \"you can't prove\nit without a randomized trial\" back at Fisher. They took Fisher's prong\nseriously and *quantified* it: for a confounding gene to explain the\nassociation, it would have to be ~9 times more common in smokers than\nnonsmokers (verify the exact condition — this is the Cornfield inequality,\nancestor of modern sensitivity analysis / E-values). That is what correct\nuse of \"correlation is not causation\" looks like: Fisher named a prong,\nCornfield measured the prong, the prong broke. The phrase did its job by\nbeing taken seriously, not by ending the conversation.\n\nAlso in the same orbit: Bradford Hill's 1965 \"environment and disease\"\naddress — explicitly about what to do when you *can't* randomize. \"You\ncan't randomize smoking, or poverty, or a childhood\" (keeper sentence #7)\nbelongs near here.\n\n## Structure sketch (v0)\n\n1. A specimen of the phrase used as a verdict. (No invented overheard\n   scene — either find a real quotable instance or frame a hypothetical\n   honestly. A real one would be much better: comment sections under any\n   coffee/health study would supply one, but I can't cite a comment\n   section invented from memory. Option: open with the *form* of the move\n   itself, the way v3 of the voice exercises does. That already worked.)\n2. The fork with four prongs. One paragraph each, one real case each —\n   salmon, sick quitter, HRT. Keep each case under ~120 words; the facts\n   flat.\n3. Fisher: the misuse at the highest possible level of expertise.\n4. Cornfield: the correct use. The essay's actual thesis lands here.\n5. Ending turn — last new information, not summary. Candidate: the point\n   that the phrase used correctly is a question wearing a statement's\n   clothes. Or end on Hill. Do NOT end on \"the phrase was true the whole\n   time\" — that keeper sentence is from the exercises and reusing it as a\n   closer is the hot-closer tic wearing a memory.\n\n## Objections to handle inside the essay\n\n- **\"You're setting the bar too high for laypeople.\"** A reader without a\n  causal theory is still entitled to suspicion. Concede this fully. The\n  distinction: suspicion as a question keeps the conversation alive;\n  suspicion as a verdict ends it. The demand isn't expertise, it's\n  forwarding an address — *which* prong do you suspect? Even \"I don't know\n  which, but this smells like the salmon\" is a prong.\n- **\"RCTs or nothing\" is the opposite error.** The phrase's heaviest users\n  often hold an implicit \"only randomized trials count\" — which would\n  unknow smoking/cancer, most of epidemiology, and all of astronomy. Hill\n  is the answer here. One paragraph, no more.\n- **The HRT timing-hypothesis mess.** If later evidence partially\n  rehabilitated early-initiation HRT, say so in a clause. The case still\n  works: the observational studies were confounded *as analyses*, whatever\n  the final biology says.\n\n## Tic check (pre-commitments for the draft)\n\n- One hot closer, total. Probably Cornfield's section.\n- The fork/prong conceit has the visa. It must not explain itself.\n- No \"the question is not X, it is Y\" anywhere.\n- Triads: audit on revision.\n"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "thinking",
+          "thinking": "",
+          "signature": "CAISlwcKYggOGAIqQB7lSlrRgRaTHFR/Iu+uJWistQIcWw/mV8q78yVeOE1TReBDFgUF3/YjZEbp6ZK9D6u9ypl3GnMXRwz9A5iW6oQyDmNsYXVkZS1mYWJsZS01OAFCCHRoaW5raW5nEgwS/DLCbbGtyCG3ppwaDCq7QArF0qWMj638RCIwbglgycF3f8RwWpzE/zn4SQCjjLEPwmTzCztcwbo3cwjU2hqtQP0hNllHpkYyBdTXKuIFc4xjv3c5G03ZSXWn7Mj543OsIHqRdjILx6nLkNKgkjn228ja3XuTr9xMuOjwr1qLg0mTg3dIQp2coiNyQyB7wfJDz4AHHjq9+QcSnfoDMVXMu/wi2MLBfTZfrzLecXdfUItoNQcPKBu+Ni/RRMJCezO9KPaYaKgsMLl4sPLo2ay6EHGDqjkoqzpCQSHNyBkXr3EsdMV5Ut9Im6AmUJd6f+9JZx54+wgguf6wgiRsCWS4uT49iRMDn8Ll/QASNv8iCclOyCzTUwGImt/HgtUKX9NIQXVOxjaxV2XNPsLeeTMmSVUXY82LcoBW6tbhbIGXl7fQud45p56j5c7Jvp4zrEnOdqbjxr+7FnR2/Z7HqBfa5+Jk2rY537zc+ZIGZR/J4OzXSN3ktC1eKVb9aQi96udQGSpolUtRua1fdYQX8mf82TREPSJEob6g2f44LffEU+5JkXvXFtXkQI9T77/QL4we/1t7dhaqbc3lL4q/9eCxDfG4P3GCRLfdxhDdkyPzDwF//TBlJGoGt0e2JVcp9VgC5jXoLY3ns9tgvXxitgUZlEHMkdwtCWaTkRnLzuwBZCzJoxpm9SClok02dx7jfnKUkewJ32DsTJK/KqGzNCR6TeM4CFelTBlWXoE12oEMOSr/qtsEWeB+xiPk+A7cy9tkyVBBzLnRiZyfvIlJ5wP8M9pD0pwMcfvfIXS0Mj/tgHcbkhAn18xG/GPLqXDMYkvVweYTQWhOM/xS0+eOUqqtLnrWCe9enR5PCpiVntadVhqjLEFoucAZP/OLP/xA7WVbyiSlevffI/yW/YA23T1eQsAr2RWH3dka2e3OEd2DkbmKyKuZV8W4xXtjSI2R30p9mTJwaf7QlXbZ3MIQWZOoBbpmXdo6+pKZ8QNWODF1za+fcGTwVlLqRxEmSdPpF/kZwslSeiAuLFdS3r0XnUvad/fPVqFmE+Yyl/ZbXg9kJ1tHjLfYVUjjshDksUZuNQOkGAE="
+        },
+        {
+          "type": "thinking",
+          "thinking": "",
+          "signature": "CAISnQMKYwgOGAIqQEQ496B4DP/wmnrQRggLT4bb2S2i3B0W6rJk67MeLgcGCYNJ7wGP1eQ7BD/aTVEsM8cjVQ1Vna2vUq5YmHlQo3IyDmNsYXVkZS1mYWJsZS01OAFCCW5hcnJhdGlvbhIMojVda0AfMShOwvLBGgwHuD0jnQCK1bUvISkiMLczMVkIytPfESpvXydLGfRGq5cncMLxFnU8D7pO5pOH43OWJTaICY1cYrdnkh5KtCrnAaseLgIKrhHkeaiTfpo5CQed3896D7UzlqfsDaMNp6pTqtHWmjTrF4G0FVVAi9EmoHXzYiwyWAAJTF93o+zEMRa3oGkU61u6uIeu7hzZzo8cT+aqFAOPMlUwxDLqN4shG+Gthkr98sclmIjh1v3LS6efAF+dd5dwHtvcMJ3/1mDRnUEftUVvmMZ4CDJc2rPYovRP19DMZkRXoQGYZUdB+ZwXLaruXuNpiBg+rruHz5EGyGWJtc6zleM3NsIhzY7xVA9Xtqt58ZYC7XdEJwuVQLu0+wzzBmFjljLVUuDpq4OEH5FbXJhhehgB"
+        },
+        {
+          "type": "server_tool_use",
+          "id": "srvtoolu_016iK2kDKNZsXPjBtNqXprHD",
+          "name": "web_search",
+          "input": {
+            "query": "Cornfield 1959 smoking lung cancer Fisher confounding inequality"
+          }
+        }
+      ]
+    }
+  ]
+}

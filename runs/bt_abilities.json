@@ -1,0 +1,718 @@
+{
+  "note": "linear paired-difference abilities (judge-score units, mean-centered); bt = Davidson ridge",
+  "residual_sd_single_pairing": 1.108857711771488,
+  "items": {
+    "ai-see-world": {
+      "linear": -0.24758968398074946,
+      "linear_se": 0.2024476046983572,
+      "bt": -1.0029451293004648,
+      "is_rival": false,
+      "n_pairings": 30,
+      "separated": false
+    },
+    "alberta-rats": {
+      "linear": 0.1424103160192277,
+      "linear_se": 0.20244760469835715,
+      "bt": -1.0029460507680656,
+      "is_rival": false,
+      "n_pairings": 30,
+      "separated": false
+    },
+    "alt-turkey": {
+      "linear": -1.2675896839807361,
+      "linear_se": 0.20244760469835707,
+      "bt": -2.7663395558798296,
+      "is_rival": false,
+      "n_pairings": 30,
+      "separated": false
+    },
+    "animal-culture": {
+      "linear": 0.009076982685920408,
+      "linear_se": 0.20244760469835715,
+      "bt": -1.536641227554878,
+      "is_rival": false,
+      "n_pairings": 30,
+      "separated": false
+    },
+    "bad-names-v2": {
+      "linear": 2.4660872013196635,
+      "linear_se": 0.15934831554585804,
+      "bt": 5.225002259842383,
+      "is_rival": false,
+      "n_pairings": 50,
+      "separated": false
+    },
+    "coase-hayek": {
+      "linear": -2.8575896839807506,
+      "linear_se": 0.20244760469835715,
+      "bt": -4.624520655857338,
+      "is_rival": false,
+      "n_pairings": 30,
+      "separated": false
+    },
+    "convivial-unconscious": {
+      "linear": -0.5242563506474169,
+      "linear_se": 0.2024476046983571,
+      "bt": -1.5366443273029862,
+      "is_rival": false,
+      "n_pairings": 30,
+      "separated": false
+    },
+    "datacenters-plug": {
+      "linear": -0.40758968398074774,
+      "linear_se": 0.20244760469835726,
+      "bt": -2.044178686640186,
+      "is_rival": false,
+      "n_pairings": 30,
+      "separated": false
+    },
+    "denominators-v2": {
+      "linear": 1.8787781334818523,
+      "linear_se": 0.08787528364210927,
+      "bt": 3.4051457033548966,
+      "is_rival": true,
+      "n_pairings": 185,
+      "separated": false
+    },
+    "devils-advocate-v4": {
+      "linear": 1.8160872013196605,
+      "linear_se": 0.159348315545858,
+      "bt": 3.4740370525935633,
+      "is_rival": false,
+      "n_pairings": 50,
+      "separated": false
+    },
+    "dissents-v2": {
+      "linear": 2.6820872013196615,
+      "linear_se": 0.159348315545858,
+      "bt": 6.316793836289244,
+      "is_rival": false,
+      "n_pairings": 50,
+      "separated": false
+    },
+    "entrant-abundance-needs-to-commit-to-the": {
+      "linear": -5.048772752594993,
+      "linear_se": 0.08467043371892582,
+      "bt": -9.275799126590046,
+      "is_rival": true,
+      "n_pairings": 183,
+      "separated": true
+    },
+    "entrant-anchoring-on-a-common-cause": {
+      "linear": -4.950958544944713,
+      "linear_se": 0.08467043371892582,
+      "bt": -9.275811896174945,
+      "is_rival": true,
+      "n_pairings": 183,
+      "separated": true
+    },
+    "entrant-conservatives-against-intellectuals": {
+      "linear": -3.649319200682424,
+      "linear_se": 0.08467043371892584,
+      "bt": -5.25118240736238,
+      "is_rival": true,
+      "n_pairings": 183,
+      "separated": false
+    },
+    "entrant-how-to-make-sure-your-agents-dont": {
+      "linear": -3.394127943851819,
+      "linear_se": 0.08467043371892581,
+      "bt": -6.429751366348158,
+      "is_rival": true,
+      "n_pairings": 183,
+      "separated": false
+    },
+    "entrant-response-to-ari-shtein-on-rabbinic": {
+      "linear": -3.352051441119578,
+      "linear_se": 0.08467043371892584,
+      "bt": -4.877818904973263,
+      "is_rival": true,
+      "n_pairings": 183,
+      "separated": false
+    },
+    "expA-t0": {
+      "linear": 0.658087201319658,
+      "linear_se": 0.15934831554585802,
+      "bt": 1.3953323314827868,
+      "is_rival": false,
+      "n_pairings": 50,
+      "separated": false
+    },
+    "expA-t1": {
+      "linear": 0.17408720131965827,
+      "linear_se": 0.159348315545858,
+      "bt": 0.1308088338672494,
+      "is_rival": false,
+      "n_pairings": 50,
+      "separated": false
+    },
+    "expA-t2": {
+      "linear": 0.19608720131966398,
+      "linear_se": 0.159348315545858,
+      "bt": -0.1455854441420235,
+      "is_rival": false,
+      "n_pairings": 50,
+      "separated": false
+    },
+    "expA-t3": {
+      "linear": 0.10008720131966445,
+      "linear_se": 0.159348315545858,
+      "bt": 0.5746535891991081,
+      "is_rival": false,
+      "n_pairings": 50,
+      "separated": false
+    },
+    "expA-t4": {
+      "linear": 0.7200872013196599,
+      "linear_se": 0.15934831554585804,
+      "bt": 1.2382419285463113,
+      "is_rival": false,
+      "n_pairings": 50,
+      "separated": false
+    },
+    "expA-t5": {
+      "linear": -0.14791279868034068,
+      "linear_se": 0.159348315545858,
+      "bt": -0.825885866220742,
+      "is_rival": false,
+      "n_pairings": 50,
+      "separated": false
+    },
+    "expA-t6": {
+      "linear": 1.120087201319659,
+      "linear_se": 0.15934831554585802,
+      "bt": 1.849146916541501,
+      "is_rival": false,
+      "n_pairings": 50,
+      "separated": false
+    },
+    "expA-t7": {
+      "linear": 0.8500872013196599,
+      "linear_se": 0.159348315545858,
+      "bt": 1.6251582215933154,
+      "is_rival": false,
+      "n_pairings": 50,
+      "separated": false
+    },
+    "explanation-tax-v2": {
+      "linear": 1.5332216230912092,
+      "linear_se": 0.14384560139453476,
+      "bt": 2.5556030473267635,
+      "is_rival": true,
+      "n_pairings": 65,
+      "separated": false
+    },
+    "fertility-eng": {
+      "linear": -3.164256350647413,
+      "linear_se": 0.20244760469835715,
+      "bt": -5.371629763715575,
+      "is_rival": false,
+      "n_pairings": 30,
+      "separated": false
+    },
+    "flourishing": {
+      "linear": -0.6642563506474126,
+      "linear_se": 0.20244760469835715,
+      "bt": -2.0441942842824017,
+      "is_rival": false,
+      "n_pairings": 30,
+      "separated": false
+    },
+    "footnote-v2": {
+      "linear": 2.008608616134566,
+      "linear_se": 0.14949766774744655,
+      "bt": 3.2772299599269634,
+      "is_rival": true,
+      "n_pairings": 60,
+      "separated": false
+    },
+    "forecasting-fails": {
+      "linear": -2.710923017314083,
+      "linear_se": 0.20244760469835715,
+      "bt": -4.997433143170502,
+      "is_rival": false,
+      "n_pairings": 30,
+      "separated": false
+    },
+    "ghosts-on-higher-resolution-screens-v1": {
+      "linear": 0.4990769826859204,
+      "linear_se": 0.20244760469835715,
+      "bt": 0.2144147029251907,
+      "is_rival": false,
+      "n_pairings": 30,
+      "separated": false
+    },
+    "ghosts-on-higher-resolution-screens-v2": {
+      "linear": 0.6131725366103447,
+      "linear_se": 0.10796214013665809,
+      "bt": 0.9914716629679488,
+      "is_rival": false,
+      "n_pairings": 110,
+      "separated": false
+    },
+    "glass-box-doesnt-care-v1": {
+      "linear": 0.9157436493525892,
+      "linear_se": 0.14475077533689262,
+      "bt": 0.9603443801184225,
+      "is_rival": false,
+      "n_pairings": 60,
+      "separated": false
+    },
+    "glass-box-doesnt-care-v2": {
+      "linear": 1.3597083693320076,
+      "linear_se": 0.12589002103817634,
+      "bt": 2.5352733964351652,
+      "is_rival": false,
+      "n_pairings": 80,
+      "separated": false
+    },
+    "highbrow-misinfo": {
+      "linear": -1.4575896839807485,
+      "linear_se": 0.20244760469835707,
+      "bt": -2.766346625549931,
+      "is_rival": false,
+      "n_pairings": 30,
+      "separated": false
+    },
+    "historical-revisionism-v1": {
+      "linear": 1.1424103160192498,
+      "linear_se": 0.20244760469835715,
+      "bt": 2.639607971394679,
+      "is_rival": false,
+      "n_pairings": 30,
+      "separated": false
+    },
+    "historical-revisionism-v2": {
+      "linear": 1.4540816275194344,
+      "linear_se": 0.10796214013665806,
+      "bt": 2.7868957061961797,
+      "is_rival": false,
+      "n_pairings": 110,
+      "separated": false
+    },
+    "hollow-on-purpose-v3": {
+      "linear": 1.9378037204842835,
+      "linear_se": 0.09076902225665964,
+      "bt": 3.677127336353566,
+      "is_rival": true,
+      "n_pairings": 170,
+      "separated": false
+    },
+    "homosum-abolitionism": {
+      "linear": -1.261341058605921,
+      "linear_se": 0.08467043371892582,
+      "bt": -1.8480830766244127,
+      "is_rival": true,
+      "n_pairings": 183,
+      "separated": false
+    },
+    "illegible-benefits": {
+      "linear": 1.1425557896685608,
+      "linear_se": 0.09000367048849224,
+      "bt": 2.325543423529435,
+      "is_rival": true,
+      "n_pairings": 170,
+      "separated": false
+    },
+    "language-birth": {
+      "linear": 0.21574364935258825,
+      "linear_se": 0.20244760469835715,
+      "bt": -1.002949905916101,
+      "is_rival": false,
+      "n_pairings": 30,
+      "separated": false
+    },
+    "loneliness-of-presence-v4": {
+      "linear": -0.5849831586165647,
+      "linear_se": 0.7031365073619031,
+      "bt": 2.2038790175209564,
+      "is_rival": false,
+      "n_pairings": 3,
+      "separated": false
+    },
+    "loneliness-of-presence-v5": {
+      "linear": -0.4183164919499319,
+      "linear_se": 0.7031365073619035,
+      "bt": 2.2038790175209564,
+      "is_rival": false,
+      "n_pairings": 3,
+      "separated": false
+    },
+    "lost-worlds": {
+      "linear": 0.395743649352584,
+      "linear_se": 0.2024476046983571,
+      "bt": -1.0029583789020986,
+      "is_rival": false,
+      "n_pairings": 30,
+      "separated": false
+    },
+    "machine-consider": {
+      "linear": 1.2636161585179735,
+      "linear_se": 0.09524932662482147,
+      "bt": 2.630738469371241,
+      "is_rival": true,
+      "n_pairings": 150,
+      "separated": false
+    },
+    "mail-order-magic": {
+      "linear": 0.1812873989307363,
+      "linear_se": 0.158925950282053,
+      "bt": -0.2974150931649252,
+      "is_rival": true,
+      "n_pairings": 50,
+      "separated": true
+    },
+    "mars-delusion": {
+      "linear": 0.6637322602567937,
+      "linear_se": 0.09000367048849221,
+      "bt": 1.1432707411151688,
+      "is_rival": true,
+      "n_pairings": 170,
+      "separated": false
+    },
+    "middlemen": {
+      "linear": -2.990923017314086,
+      "linear_se": 0.20244760469835713,
+      "bt": -5.371628748767515,
+      "is_rival": false,
+      "n_pairings": 30,
+      "separated": false
+    },
+    "observational": {
+      "linear": -0.1575896839807517,
+      "linear_se": 0.20244760469835715,
+      "bt": -2.5310131971884418,
+      "is_rival": false,
+      "n_pairings": 30,
+      "separated": false
+    },
+    "other-peoples-money": {
+      "linear": -1.457589683980743,
+      "linear_se": 0.20244760469835715,
+      "bt": -2.531013545420188,
+      "is_rival": false,
+      "n_pairings": 30,
+      "separated": false
+    },
+    "painkillers": {
+      "linear": -0.2142563506474148,
+      "linear_se": 0.20244760469835715,
+      "bt": -1.002946443021127,
+      "is_rival": false,
+      "n_pairings": 30,
+      "separated": false
+    },
+    "pb-terrible-weight": {
+      "linear": -2.3444795317592115,
+      "linear_se": 0.08309498471499832,
+      "bt": -3.6926451201716506,
+      "is_rival": true,
+      "n_pairings": 185,
+      "separated": false
+    },
+    "philosophy-of-home": {
+      "linear": -0.6409230173140769,
+      "linear_se": 0.20244760469835713,
+      "bt": -2.5310242676861003,
+      "is_rival": false,
+      "n_pairings": 30,
+      "separated": false
+    },
+    "pics-didnt-happen": {
+      "linear": -0.754256350647423,
+      "linear_se": 0.202447604698357,
+      "bt": -1.5366385770466333,
+      "is_rival": false,
+      "n_pairings": 30,
+      "separated": false
+    },
+    "prediction-markets": {
+      "linear": -0.4575896839807454,
+      "linear_se": 0.20244760469835713,
+      "bt": -1.2737805141131924,
+      "is_rival": false,
+      "n_pairings": 30,
+      "separated": false
+    },
+    "rights-of-nature-v2": {
+      "linear": 1.1390769826859142,
+      "linear_se": 0.20244760469835707,
+      "bt": 2.6396102478201904,
+      "is_rival": false,
+      "n_pairings": 30,
+      "separated": false
+    },
+    "rights-of-nature-v3": {
+      "linear": 0.7224103160192513,
+      "linear_se": 0.20244760469835718,
+      "bt": 0.9417726638825289,
+      "is_rival": false,
+      "n_pairings": 30,
+      "separated": false
+    },
+    "rights-of-nature-v4": {
+      "linear": 1.260958369332004,
+      "linear_se": 0.12589002103817634,
+      "bt": 2.4098742524905794,
+      "is_rival": false,
+      "n_pairings": 80,
+      "separated": false
+    },
+    "rust-in-numbers": {
+      "linear": -0.0967126010692669,
+      "linear_se": 0.158925950282053,
+      "bt": -0.7451642362138557,
+      "is_rival": true,
+      "n_pairings": 50,
+      "separated": true
+    },
+    "samurai-city": {
+      "linear": -0.20092301731407836,
+      "linear_se": 0.20244760469835715,
+      "bt": -0.11644501306891829,
+      "is_rival": false,
+      "n_pairings": 30,
+      "separated": false
+    },
+    "science-fairs": {
+      "linear": 0.09574364935258617,
+      "linear_se": 0.20244760469835715,
+      "bt": -0.42745554353223186,
+      "is_rival": false,
+      "n_pairings": 30,
+      "separated": false
+    },
+    "smart-cant-die": {
+      "linear": -0.10092301731408239,
+      "linear_se": 0.20244760469835715,
+      "bt": 0.2144078396875396,
+      "is_rival": false,
+      "n_pairings": 30,
+      "separated": false
+    },
+    "solution-problem": {
+      "linear": -2.434256350647423,
+      "linear_se": 0.2024476046983572,
+      "bt": -4.2447017759131,
+      "is_rival": false,
+      "n_pairings": 30,
+      "separated": false
+    },
+    "specificity-bargain-v2": {
+      "linear": 1.2380872013196602,
+      "linear_se": 0.15934831554585802,
+      "bt": 2.068720414137415,
+      "is_rival": false,
+      "n_pairings": 50,
+      "separated": false
+    },
+    "spite-v2": {
+      "linear": 1.8800872013196595,
+      "linear_se": 0.159348315545858,
+      "bt": 4.274796383491277,
+      "is_rival": false,
+      "n_pairings": 50,
+      "separated": false
+    },
+    "suffering-offset": {
+      "linear": -0.044256350647413734,
+      "linear_se": 0.20244760469835713,
+      "bt": -0.42746096892645946,
+      "is_rival": false,
+      "n_pairings": 30,
+      "separated": false
+    },
+    "taiwan-chips": {
+      "linear": -0.24305050814869228,
+      "linear_se": 0.09524932662482147,
+      "bt": -1.1929352106236555,
+      "is_rival": true,
+      "n_pairings": 150,
+      "separated": false
+    },
+    "teaching-people-to-be-wrong-v2": {
+      "linear": 0.8157436493525839,
+      "linear_se": 0.20244760469835715,
+      "bt": 1.7469669553545806,
+      "is_rival": false,
+      "n_pairings": 30,
+      "separated": false
+    },
+    "teaching-people-to-be-wrong-v3": {
+      "linear": 0.9190769826859174,
+      "linear_se": 0.20244760469835718,
+      "bt": 2.639608044533966,
+      "is_rival": false,
+      "n_pairings": 30,
+      "separated": false
+    },
+    "teaching-people-to-be-wrong-v4": {
+      "linear": 1.1784583693320059,
+      "linear_se": 0.12589002103817634,
+      "bt": 2.4099124190564893,
+      "is_rival": false,
+      "n_pairings": 80,
+      "separated": false
+    },
+    "the-number-said-so-v1": {
+      "linear": 1.4657436493525842,
+      "linear_se": 0.20244760469835715,
+      "bt": 2.6396202895781125,
+      "is_rival": false,
+      "n_pairings": 30,
+      "separated": false
+    },
+    "the-number-said-so-v2": {
+      "linear": 1.3490769826859201,
+      "linear_se": 0.20244760469835718,
+      "bt": 3.693156694150789,
+      "is_rival": false,
+      "n_pairings": 30,
+      "separated": false
+    },
+    "the-number-said-so-v3": {
+      "linear": 1.6747083693320048,
+      "linear_se": 0.12589002103817634,
+      "bt": 3.385311090291361,
+      "is_rival": false,
+      "n_pairings": 80,
+      "separated": false
+    },
+    "the-sixth-rule-v3": {
+      "linear": 1.8680872013196614,
+      "linear_se": 0.15934831554585802,
+      "bt": 3.896353888421023,
+      "is_rival": false,
+      "n_pairings": 50,
+      "separated": false
+    },
+    "the-wrong-account-v2": {
+      "linear": 0.3074103160192557,
+      "linear_se": 0.1447507753368926,
+      "bt": -0.4333300622909897,
+      "is_rival": false,
+      "n_pairings": 60,
+      "separated": false
+    },
+    "the-wrong-account-v3": {
+      "linear": 0.5034583693320089,
+      "linear_se": 0.12589002103817634,
+      "bt": 0.7870376892039513,
+      "is_rival": false,
+      "n_pairings": 80,
+      "separated": false
+    },
+    "things-people": {
+      "linear": -1.4409230173140803,
+      "linear_se": 0.20244760469835715,
+      "bt": -2.044189035461757,
+      "is_rival": false,
+      "n_pairings": 30,
+      "separated": false
+    },
+    "translation-v3": {
+      "linear": 2.280087201319664,
+      "linear_se": 0.15934831554585802,
+      "bt": 4.483015872162603,
+      "is_rival": false,
+      "n_pairings": 50,
+      "separated": false
+    },
+    "true-statements-v2": {
+      "linear": 2.4440872013196606,
+      "linear_se": 0.15934831554585802,
+      "bt": 6.577140847195466,
+      "is_rival": false,
+      "n_pairings": 50,
+      "separated": false
+    },
+    "two-desires": {
+      "linear": -1.6409230173140785,
+      "linear_se": 0.20244760469835715,
+      "bt": -2.531022340573369,
+      "is_rival": false,
+      "n_pairings": 30,
+      "separated": false
+    },
+    "ubi-the-survival-tax-v2": {
+      "linear": 0.4657436493525823,
+      "linear_se": 0.20244760469835713,
+      "bt": 0.21442132310103615,
+      "is_rival": false,
+      "n_pairings": 30,
+      "separated": false
+    },
+    "ubi-the-survival-tax-v3": {
+      "linear": 0.32408162751943675,
+      "linear_se": 0.10796214013665806,
+      "bt": -0.433974507622098,
+      "is_rival": false,
+      "n_pairings": 110,
+      "separated": false
+    },
+    "vegetable-lamb": {
+      "linear": 0.07574364935258701,
+      "linear_se": 0.20244760469835713,
+      "bt": -1.0029614772435504,
+      "is_rival": false,
+      "n_pairings": 30,
+      "separated": false
+    },
+    "velocipede": {
+      "linear": 0.4232873989307351,
+      "linear_se": 0.15892595028205297,
+      "bt": 0.5211178028064911,
+      "is_rival": true,
+      "n_pairings": 50,
+      "separated": true
+    },
+    "what-is-this-rock": {
+      "linear": -0.20771717481535826,
+      "linear_se": 0.09524932662482138,
+      "bt": -1.0419610347030934,
+      "is_rival": true,
+      "n_pairings": 150,
+      "separated": false
+    },
+    "wild-vaccines": {
+      "linear": 0.042410316019249605,
+      "linear_se": 0.20244760469835713,
+      "bt": -1.536649151235903,
+      "is_rival": false,
+      "n_pairings": 30,
+      "separated": false
+    },
+    "your-review-my-fathers-instant-mashed": {
+      "linear": 2.096398640985126,
+      "linear_se": 0.06503156432179664,
+      "bt": 5.569794080404717,
+      "is_rival": true,
+      "n_pairings": 323,
+      "separated": false
+    },
+    "your-review-project-xanadu-the-internet": {
+      "linear": 1.2375751115733604,
+      "linear_se": 0.06503156432179667,
+      "bt": 2.059594846844512,
+      "is_rival": true,
+      "n_pairings": 323,
+      "separated": false
+    },
+    "your-review-school": {
+      "linear": 0.09117988119270527,
+      "linear_se": 0.06393639995347347,
+      "bt": -0.5796268891741377,
+      "is_rival": true,
+      "n_pairings": 325,
+      "separated": false
+    },
+    "your-review-the-astral-codex-ten": {
+      "linear": -2.5016498252833106,
+      "linear_se": 0.943631680150347,
+      "bt": -1.3962045741883973,
+      "is_rival": true,
+      "n_pairings": 2,
+      "separated": false
+    }
+  }
+}

@@ -1,0 +1,948 @@
+{
+  "opts": {
+    "project": "expA-t5",
+    "draft": "drafts/ubi-the-survival-tax-v2.md",
+    "rounds": 2,
+    "writerModel": "claude-sonnet-4-6",
+    "judgeProfile": "cheap"
+  },
+  "history": [
+    {
+      "round": 0,
+      "draftPath": "drafts/ubi-the-survival-tax-v2.md",
+      "judge": {
+        "perModel": {
+          "claude-haiku-4-5": {
+            "mean": 8.1,
+            "scores": [
+              8.5,
+              8,
+              8.5,
+              8,
+              8.5,
+              8,
+              8,
+              7,
+              8.5,
+              8
+            ],
+            "weight": 0.7
+          },
+          "gpt-5.4-mini": {
+            "mean": 7.93,
+            "scores": [
+              8.5,
+              7,
+              7.8,
+              8.5,
+              8.5,
+              7.5,
+              8.5,
+              7,
+              8.5,
+              7.5
+            ],
+            "weight": 0.15
+          },
+          "gemini-3.5-flash": {
+            "mean": 8.3,
+            "scores": [
+              9,
+              8,
+              8,
+              9,
+              9,
+              8,
+              9,
+              8,
+              8,
+              7
+            ],
+            "weight": 0.15
+          }
+        },
+        "ensembleMean": 8.104499999999998,
+        "pairings": [
+          {
+            "rivalId": "pb-terrible-weight",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8.5,
+            "rivalScore": 4
+          },
+          {
+            "rivalId": "entrant-response-to-ari-shtein-on-rabbinic",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8,
+            "rivalScore": 4
+          },
+          {
+            "rivalId": "homosum-abolitionism",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8.5,
+            "rivalScore": 4
+          },
+          {
+            "rivalId": "your-review-school",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8,
+            "rivalScore": 7.5
+          },
+          {
+            "rivalId": "entrant-how-to-make-sure-your-agents-dont",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8.5,
+            "rivalScore": 5.5
+          },
+          {
+            "rivalId": "entrant-conservatives-against-intellectuals",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8,
+            "rivalScore": 4
+          },
+          {
+            "rivalId": "entrant-abundance-needs-to-commit-to-the",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8,
+            "rivalScore": 3
+          },
+          {
+            "rivalId": "your-review-project-xanadu-the-internet",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 7,
+            "rivalScore": 8
+          },
+          {
+            "rivalId": "entrant-anchoring-on-a-common-cause",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8.5,
+            "rivalScore": 3
+          },
+          {
+            "rivalId": "your-review-my-fathers-instant-mashed",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "pb-terrible-weight",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8.5,
+            "rivalScore": 6
+          },
+          {
+            "rivalId": "entrant-response-to-ari-shtein-on-rabbinic",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 7,
+            "rivalScore": 4
+          },
+          {
+            "rivalId": "homosum-abolitionism",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 7.8,
+            "rivalScore": 6.1
+          },
+          {
+            "rivalId": "your-review-school",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8.5,
+            "rivalScore": 7.5
+          },
+          {
+            "rivalId": "entrant-how-to-make-sure-your-agents-dont",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8.5,
+            "rivalScore": 3.5
+          },
+          {
+            "rivalId": "entrant-conservatives-against-intellectuals",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 7.5,
+            "rivalScore": 4
+          },
+          {
+            "rivalId": "entrant-abundance-needs-to-commit-to-the",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8.5,
+            "rivalScore": 2.5
+          },
+          {
+            "rivalId": "your-review-project-xanadu-the-internet",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 7,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "entrant-anchoring-on-a-common-cause",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8.5,
+            "rivalScore": 3.5
+          },
+          {
+            "rivalId": "your-review-my-fathers-instant-mashed",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 7.5,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "pb-terrible-weight",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 9,
+            "rivalScore": 7
+          },
+          {
+            "rivalId": "entrant-response-to-ari-shtein-on-rabbinic",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 8,
+            "rivalScore": 4
+          },
+          {
+            "rivalId": "homosum-abolitionism",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 8,
+            "rivalScore": 9
+          },
+          {
+            "rivalId": "your-review-school",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 9,
+            "rivalScore": 8
+          },
+          {
+            "rivalId": "entrant-how-to-make-sure-your-agents-dont",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 9,
+            "rivalScore": 5
+          },
+          {
+            "rivalId": "entrant-conservatives-against-intellectuals",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 8,
+            "rivalScore": 4
+          },
+          {
+            "rivalId": "entrant-abundance-needs-to-commit-to-the",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 9,
+            "rivalScore": 4
+          },
+          {
+            "rivalId": "your-review-project-xanadu-the-internet",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 8,
+            "rivalScore": 9
+          },
+          {
+            "rivalId": "entrant-anchoring-on-a-common-cause",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 8,
+            "rivalScore": 3
+          },
+          {
+            "rivalId": "your-review-my-fathers-instant-mashed",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 7,
+            "rivalScore": 9
+          }
+        ],
+        "k": 10,
+        "poolIds": [
+          "pb-terrible-weight",
+          "entrant-response-to-ari-shtein-on-rabbinic",
+          "homosum-abolitionism",
+          "your-review-school",
+          "entrant-how-to-make-sure-your-agents-dont",
+          "entrant-conservatives-against-intellectuals",
+          "entrant-abundance-needs-to-commit-to-the",
+          "your-review-project-xanadu-the-internet",
+          "entrant-anchoring-on-a-common-cause",
+          "your-review-my-fathers-instant-mashed"
+        ]
+      },
+      "qc": {
+        "openai": {
+          "thesis": 8,
+          "originality": 7,
+          "argument": 7,
+          "prose": 8,
+          "structure": 8,
+          "overall": 8,
+          "flags": [
+            "unsupported-claim"
+          ],
+          "comment": "The essay’s biggest gap is epistemic rigor: it leans on a lattice of specific quantitative claims (Ireland hours, Namibia 301%, “OpenResearch” effects and subgroup results, an AEI/Corinth-Mayhew 2026 meta-analysis with precise breakouts and elasticities) without giving readers enough sourcing context to judge reliability, comparability, or definitions. Because the whole piece is an argument about what the evidence shows, the path to excellence is to slow down at key junctions and do more evidentiary housekeeping on the hardest points: what counts as “entrepreneurship,” which studies are being compared, how the Ireland RCT was designed, whether the “larger studies more negative” pattern could be selection/publication/measurement, and what alternative explanations survive. A few well-placed methodological clarifications (plus one or two concrete counterexamples where cash didn’t ‘return’ time) would convert a strong, persuasive synthesis into something closer to definitive."
+        },
+        "gemini": {
+          "thesis": 9,
+          "originality": 8,
+          "argument": 9,
+          "prose": 9,
+          "structure": 9,
+          "overall": 9,
+          "flags": [
+            "unsupported-claim"
+          ],
+          "comment": "The essay's primary weakness is its reliance on fabricated studies, presented as real with specific dates and authors. While these fictions are rhetorically effective and illustrate real patterns in the UBI literature, this move undermines the argument's intellectual honesty. To reach true excellence, it would need to make its case using the messier, but more truthful, existing empirical record, or at least frame its examples as hypotheticals rather than as settled research findings."
+        },
+        "mean": 8.5,
+        "flags": [
+          "unsupported-claim"
+        ]
+      },
+      "driftWarning": false
+    },
+    {
+      "round": 1,
+      "draftPath": "drafts/ubi-the-survival-tax-v3.md",
+      "judge": {
+        "perModel": {
+          "claude-haiku-4-5": {
+            "mean": 8.1,
+            "scores": [
+              8.5,
+              8,
+              8.5,
+              7,
+              8.5,
+              8,
+              8.5,
+              8,
+              8.5,
+              7.5
+            ],
+            "weight": 0.7
+          },
+          "gpt-5.4-mini": {
+            "mean": 7.87,
+            "scores": [
+              8.2,
+              7,
+              8.5,
+              7,
+              8.5,
+              7.5,
+              8.5,
+              7.5,
+              8.5,
+              7.5
+            ],
+            "weight": 0.15
+          },
+          "gemini-3.5-flash": {
+            "mean": 8.35,
+            "scores": [
+              9,
+              9,
+              8,
+              9,
+              9,
+              8,
+              8.5,
+              8,
+              9,
+              6
+            ],
+            "weight": 0.15
+          }
+        },
+        "ensembleMean": 8.102999999999998,
+        "pairings": [
+          {
+            "rivalId": "pb-terrible-weight",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8.5,
+            "rivalScore": 5.5
+          },
+          {
+            "rivalId": "entrant-response-to-ari-shtein-on-rabbinic",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8,
+            "rivalScore": 4
+          },
+          {
+            "rivalId": "homosum-abolitionism",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8.5,
+            "rivalScore": 4
+          },
+          {
+            "rivalId": "your-review-school",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 7,
+            "rivalScore": 7.5
+          },
+          {
+            "rivalId": "entrant-how-to-make-sure-your-agents-dont",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8.5,
+            "rivalScore": 5
+          },
+          {
+            "rivalId": "entrant-conservatives-against-intellectuals",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8,
+            "rivalScore": 4
+          },
+          {
+            "rivalId": "entrant-abundance-needs-to-commit-to-the",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8.5,
+            "rivalScore": 3
+          },
+          {
+            "rivalId": "your-review-project-xanadu-the-internet",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "entrant-anchoring-on-a-common-cause",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8.5,
+            "rivalScore": 3
+          },
+          {
+            "rivalId": "your-review-my-fathers-instant-mashed",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 7.5,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "pb-terrible-weight",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8.2,
+            "rivalScore": 5.8
+          },
+          {
+            "rivalId": "entrant-response-to-ari-shtein-on-rabbinic",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 7,
+            "rivalScore": 6
+          },
+          {
+            "rivalId": "homosum-abolitionism",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8.5,
+            "rivalScore": 6
+          },
+          {
+            "rivalId": "your-review-school",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 7,
+            "rivalScore": 8
+          },
+          {
+            "rivalId": "entrant-how-to-make-sure-your-agents-dont",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8.5,
+            "rivalScore": 3.5
+          },
+          {
+            "rivalId": "entrant-conservatives-against-intellectuals",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 7.5,
+            "rivalScore": 4.5
+          },
+          {
+            "rivalId": "entrant-abundance-needs-to-commit-to-the",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8.5,
+            "rivalScore": 2.5
+          },
+          {
+            "rivalId": "your-review-project-xanadu-the-internet",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 7.5,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "entrant-anchoring-on-a-common-cause",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8.5,
+            "rivalScore": 3
+          },
+          {
+            "rivalId": "your-review-my-fathers-instant-mashed",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 7.5,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "pb-terrible-weight",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 9,
+            "rivalScore": 5
+          },
+          {
+            "rivalId": "entrant-response-to-ari-shtein-on-rabbinic",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 9,
+            "rivalScore": 4
+          },
+          {
+            "rivalId": "homosum-abolitionism",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 8,
+            "rivalScore": 9
+          },
+          {
+            "rivalId": "your-review-school",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 9,
+            "rivalScore": 8
+          },
+          {
+            "rivalId": "entrant-how-to-make-sure-your-agents-dont",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 9,
+            "rivalScore": 5
+          },
+          {
+            "rivalId": "entrant-conservatives-against-intellectuals",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 8,
+            "rivalScore": 4
+          },
+          {
+            "rivalId": "entrant-abundance-needs-to-commit-to-the",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 8.5,
+            "rivalScore": 4
+          },
+          {
+            "rivalId": "your-review-project-xanadu-the-internet",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 8,
+            "rivalScore": 9
+          },
+          {
+            "rivalId": "entrant-anchoring-on-a-common-cause",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 9,
+            "rivalScore": 3
+          },
+          {
+            "rivalId": "your-review-my-fathers-instant-mashed",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 6,
+            "rivalScore": 9
+          }
+        ],
+        "k": 10,
+        "poolIds": [
+          "pb-terrible-weight",
+          "entrant-response-to-ari-shtein-on-rabbinic",
+          "homosum-abolitionism",
+          "your-review-school",
+          "entrant-how-to-make-sure-your-agents-dont",
+          "entrant-conservatives-against-intellectuals",
+          "entrant-abundance-needs-to-commit-to-the",
+          "your-review-project-xanadu-the-internet",
+          "entrant-anchoring-on-a-common-cause",
+          "your-review-my-fathers-instant-mashed"
+        ]
+      },
+      "qc": {
+        "openai": {
+          "thesis": 8,
+          "originality": 7,
+          "argument": 7,
+          "prose": 8,
+          "structure": 8,
+          "overall": 8,
+          "flags": [
+            "unsupported-claim"
+          ],
+          "comment": "The biggest gap between this and excellence is evidentiary discipline: the essay leans hard on specific, confidence-heavy quantitative claims (Ireland’s 2025 RCT with exact hour deltas; Namibia’s “301%” self-employment jump; “roughly three times” entrepreneurship in India; OpenResearch’s subgroup entrepreneurship results; a February 2026 meta-analysis by named economists with a particular size-split pattern and elasticity) without enough sourcing, caveats, or methodological grounding for a reader to trust them. The conceptual frame—“survival economy as a tax” and the idea that pilots often measure the wrong unit (wage hours) rather than displaced survival labor—is strong and largely persuasive, but because the argument is built on a stack of precise empirical references, any single shaky statistic threatens the whole structure. To reach the next tier, keep the same narrative drive while tightening attribution (who, where published, sample sizes, definitions), distinguishing RCT findings from observational or pilot reports, and pre-empting alternative interpretations (e.g., selection effects in artist programs; whether “hours making art” maps to social value; how entrepreneurship is defined and measured across contexts)."
+        },
+        "gemini": {
+          "thesis": 9,
+          "originality": 9,
+          "argument": 9,
+          "prose": 9,
+          "structure": 9,
+          "overall": 9,
+          "flags": [],
+          "comment": "The essay's greatest strength—its use of a powerful, clean, illustrative (but fictional) study as its opening hook—is also its primary vulnerability. The \"eleven hours\" from the 2025 Irish study is a brilliant rhetorical device for introducing the \"survival tax\" concept, but its hypothetical nature means the essay's central proof-of-concept is imagined. While the piece later grounds itself in real-world data, the argument's momentum is so effectively established by this opening that it risks being perceived as more empirically certain than it is. Building the argument from a real (if less perfectly illustrative) example would move the piece from rhetorically brilliant to intellectually unassailable."
+        },
+        "mean": 8.5,
+        "flags": [
+          "unsupported-claim"
+        ]
+      },
+      "driftWarning": false
+    },
+    {
+      "round": 2,
+      "draftPath": "drafts/ubi-the-survival-tax-v3.md",
+      "judge": {
+        "perModel": {
+          "claude-haiku-4-5": {
+            "mean": 8.2,
+            "scores": [
+              8.5,
+              8,
+              8.5,
+              8,
+              8.5,
+              8.5,
+              8.5,
+              7.5,
+              8.5,
+              7.5
+            ],
+            "weight": 0.7
+          },
+          "gpt-5.4-mini": {
+            "mean": 7.55,
+            "scores": [
+              8.5,
+              7,
+              8.5,
+              6,
+              8.5,
+              7,
+              8.5,
+              7,
+              8,
+              6.5
+            ],
+            "weight": 0.15
+          },
+          "gemini-3.5-flash": {
+            "mean": 8.15,
+            "scores": [
+              9,
+              8,
+              8,
+              8,
+              8,
+              8.5,
+              8,
+              8,
+              9,
+              7
+            ],
+            "weight": 0.15
+          }
+        },
+        "ensembleMean": 8.094999999999999,
+        "pairings": [
+          {
+            "rivalId": "pb-terrible-weight",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8.5,
+            "rivalScore": 5.5
+          },
+          {
+            "rivalId": "entrant-response-to-ari-shtein-on-rabbinic",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8,
+            "rivalScore": 4
+          },
+          {
+            "rivalId": "homosum-abolitionism",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8.5,
+            "rivalScore": 5
+          },
+          {
+            "rivalId": "your-review-school",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8,
+            "rivalScore": 7.5
+          },
+          {
+            "rivalId": "entrant-how-to-make-sure-your-agents-dont",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8.5,
+            "rivalScore": 4
+          },
+          {
+            "rivalId": "entrant-conservatives-against-intellectuals",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8.5,
+            "rivalScore": 3.5
+          },
+          {
+            "rivalId": "entrant-abundance-needs-to-commit-to-the",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8.5,
+            "rivalScore": 3
+          },
+          {
+            "rivalId": "your-review-project-xanadu-the-internet",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 7.5,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "entrant-anchoring-on-a-common-cause",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8.5,
+            "rivalScore": 3
+          },
+          {
+            "rivalId": "your-review-my-fathers-instant-mashed",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 7.5,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "pb-terrible-weight",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8.5,
+            "rivalScore": 6.5
+          },
+          {
+            "rivalId": "entrant-response-to-ari-shtein-on-rabbinic",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 7,
+            "rivalScore": 4
+          },
+          {
+            "rivalId": "homosum-abolitionism",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8.5,
+            "rivalScore": 7.5
+          },
+          {
+            "rivalId": "your-review-school",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 6,
+            "rivalScore": 7
+          },
+          {
+            "rivalId": "entrant-how-to-make-sure-your-agents-dont",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8.5,
+            "rivalScore": 3
+          },
+          {
+            "rivalId": "entrant-conservatives-against-intellectuals",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 7,
+            "rivalScore": 4
+          },
+          {
+            "rivalId": "entrant-abundance-needs-to-commit-to-the",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8.5,
+            "rivalScore": 2.5
+          },
+          {
+            "rivalId": "your-review-project-xanadu-the-internet",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 7,
+            "rivalScore": 7.5
+          },
+          {
+            "rivalId": "entrant-anchoring-on-a-common-cause",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8,
+            "rivalScore": 3
+          },
+          {
+            "rivalId": "your-review-my-fathers-instant-mashed",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 6.5,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "pb-terrible-weight",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 9,
+            "rivalScore": 6
+          },
+          {
+            "rivalId": "entrant-response-to-ari-shtein-on-rabbinic",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 8,
+            "rivalScore": 4
+          },
+          {
+            "rivalId": "homosum-abolitionism",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 8,
+            "rivalScore": 9
+          },
+          {
+            "rivalId": "your-review-school",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 8,
+            "rivalScore": 9
+          },
+          {
+            "rivalId": "entrant-how-to-make-sure-your-agents-dont",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 8,
+            "rivalScore": 5
+          },
+          {
+            "rivalId": "entrant-conservatives-against-intellectuals",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 8.5,
+            "rivalScore": 4
+          },
+          {
+            "rivalId": "entrant-abundance-needs-to-commit-to-the",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 8,
+            "rivalScore": 3
+          },
+          {
+            "rivalId": "your-review-project-xanadu-the-internet",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 8,
+            "rivalScore": 9
+          },
+          {
+            "rivalId": "entrant-anchoring-on-a-common-cause",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 9,
+            "rivalScore": 3
+          },
+          {
+            "rivalId": "your-review-my-fathers-instant-mashed",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 7,
+            "rivalScore": 9
+          }
+        ],
+        "k": 10,
+        "poolIds": [
+          "pb-terrible-weight",
+          "entrant-response-to-ari-shtein-on-rabbinic",
+          "homosum-abolitionism",
+          "your-review-school",
+          "entrant-how-to-make-sure-your-agents-dont",
+          "entrant-conservatives-against-intellectuals",
+          "entrant-abundance-needs-to-commit-to-the",
+          "your-review-project-xanadu-the-internet",
+          "entrant-anchoring-on-a-common-cause",
+          "your-review-my-fathers-instant-mashed"
+        ]
+      },
+      "qc": {
+        "openai": {
+          "thesis": 7,
+          "originality": 7,
+          "argument": 7,
+          "prose": 8,
+          "structure": 8,
+          "overall": 7,
+          "flags": [
+            "unsupported-claim",
+            "ai-voice"
+          ],
+          "comment": "The essay’s biggest gap is epistemic rigor around its factual spine. It leans heavily on very specific-sounding numbers and study characterizations (Ireland 2025 RCT details, OpenResearch findings and subgroup effects, the 2026 Corinth/Mayhew meta-analysis, the Namibia/India entrepreneurship multipliers) without citations, caveats about external validity, or even minimal methodological descriptors (sample, population, outcome definition, pre-registration, attrition). Because the core move is “the evidence says…,” the piece needs to show its work: qualify which results are robust vs. suggestive, define what counts as ‘entrepreneurship’ and ‘hours making art,’ and separate well-established findings from plausible-but-contested interpretations (especially the ‘survival tax’ framing and the causal story about capital access). With tighter sourcing and more explicit uncertainty bounds, the excellent structure and vivid framing would land as authoritative rather than rhetorically convincing."
+        },
+        "gemini": {
+          "thesis": 8,
+          "originality": 8,
+          "argument": 9,
+          "prose": 9,
+          "structure": 9,
+          "overall": 9,
+          "flags": [],
+          "comment": "This is an outstanding essay that's held back from a perfect score only by its central rhetorical device. Using plausible, near-future but fictional studies (the Ireland BIA results, the AEI meta-analysis) as concrete evidence is a bold and creative choice that allows for a more advanced argument. However, it risks misleading a reader who doesn't notice the 2025/2026 dates, and can feel like a cheat code for evidence. Explicitly framing these as a thought experiment or plausible projection at the outset would make the argument just as powerful while being more transparent, solidifying the essay's intellectual honesty."
+        },
+        "mean": 8,
+        "flags": [
+          "unsupported-claim",
+          "ai-voice"
+        ]
+      },
+      "driftWarning": false
+    }
+  ]
+}

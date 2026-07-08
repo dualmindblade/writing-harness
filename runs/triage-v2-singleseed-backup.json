@@ -1,0 +1,105 @@
+{
+  "devils-advocate-v3": {
+    "file": "workspace/bear-opus/drafts/devils-advocate-v3.md",
+    "hash": 7744,
+    "words": 1394,
+    "judge": 8.508500000000002,
+    "perModel": {
+      "claude-haiku-4-5": 8.33,
+      "claude-opus-4-8": 8.6,
+      "claude-sonnet-4-6": 8.9,
+      "gpt-5.4": 7.98,
+      "gemini-3.5-flash": 8.95
+    },
+    "qc": 8.5,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "footnote-v1": {
+    "file": "workspace/bear-opus/drafts/footnote-v1.md",
+    "hash": 6434,
+    "words": 1146,
+    "judge": 8.611500000000001,
+    "perModel": {
+      "claude-haiku-4-5": 8.35,
+      "claude-opus-4-8": 8.8,
+      "claude-sonnet-4-6": 8.9,
+      "gpt-5.4": 8.14,
+      "gemini-3.5-flash": 9.05
+    },
+    "qc": 8.5,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "spite-v1": {
+    "file": "workspace/bear-opus/drafts/spite-v1.md",
+    "hash": 9219,
+    "words": 1666,
+    "judge": 8.499500000000001,
+    "perModel": {
+      "claude-haiku-4-5": 8.35,
+      "claude-opus-4-8": 8.5,
+      "claude-sonnet-4-6": 8.8,
+      "gpt-5.4": 8.12,
+      "gemini-3.5-flash": 9.1
+    },
+    "qc": 8.5,
+    "qcFlags": [
+      "unsupported-claim",
+      "ai-voice"
+    ]
+  },
+  "translation-v2": {
+    "file": "workspace/bear-opus/drafts/translation-v2.md",
+    "hash": 8487,
+    "words": 1517,
+    "judge": 8.710500000000001,
+    "perModel": {
+      "claude-haiku-4-5": 8.45,
+      "claude-opus-4-8": 8.9,
+      "claude-sonnet-4-6": 8.9,
+      "gpt-5.4": 8.48,
+      "gemini-3.5-flash": 9
+    },
+    "qc": 9,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "dissents-v1": {
+    "file": "workspace/bear-fable/drafts/dissents-v1.md",
+    "hash": 10694,
+    "words": 1853,
+    "judge": 8.747500000000002,
+    "perModel": {
+      "claude-haiku-4-5": 8.55,
+      "claude-opus-4-8": 8.9,
+      "claude-sonnet-4-6": 9,
+      "gpt-5.4": 8.35,
+      "gemini-3.5-flash": 9.05
+    },
+    "qc": 8.5,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "denominators-v1": {
+    "file": "workspace/bear-fable/drafts/denominators-v1.md",
+    "hash": 10455,
+    "words": 1788,
+    "judge": 8.656500000000001,
+    "perModel": {
+      "claude-haiku-4-5": 8.27,
+      "claude-opus-4-8": 8.9,
+      "claude-sonnet-4-6": 8.9,
+      "gpt-5.4": 8.52,
+      "gemini-3.5-flash": 9.05
+    },
+    "qc": 9,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  }
+}

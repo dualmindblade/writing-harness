@@ -1,0 +1,191 @@
+{
+  "t0": {
+    "topic": "Does the increasing reliance on algorithmic decision-making represent a new form of objectivity or a dangerous codification of existing biases?",
+    "baseline": {
+      "file": "C:\\code\\writing-harness\\runs\\baselines\\expA-t0.md",
+      "judgeMean": 8.3595,
+      "judgeSd": 0.04879036790187237,
+      "qcMean": 8.5,
+      "qcFlags": [
+        "unsupported-claim"
+      ],
+      "words": 2862
+    },
+    "harness": {
+      "file": "C:\\code\\writing-harness\\workspace\\expA-t0\\drafts\\the-number-said-so-v1.md",
+      "judgeMean": 8.7225,
+      "judgeSd": 0.024748737341529263,
+      "qcMean": 8.5,
+      "qcFlags": [
+        "unsupported-claim"
+      ],
+      "words": 2515
+    }
+  },
+  "t1": {
+    "topic": "Historical revisionism is often condemned as a distortion of the past, but can it also be a necessary corrective to long-dominant and biased narratives?",
+    "baseline": {
+      "file": "C:\\code\\writing-harness\\runs\\baselines\\expA-t1.md",
+      "judgeMean": 7.92725,
+      "judgeSd": 0.042779960261785654,
+      "qcMean": 7.5,
+      "qcFlags": [
+        "ai-voice"
+      ],
+      "words": 2516
+    },
+    "harness": {
+      "file": "C:\\code\\writing-harness\\workspace\\expA-t1\\drafts\\historical-revisionism-v1.md",
+      "judgeMean": 8.60875,
+      "judgeSd": 0.04065863991822593,
+      "qcMean": 8.5,
+      "qcFlags": [
+        "unsupported-claim"
+      ],
+      "words": 2678
+    }
+  },
+  "t2": {
+    "topic": "Is the current trend of reviving and rebooting past cultural products a sign of creative bankruptcy or a new form of myth-making for a fragmented society?",
+    "baseline": {
+      "file": "C:\\code\\writing-harness\\runs\\baselines\\expA-t2.md",
+      "judgeMean": 7.967249999999999,
+      "judgeSd": 0.09227743494484418,
+      "qcMean": 8,
+      "qcFlags": [
+        "unsupported-claim",
+        "ai-voice"
+      ],
+      "words": 2711
+    },
+    "harness": {
+      "file": "C:\\code\\writing-harness\\workspace\\expA-t2\\drafts\\ghosts-on-higher-resolution-screens-v1.md",
+      "judgeMean": 8.153500000000001,
+      "judgeSd": 0.01131370849898477,
+      "qcMean": 7,
+      "qcFlags": [
+        "unsupported-claim"
+      ],
+      "words": 2640
+    }
+  },
+  "t3": {
+    "topic": "The modern pursuit of 'happiness' as a primary life goal is often taken for granted, but does this focus paradoxically lead to greater dissatisfaction and a neglect of more meaningful virtues?",
+    "baseline": {
+      "file": "C:\\code\\writing-harness\\runs\\baselines\\expA-t3.md",
+      "judgeMean": 8.05875,
+      "judgeSd": 0.17147339443773757,
+      "qcMean": 8,
+      "qcFlags": [
+        "ai-voice",
+        "unsupported-claim"
+      ],
+      "words": 2711
+    },
+    "harness": {
+      "file": "C:\\code\\writing-harness\\workspace\\expA-t3\\drafts\\the-wrong-account-v2.md",
+      "judgeMean": 8.0545,
+      "judgeSd": 0.021213203435595972,
+      "qcMean": 8.5,
+      "qcFlags": [
+        "unsupported-claim"
+      ],
+      "words": 2276
+    }
+  },
+  "t4": {
+    "topic": "The popularization of scientific concepts often leads to their misunderstanding; is this a necessary cost of public engagement or a fundamental betrayal of scientific rigor?",
+    "baseline": {
+      "file": "C:\\code\\writing-harness\\runs\\baselines\\expA-t4.md",
+      "judgeMean": 8.324499999999999,
+      "judgeSd": 0.02899137802864871,
+      "qcMean": 8.5,
+      "qcFlags": [
+        "ai-voice"
+      ],
+      "words": 2688
+    },
+    "harness": {
+      "file": "C:\\code\\writing-harness\\workspace\\expA-t4\\drafts\\teaching-people-to-be-wrong-v2.md",
+      "judgeMean": 8.22575,
+      "judgeSd": 0.14177490962790396,
+      "qcMean": 8.5,
+      "qcFlags": [
+        "unsupported-claim",
+        "ai-voice"
+      ],
+      "words": 2366
+    }
+  },
+  "t5": {
+    "topic": "If a universal basic income were implemented, would it unleash a wave of human creativity and entrepreneurship, or would it entrench a culture of passivity and dependence?",
+    "baseline": {
+      "file": "C:\\code\\writing-harness\\runs\\baselines\\expA-t5.md",
+      "judgeMean": 7.726749999999999,
+      "judgeSd": 0.07884240610229906,
+      "qcMean": 8,
+      "qcFlags": [
+        "unsupported-claim"
+      ],
+      "words": 2594
+    },
+    "harness": {
+      "file": "C:\\code\\writing-harness\\workspace\\expA-t5\\drafts\\ubi-the-survival-tax-v2.md",
+      "judgeMean": 8.2425,
+      "judgeSd": 0.01767766952966394,
+      "qcMean": 8.5,
+      "qcFlags": [
+        "unsupported-claim"
+      ],
+      "words": 1822
+    }
+  },
+  "t6": {
+    "topic": "Is the growing movement to grant legal personhood to natural entities like rivers and forests a logical extension of rights theory or a sentimental category error that undermines human responsibility?",
+    "baseline": {
+      "file": "C:\\code\\writing-harness\\runs\\baselines\\expA-t6.md",
+      "judgeMean": 8.323,
+      "judgeSd": 0.09545941546018377,
+      "qcMean": 8,
+      "qcFlags": [
+        "unsupported-claim",
+        "ai-voice"
+      ],
+      "words": 3095
+    },
+    "harness": {
+      "file": "C:\\code\\writing-harness\\workspace\\expA-t6\\drafts\\rights-of-nature-v2.md",
+      "judgeMean": 8.2895,
+      "judgeSd": 0.0035355339059332906,
+      "qcMean": 8.5,
+      "qcFlags": [
+        "unsupported-claim"
+      ],
+      "words": 2836
+    }
+  },
+  "t7": {
+    "topic": "Do modern architectural trends that prioritize minimalist aesthetics and universal design principles risk erasing local cultural identity and the unique character of place?",
+    "baseline": {
+      "file": "C:\\code\\writing-harness\\runs\\baselines\\expA-t7.md",
+      "judgeMean": 8.375,
+      "judgeSd": 0.026162950903901576,
+      "qcMean": 8.5,
+      "qcFlags": [
+        "ai-voice",
+        "unsupported-claim"
+      ],
+      "words": 2935
+    },
+    "harness": {
+      "file": "C:\\code\\writing-harness\\workspace\\expA-t7\\drafts\\glass-box-doesnt-care-v1.md",
+      "judgeMean": 8.38825,
+      "judgeSd": 0.11490485194281372,
+      "qcMean": 8.5,
+      "qcFlags": [
+        "unsupported-claim"
+      ],
+      "words": 2830
+    }
+  }
+}

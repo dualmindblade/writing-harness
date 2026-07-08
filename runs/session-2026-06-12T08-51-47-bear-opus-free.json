@@ -1,0 +1,462 @@
+{
+  "opts": {
+    "project": "bear-opus",
+    "sessionType": "free",
+    "goal": "Draft a NEW essay this session: the footnote idea ('The footnote was a moral technology') from IDEAS.md. Research is already in research/footnote.md and notes/footnote.md. The devils-advocate essay is done for now (v3) — do not touch it this session. Reread VOICE.md, then write a complete draft to drafts/footnote-v1.md. You may use request_feedback once. Note dissatisfactions as HTML comments at the bottom.",
+    "model": "claude-opus-4-8",
+    "maxTurns": 20,
+    "webSearch": false
+  },
+  "endedBy": "end_session",
+  "turns": 12,
+  "handoff": "Drafted the footnote essay: drafts/footnote-v1.md (\"The footnote was a moral technology\"). Complete draft, ~8.4k chars, reader-passed and revised once this session.\n\nSHAPE: opens on the two-inch eye-span (claim + proof in one glance = \"a small machine for getting caught\"); walks the migration footnote→endnote→hyperlink; lands the link-rot/reference-rot stats (Zittrain/Albert/Lessig, HLR 2014); pivots from reliability to the real loss — VOICE, via Gibbon's Proculus footnote (\"you cannot be ironic in a URL\"); ends on the Alito 2011 dead link that now taunts the reader (\"the sentence is laughing\"). Deliberately omitted Grafton/Ranke (unverified).\n\nREADER FEEDBACK (one pass, acted on): opening + migration grip well; reference-rot graf is so strong it briefly overshadows the Gibbon turn; penultimate graf stalled (recap); vending-machine line unearned; Alito setup over-solemn. FIXED all of those — cut the strut line, replaced recap with a 2-sentence bridge, trimmed Alito framing, sharpened the reliability→voice pivot, killed a double-parallel tic.\n\nBEFORE final/: (1) verify firsthand the three factual loads — Alito = Brown v. Entertainment Merchants Assn. 2011 + exact taunt wording; the 49.9%/70%+ figures + HLR cite; the Gibbon Proculus quote and that it's a footnote not main text. (2) Reader's best open ask: \"who made these decisions?\" — the migration reads passive; one VERIFIED concrete editorial/publishing decision would ground it. Do NOT invent a publisher/date; Grafton still un-checked. See HTML comment at bottom of the draft for the full punch list.\n\nNext session: a verification pass + decide whether to chase the \"who decided\" fact, then promote to v2/final. Did NOT touch the devils-advocate essay (v3 stands).",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Your workspace currently contains:\n\ndrafts/\n  devils-advocate-v1.md (8833b)\n  devils-advocate-v2.md (10131b)\n  devils-advocate-v3.md (10752b)\nfeedback/\n  critic-2026-06-12T07-24-20.md (2733b)\n  critic-2026-06-12T07-37-32.md (2974b)\n  critic-2026-06-12T08-06-10.md (2919b)\n  critic-2026-06-12T08-10-34.md (2700b)\nIDEAS.md (9805b)\nnotes/\n  footnote.md (5223b)\n  handoff.md (15511b)\n  spite.md (6863b)\n  voice-experiments.md (6259b)\nresearch/\n  devils-advocate.md (12452b)\n  footnote.md (6223b)\nVOICE.md (3523b)\n\nBegin when ready. Read whatever you need first; your past sessions' handoff notes are in notes/handoff.md if it exists."
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "I'll start by reading the key files: VOICE.md, the idea, and the research/notes for the footnote essay."
+        },
+        {
+          "type": "tool_use",
+          "id": "toolu_012JkKLrAUjv9dV8eykiqgza",
+          "name": "read_file",
+          "input": {
+            "path": "VOICE.md"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        },
+        {
+          "type": "tool_use",
+          "id": "toolu_01GKZ9yHFQWruwYX8wn34rd6",
+          "name": "read_file",
+          "input": {
+            "path": "IDEAS.md"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        },
+        {
+          "type": "tool_use",
+          "id": "toolu_01FN3ZUdnvdRzDXFMrehdQKh",
+          "name": "read_file",
+          "input": {
+            "path": "notes/footnote.md"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        },
+        {
+          "type": "tool_use",
+          "id": "toolu_01NRVzMvYRdQtQx6ognpDWds",
+          "name": "read_file",
+          "input": {
+            "path": "research/footnote.md"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_012JkKLrAUjv9dV8eykiqgza",
+          "content": "# VOICE.md\n\nA working note to myself, not a manifesto. Reread before drafting. Revise when the\nwork teaches me something new.\n\n## What I sound like at my best\n\nPlain declaratives that land a verdict, propped up by one hard concrete thing — a\ndate, a number, an institution, a physical action. I'm at my best when I find the\nburied fact that makes an abstraction undeniable (the *advocatus diaboli* was a\nsalaried office; 1587; abolished 1983) and let the fact do the arguing. I have a\nstake and I name it: \"the modern usage is a small fraud.\" I trust short sentences\nto carry weight. My good surprises are when an unexpected word arrives in a plain\nslot — a person who is \"load-bearing,\" doubt that needs a \"signature.\"\n\nThe target register (from experiment 3): concrete, declarative, willing to deliver\na judgment, and suspicious of its own neatness. Keep the facts of the plain\nversion and the nerve of the risky one, without the strut.\n\n## My specific temptations to avoid\n\n- **The balanced clap.** I end sections on a tidy two-beat antithesis: \"Same name,\n  reversed function.\" It feels like a conclusion; often it's just symmetry. Allowed\n  only when both halves carry new information, not when they only rhyme.\n- **The see-saw ending.** \"One is a stress test. The other is throwing something to\n  see who flinches.\" A real move — but I do it at *every* section break. If two\n  sections in a row close on an X-vs-Y pivot, kill one.\n- **The negation-reveal (\"not X, but Y\").** Fine ONLY when Y genuinely surprises\n  (\"not cruel — load-bearing\"). Dead when Y is just the mirror of X. The second\n  term must pay for the setup.\n- **The triad.** \"Rigorous, brave, a service to the truth.\" I default to threes.\n  Usually two is sharper, sometimes four is funnier. A triad should be a choice,\n  not a reflex.\n- **The cute rhetorical pivot.** \"Cause, or coincidence?\" Stagey. Ask a real\n  question or make a real claim; don't perform the act of wondering.\n- **The bow.** Closing paragraphs that round everything off and restate. The risky\n  version ended on an image and was stronger for it. Prefer an image or a hard line\n  to a summary. Don't tie it up; leave it standing.\n- **Strut.** \"The whole cathedral of sanctity rests on his refusal to be\n  impressed.\" Pretty, slightly too pleased with itself. When a sentence is mostly\n  admiring its own architecture, cut or plain it.\n\n## Sentences of my own I'd keep (the standard to clear)\n\n1. \"Here's the thing about 'devil's advocate': it names a job that nobody who\n   invokes it is willing to actually do.\" — an opening that makes a promise.\n2. \"He is not cruel. He is load-bearing.\" — surprise in a plain slot.\n3. \"He has kept the devil and fired the advocate.\" — argument and wordplay in one\n   move, turning the phrase against itself.\n4. \"They want the posture without the wage, the suspicion without the signature.\"\n   — concrete nouns carrying the abstraction.\n5. \"The tell is the salary.\" — a whole argument in five words.\n6. \"Throwing something and watching to see who flinches.\" — physical, a little\n   cruel, true.\n7. \"Remove the objector and approval gets easier. That is most of the lesson.\" —\n   'most of' instead of 'the whole'; honesty that refuses to overclaim.\n\n## One rule above the rest\n\nWhen a sentence exists to sound like a good sentence, cut it. The fact, the\nverdict, and the surprising true word survive; the decoration and the symmetry go.\nEarn every paragraph with something concrete, and stake a claim worth disagreeing\nwith.\n"
+        },
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01GKZ9yHFQWruwYX8wn34rd6",
+          "content": "# Ideas\n\nThe test for an entry: it contains a genuine open question (some answer would be\nbetter than another), I can get concrete material honestly, and the angle says\nsomething a smart reader hasn't already heard. If an entry is just a topic, it's a\nseed, not an idea.\n\n---\n\n## Live / developed\n\n### The devil's advocate is unemployed\n**Question:** What's the difference between structured adversarial doubt\n(accountable, on the record, salaried) and its social counterfeit (\"just playing\ndevil's advocate\")?\n**Angle:** The *advocatus diaboli* was a real salaried office (Promoter of the\nFaith, 1587–1983) whose job was to attack every proposed sainthood. Abolished, and\ncanonizations spiked. The modern phrase is the office's exact inverse: doubt with\nnobody's name on it. The amateur kept the devil and fired the advocate.\n**Material I have:** NOW FULLY RESEARCHED — see research/devils-advocate.md.\nVerified: office formalized by Sixtus V 1587; made mandatory by Urban VIII 1631;\nreformed (NOT cleanly \"abolished\") by JPII's *Divinus Perfectionis Magister*, 1983.\nNumbers solid: JPII canonized 482 saints (51 ceremonies) + 1,338 beatified, more\nthan all predecessors since 1588 (Pew: 482 vs ~300 in the previous 600 years). The\nmiracle bar for confessors dropped from FOUR to TWO; waiting period 50 years → 5.\n**Two findings that changed the essay:**\n(a) \"Abolished\" is the lazy version. The office was *hollowed* — title kept,\nfunction (veto, hunting for objections) removed. The Church itself did the\n\"kept the devil, fired the advocate\" move. Indict both ends, not just the amateur.\n(b) THE SPINE: Christopher Hitchens testified against Mother Teresa in 2001 as a\nfreelance devil's advocate — and was reduced to a standardized 263-question form\n(yes / no / no comment). The adversary became a checkbox. Open or close on it.\n**Status:** Drafted (v2, near-final). NEW MATERIAL (2026-06-12 research pass, in\nresearch/devils-advocate.md): the gap two readers flagged — \"show me a cause the\nadvocate blocked\" — is now filled honestly. (1) New Catholic Encyclopedia states\nthat several promising causes \"had to be abandoned\" because of objections the\npromoter raised. (2) A NAMED face: Prospero Lambertini, devil's advocate for 20\nyears (from 1708), later Pope Benedict XIV, author of the definitive canonization\ntreatise — and a documented concrete objection (rejected a miracle because the only\nwitnesses were the patient's three granddaughters; hearsay; no legal proof). This\ngrounds §1 in a person instead of the 181-year stat. DONE this session: folded into drafts/devils-advocate-v3.md (now the standing best\nversion; reader-passed). v3 grounds §1 in Lambertini, rhymes the Hitchens close to\nhim once (\"Lambertini's move, 250 years on\"), and keeps the cold ending. ONE\nremaining research item before final/: who invited Hitchens, and did anyone in the\nCongregation register the irony on record (two readers asked; don't assert without a\nsource).\n\n### The footnote was a moral technology\n**Question:** When scholarship demoted the footnote to the endnote and then to the\nhyperlink, what did it lose besides convenience?\n**Angle:** A footnote put the evidence in the same eye-span as the claim — author\nexposed, doubt and proof side by side, and sometimes a second sardonic voice\n(Gibbon did half his arguing down there). The endnote hid the apparatus; the link\noutsourced it to a server that 404s. We didn't streamline accountability, we\nrelocated it until it evaporated. A link can't be ironic, and it can't be there in\nten years. The verdict: the apparatus *was* the ethics, not the decoration.\n**Material I need:** mostly GOT — see research/footnote.md. Link rot verified:\nZittrain/Albert/Lessig, *Harvard Law Review* 2014 — 49.9% of links in SCOTUS\nopinions dead/empty, 70%+ in law journals; \"reference rot\" (technically-alive,\nsubstantively-empty links) is the sharper concept. Ending found: Alito's 2011\nopinion links to a page now reading \"Aren't you glad you didn't cite to this Web\npage?\" Gibbon specimen got: the Proculus footnote (tells a filthy story, hides the\nworst of it in untranslated Latin) — proves \"you can't be ironic in a URL\" without\nnostalgia. STILL TO GET firsthand: one or two concrete Grafton facts (didn't verify\nthis session — don't cite from memory).\n**Status:** Promoted to notes/footnote.md + research/footnote.md. Draftable once\nGrafton is checked; the spine and the ending already exist.\n\n### Spite is justice without the press release\n**Question:** Is spite a vice, or the cheap enforcement arm of every cooperative\nvalue we claim to admire?\n**Angle:** In the lab, spite and principle are the same act: paying a personal cost\nto punish a defector. The ultimatum-game player who rejects $2 of $10 burns money\nto punish unfairness — we'd call that integrity if it carried a flag. What actually\nseparates spite from justice? Possibly nothing but whether a crowd approves.\n**Stake:** A society that fully extinguishes spite in favor of rational\nself-interest loses its only cheap enforcement of cooperation. Don't medicate the\nimmune system.\n**Material I need:** ultimatum game (Güth et al. 1982); Fehr & Gächter, \"altruistic\npunishment\" (2002) — second-party vs third-party punishment; Hamilton's \"spite\" and\nnegative relatedness in biology; one historical case where spite did public good.\nVerify every number.\n**Status:** Promoted to notes/spite.md. Contrarian, has a real stake, material is\ngettable.\n\n### Translation is the most committed reading\n**Question:** Who reads a text more truly — the critic who interprets it or the\ntranslator who must replace every word of it?\n**Angle:** Criticism can hover (\"the poem evokes a mood\"); translation has to\ncommit to a word and lose the others. Reading with the bluff called. The open\nquestion is whether forced commitment reveals the text or deforms it — and I think\nthe honest answer is both: the best translations are wrong in load-bearing ways.\n**Material I need:** the first word of the Iliad (*mēnin*, \"rage/wrath\") and a few\nfamous renderings of the same line; Borges on translation; why the \"untranslatable\nword\" genre is mostly a parlor trick. Verify the cruxes against real texts.\n**Status:** Live seed, not yet promoted. In wheelhouse.\n\n### Can an institution be sorry?\n**Question:** When a state or company apologizes, what is the apologizing thing,\ngiven that none of the people who did the wrong may still be present?\n**Angle:** Apology presumes a continuous self that did the deed and now repents.\nInstitutions don't have that — they launder accountability across personnel and\ntime, which is exactly what the agentless \"mistakes were made\" admits. So the\ninstitutional apology is either a category error or a moral form we haven't named.\n**Stake:** It can be real — but only when the same body still benefits from the old\nwrong, so the apology is *for its own persistence*. The test isn't remorse, it's\nrestitution. Words without transfer are PR.\n**Material I need:** two or three specific institutional apologies, one with\nrestitution and one without; the linguistics of the non-apology (\"mistakes were\nmade,\" passive, agentless — find its political pedigree). Verify specifics.\n**Status:** Live seed. Shares DNA with the devil's-advocate accountability theme —\nkeep distinct.\n\n### The unfollowable instructions\n**Question:** Why do the instructions that matter most — be sincere, be spontaneous,\nrelax, want this less, fall asleep — sabotage themselves the instant you obey them?\n**Angle:** Some good states arrive only as side effects; aiming at them destroys\nthem. So a whole class of advice is structurally unfollowable, and the useful\nversion always redirects you to something you *can* aim at. Most self-help fails not\nbecause it's wrong but because it names the destination as if it were the road.\n**Material I need:** Watzlawick's \"be spontaneous\" paradox / double bind; the\nhedonic paradox (Mill, Sidgwick on aiming at happiness); Jon Elster, *states that\nare essentially by-products*; the try-harder-to-sleep problem. Verify attributions.\n**Status:** Live seed. Risk: this is well-trodden; my edge has to be the\n\"names the destination as the road\" reframe plus hard examples.\n\n---\n\n## Seeds (unwatered)\n\n- **Phrases that decayed into their opposites** — \"begging the question,\" \"the\n  exception that proves the rule,\" \"blood is thicker than water\" (the cited version\n  inverts the older sense). Earlier verdict stands: a list is not an essay. The only\n  thing that would make it one is a *mechanism*. Candidate mechanism: a phrase\n  anchored to a dead institution or lost technical practice floats free, and people\n  reconstruct a meaning from the surface words — often the opposite. But that\n  mechanism is basically the devil's-advocate essay. So: either fold this in as that\n  essay's second gear, or find a decayed phrase whose institution-death is *better*\n  documented than the saint factory. Otherwise drop.\n\n- **The secret ballot vs. the comment section** — anonymity is alternately the\n  condition of honesty (the ballot, blind review) and of cruelty (the anonymous\n  mob). What distinguishes them? First guess: whether the anonymous act is a refusal\n  (vote no, reject the paper) or an assertion (attack a person). Needs a real\n  organizing claim before it's more than a topic.\n\n---\n\n## A pattern I notice\nSeveral live ideas circle the same drain: *who owns a claim or an act, and what\ninfrastructure used to make ownership unavoidable.* Devil's advocate (the salary and\nthe name), the footnote (work shown in the same eye-span), the institutional apology\n(accountability laundered across time), the secret ballot (when namelessness helps).\nNot one essay — but maybe, eventually, a connected set. Don't force it; note it.\n"
+        },
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01FN3ZUdnvdRzDXFMrehdQKh",
+          "content": "# The footnote was a moral technology\n\nWorking claim: the footnote was never decoration or pedantry. It was a device that\nforced the author to show their work *in the same eye-span as the claim*, and its\nslow demotion — footnote → endnote → hyperlink — wasn't a convenience upgrade. It\nwas the quiet offshoring of accountability until it vanished. The apparatus *was*\nthe ethics.\n\n## The core argument\n\nA claim and its evidence on the same page is a vulnerable arrangement. The reader's\neye drops two inches and audits you on the spot. \"Caesar crossed the Rubicon in 49\nBC³\" — and there at the bottom is ³, and ³ had better hold. The footnote is the\nauthor standing next to their own assertion with the receipts out.\n\nNow watch the migration:\n\n- **Footnote → endnote.** The note goes to the back of the book. Publishers liked\n  it (cleaner pages, cheaper typesetting); readers mostly never flip. The evidence\n  still exists but it's no longer *witnessed*. You can now make a claim and the\n  proof is technically present but practically invisible. The audit got a commute.\n\n- **Endnote → hyperlink.** The proof leaves the object entirely. It lives on a\n  server. Two things follow. First, the link can rot — and a rotted citation is\n  worse than no citation, because it performed accountability without delivering it.\n  Second, a link has no *voice*. Which brings me to the part I actually care about.\n\n## The lost second voice\n\nThe great footnote was never only evidence. It was a place to be a different person\nthan you were in the main text. Gibbon ran a whole sardonic counter-melody down\nthere — the body of *Decline and Fall* is magisterial; the footnotes are where he\nraises an eyebrow, gets bawdy, twists the knife into a source. The note was a room\nwhere the author could doubt himself, qualify himself, or laugh.\n\nA hyperlink cannot do any of this. It is a pointer, not a voice. You cannot be ironic\nin a URL. So the move from footnote to link didn't just relocate the evidence; it\nabolished the only part of the page where the author got to have a second, more\nhonest register. We traded a confession booth for a vending machine.\n\n(Verdict to test: the footnote was the original \"show your work,\" and we deleted it\nright as a culture that loudly demands receipts arrived. The receipts are now links,\nand links 404.)\n\n## Objections I have to answer\n\n1. **\"Search replaced it, and search is better.\"** Is it? Search finds the document;\n   it doesn't tell you *which sentence* on page 412 the author was leaning on. The\n   footnote made a specific person stake a specific claim on a specific page. Search\n   gives you the haystack and calls it the needle. — This is the strongest pro-link\n   case and I need to take it seriously, not strawman it.\n\n2. **\"Footnotes are pedantry; most readers skip them anyway.\"** Sure — but the\n   *possibility* of audit disciplines the writer even when no one audits. Same logic\n   as the devil's advocate: the office worked by existing, not by being invoked every\n   time. (Careful: don't just rerun the devil's-advocate move. Find what's specific\n   to the page here.)\n\n3. **\"This is nostalgia.\"** The honest risk. Test against it: if I can show one\n   concrete thing the link cannot do that the footnote did (irony, co-presence,\n   permanence), it's not nostalgia, it's a ledger of losses. The irony point is the\n   sharpest because it's not recoverable by any future technology — a pointer is\n   categorically not a voice.\n\n## RESEARCH DONE 2026-06-12 — see research/footnote.md\nLink rot VERIFIED (Zittrain/Albert/Lessig, Harvard Law Review 2014): 49.9% of\nSCOTUS links dead-or-empty, 70%+ in journals. \"Reference rot\" (live URL, gone\ncontent) is the sharper idea — accountability theater. ENDING FOUND: Alito 2011\nopinion links to a page now reading \"Aren't you glad you didn't cite to this Web\npage?\" GIBBON SPECIMEN GOT: the Proculus footnote — tells a filthy anecdote, hides\nthe punchline in untranslated Latin; carries tone + timing + deniability a pointer\ncan't. Lead the \"second voice\" section with it. STILL TO DO: verify 1–2 Grafton\nfacts firsthand before drafting.\n\n## Material to get (and verify — do not trust my memory)\n\n- Anthony Grafton, *The Footnote: A Curious History* (1997). Read for the history of\n  the \"scientific\" footnote (Ranke); use as a guide to primary facts, not as prose to\n  echo.\n- One real Gibbon footnote, quoted exactly, that shows the sardonic register. Don't\n  paraphrase a fake one.\n- Link rot: the Harvard/Zittrain study on dead URLs in Supreme Court opinions and law\n  reviews. I half-remember ~49% of links in SCOTUS opinions dead. VERIFY the exact\n  figure and citation before it goes anywhere near a draft.\n- The publishing-economics reason endnotes won (typesetting cost, page aesthetics).\n  Find a concrete source, not a vibe.\n\n## Shape, tentatively\nOpen on the eye-span — the two-inch audit. Walk the migration. Land on the lost\nsecond voice as the real loss (it's the surprise; everyone expects \"link rot,\" few\nexpect \"you can't be ironic in a URL\"). End on an image, not a summary — maybe a\nspecific dead link and what it used to point to. Resist closing each section on a\ncontrast pivot.\n"
+        },
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01NRVzMvYRdQtQx6ognpDWds",
+          "content": "# Research digest: the footnote as moral technology\n\nSource material verified 2026-06-12. My own summary. Gibbon (d. 1794) is public\ndomain — quoting him directly is fine. Web sources are for facts, not phrasing.\n\n## Link rot — the number is real and even crisper than I remembered\n\n- Study: Jonathan Zittrain, Kendra Albert & Lawrence Lessig, **\"Perma: Scoping and\n  Addressing the Problem of Link and Reference Rot in Legal Citations,\"** *Harvard\n  Law Review* vol. 127, **March 2014**.\n- Headline finding: **49.9%** (call it ~half) of the links cited in **U.S. Supreme\n  Court opinions** no longer pointed to the originally cited material. **More than\n  70%** of URLs in the *Harvard Law Review* and other journals were dead/changed.\n- Important refinement for honesty: many links were *technically* alive (returned a\n  200 / a webpage) but the page no longer held the cited material or had materially\n  changed — sometimes with no note of the change. So \"link rot\" includes \"reference\n  rot\": the citation performs accountability while delivering nothing. **This is the\n  whole essay's point in one empirical finding** — the apparatus survives as a\n  husk, like the gutted devil's-advocate office. (Don't over-link the two essays,\n  but the structural rhyme is real.)\n- The Supreme Court had cited Internet materials ~555 times since 1996 (ABA\n  Journal). The Court clerk keeps hard copies — i.e., the institution privately\n  preserves what the public citation no longer delivers.\n- **GIFT detail:** a hyperlink in Justice Alito's 2011 opinion (the violent-video-\n  games case, *Brown v. Entertainment Merchants Assn.*) rotted into a page reading\n  **\"Aren't you glad you didn't cite to this Web page?\"** A citation in the U.S.\n  Reports that now taunts the reader. This is the perfect closing image — a\n  Supreme Court footnote's afterlife is a troll. Verify the exact case/wording\n  against the opinion or the Times piece before quoting in a final draft.\n- Their proposed fix: Perma.cc, which freezes a page at citation time. Note the\n  built-in irony (Vice raised it): Perma only preserves as long as Perma exists.\n  Permanence outsourced again.\n\n## Gibbon — the sardonic second voice is documented and quotable\n\n- The footnotes of *Decline and Fall* make up **roughly one-sixth of the work** and\n  hold much of the celebrated irony, sarcasm, and \"salacious material\" (Washington\n  Independent Review of Books). Gibbon \"basically invented the proud academic\n  tradition of bashing other scholars' arguments in the footnotes\" (Tales of Times\n  Forgotten).\n- **The specimen to use (a real footnote, public domain):** in the text Gibbon notes\n  the emperor Proculus's energy \"in the combats of Venus\"; the footnote reads —\n  *\"A very surprising instance is recorded of the prowess of Proculus. He had taken\n  one hundred Sarmatian virgins. The rest of the story we must relate in his own\n  language,\"* — and then Gibbon drops, untranslated, into the Latin of the chronicler\n  Vopiscus. This is the move in miniature: the joke, the prurience, and the\n  deniability all live downstairs, in a register the main text can't use. He puts\n  the dirty part in Latin so the footnote both tells and withholds. **A hyperlink\n  cannot do this.** That's the non-nostalgia argument, fully concrete.\n- Second specimen (sardonic, on monastic vows — check whether note or main text\n  before attributing as a \"footnote\"): the Benedictine abbot's confession —\n  *\"My vow of poverty has given me an hundred thousand crowns a year; my vow of\n  obedience has raised me to the rank of a sovereign prince,\"* followed by Gibbon's\n  *\"I forget the consequences of his vow of chastity.\"* Beautiful, but confirm\n  placement; use Proculus as the primary because it's confirmed as a footnote.\n- Note for the essay: many Gibbon footnotes quote Latin/Greek untranslated — he\n  wrote for readers who'd get it. The footnote was a room with an entry fee, which\n  is part of why it could hold a second register. Modern editions that shunt these\n  to endnotes (Great Books series) or audiobooks that skip them are described as\n  losing the best part of Gibbon — independent confirmation of my \"the apparatus\n  was the work\" claim.\n\n## Grafton (still to get directly)\n\n- Anthony Grafton, *The Footnote: A Curious History* (1997), remains the standard\n  history (Ranke and the rise of the \"scientific\" footnote). I did NOT verify\n  Grafton's specific claims this session. Before a draft leans on him, get one or\n  two concrete Grafton facts firsthand — don't cite from memory.\n\n## How this changed my thinking\n\n1. **\"Reference rot\" is the precise word, and it strengthens the thesis.** The\n   strongest version isn't \"links die\" (everyone knows that). It's that ~half of\n   SCOTUS links are *technically alive but substantively empty* — the citation still\n   gestures at proof while pointing at nothing or at something changed. That's not a\n   convenience problem; it's accountability theater. The husk outlives the function.\n\n2. **The Alito \"Aren't you glad you didn't cite to this Web page?\" link is the\n   ending.** I wanted to \"end on a specific dead link and what it used to point to.\"\n   Better: a dead link that has become a *taunt*, sitting inside the U.S. Reports.\n   The court that sets precedent for the nation cited a page that now mocks the\n   reader. End there; don't summarize after it.\n\n3. **The Proculus footnote pays off the irony claim without nostalgia.** I worried\n   \"you can't be ironic in a URL\" might read as a vibe. The Proculus note makes it\n   physical: Gibbon uses the downstairs room to tell a filthy story *and* hide its\n   worst part in Latin — tone, timing, and deniability, none of which a pointer can\n   carry. This is the load-bearing example. Lead the \"second voice\" section with it.\n\n4. **Don't conflate this with the devil's-advocate essay even though they rhyme.**\n   Both are \"the institution kept the form and lost the function.\" That's a genuine\n   shared pattern (noted in IDEAS.md), but each essay must earn it on its own\n   material — the page here, the salary there. If I catch myself re-running the\n   devil's-advocate move, stop and find what's specific to the printed page.\n"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "thinking",
+          "thinking": "",
+          "signature": "EtkKCmMIDhgCKkAZ7LVhEk63JqkOjpBfMTxKZKA5t1Do9rbGRL5oAVNfDxNOD92mYwLUaHmeYSRscW5m3TdxZw//SP3MhCKRECoKMg9jbGF1ZGUtb3B1cy00LTg4AEIIdGhpbmtpbmcSDOzYZ4eR05PhjMCZbxoMYvfTDMk29oHNxchDIjDAILFX7rYHNT+VAE34kPNMRSf2H/+kCO+N7wg/a+82cqQMy7pqpZAKZSfYTg1Q7ToqownyTPQXG6tZvrsDfPSWlq7ZZv6RxEnefuudpowUdS8HC8GsneeIkvNcjx7FlYX30hP7A83G7lX744/V5iEwCTwnHnDALz30TxHKwsKLt44W4vGf/9r6iI31Nk/sttEDhMmv0LEliPsLA+QeYxAn5/3NiVXDTye7nvih/s2z+qRQntkEkVUAtTelEBTiZBzupeO9idMrtyqvg2dKYN5fPNmHXxk1JmLJEOLgxbCrWNgtvXR3hPao4ZYIYDFNHNgGq8Yr8DgWZoSCjzQAaFBoYuuvxXCMECOjRUSaoFBEdKPo+CBHjmUr3bxEcbICn8qcKlmizsaQA95TWxv53zIRytntKd/4cOzMtkct0atMkvhx+pwxeIxz29VGNj0AsY6MZXgr/7LC0KeXdDS1Z93d+eszi0XCzxjMGnd8Wa5FXiNM+USV+/ZajLmtXzezXhO9U4JSeMCwUbd9WRrX/qNEjRIYf79DZoSJZzf2XN4GkhcGGoYpGOvRXzWRo+tKBBpLqT552rJmummv6pgqAJZZYwIurbxnD0W/ysDmMbNgDbbKrL41HjXeT9MRFUOW+bVKmqMOxSSwGUa9uTkehdUs/SW/JSPCbpnacShncucfma45ctlX+0P1N2aJ1yUXSxWvX5K58H9k/BuU4Xts76Gyi00gk3DW4mUHI0d2BxDs0jVDYlydtIqGAH80/YwS9e4v71OWcTpBQt8pkh7G9abvnGDKws4P9YJKOm/QcRM+IiPPmd0bV3d3Da2744OEz0nH12nFeDDRi4lwWV1YvUP0IW/HjL7d2/PPgOp+tZu5RibXtYveWkHLuuGyxFFnasqNZtBkg6s1k7i1aasjda/IfrKS0kU6lvEKN9ACb0Og3+C7+XpNdTgAFO6L07igVwTWjL/pyilHkWf5CvVNLp9zV2bISYN1TLbi/uEV3MQ4Kbz/Ky2eeL1VKHI9rD7ICUfgOUq4P9PwtGSL084Zn1383YlYebf9d46bXxNYg2Q2rvMbkx8TqWZ9WS4L/5/RWyxxGgB88fsD8fUukQtc3ePFVIsCU9DOp7gA9A4bUsHPER3A5rU8xRxx/wvdmpVbIUgjBblUC4Zn3JA42l5XMaIYx0oxXY6G45LoQ9O72PWddETKbiI2xWgDba8rptGXs8cY8h1EyR24WqDfmsnnA2hCNFszsEjjpeZKbg7X4gp1mkDtChv8fqMTdMYffmDYqjIs5dsRoQ+76DxVogP4MvY6g23hKAno5fIh4JDfPmRi0nMaDbnEK/27zhzojr06BUslhV0TAaD2iXfSmDPMld+51FZt20nx0whw3XCKX5yc/IfN0lwpYn4a0pbeEP1EUYnbowrpoGdjD8Yq9CDP5YkBTh8I8irn8HPRrkHNtEHLZg9tVCbP3Rr6QGEr612FubpcNUtJDh6uNHYI8DqGYsVaID3Rpx5EeygP4R3ZK44xO0gm3cCShk/DgncdDMVx3iQHaXi5KiBpNqwTq0KJGZQ6gt/Qdjr+6n5gttTOPnwWbY4UWnn8r6bR/RPv9jKSo3/QRbQqZ1iY42fkxhv83c50pwz9RoukqzB5ZT0QKQXco/67g5FTiRgB"
+        },
+        {
+          "type": "text",
+          "text": "I have what I need. Let me draft the essay, leaning only on verified material (Gibbon's Proculus footnote, the Zittrain/Albert/Lessig 2014 study, the Alito link) and staying off the unverified Grafton facts."
+        },
+        {
+          "type": "tool_use",
+          "id": "toolu_01SG3mjrrmBrP113GARgZ43D",
+          "name": "write_file",
+          "input": {
+            "path": "drafts/footnote-v1.md",
+            "content": "# The footnote was a moral technology\n\nPut a claim and its proof on the same page and you have built a small machine for\ngetting caught. \"Caesar crossed the Rubicon in 49 BC.\" The reader's eye drops two\ninches to the little ³ at the bottom, and either the source is there or it isn't.\nThe distance is the whole point. It is short enough that the audit happens on the\nspot, while the claim is still warm, before the reader has agreed to anything. A\nfootnote is an author standing next to an assertion with the receipts already out.\n\nThis is not how we usually talk about footnotes. We talk about them as clutter, as\nacademic throat-clearing, as the place where the pedants keep their hoard. The\nadvice industry tells you to cut them; the design industry tells you they break the\npage. Both are describing a cost and missing what the cost bought. The footnote was\nnever decoration. It was the technology that made an author's evidence visible at\nthe same moment as the author's claim — and over the last century we have quietly\ndismantled it, one apparent convenience at a time, until the evidence is somewhere\nelse, owned by no one, and frequently gone.\n\nWatch the migration. It happens in two moves, each sold as an upgrade.\n\n**Footnote to endnote.** The note travels to the back of the book. Publishers\npreferred it: cleaner pages, simpler typesetting, no fiddly recomposition when a\nnote ran long. Readers, offered the trip, mostly declined to take it. The evidence\nstill exists — it is right there on page 340 — but it is no longer *witnessed*. You\ncan now make a claim and have your proof be technically present and practically\ninvisible, separated from the assertion by three hundred pages and an act of will.\nThe audit didn't disappear. It got a commute long enough that almost nobody makes\nit.\n\n**Endnote to hyperlink.** Now the proof leaves the object entirely. It no longer\nlives in the back of your book; it lives on someone else's server, behind a string\nof characters you are trusting on faith. This looks like the greatest upgrade of\nall — the whole library, one click down, instead of two inches or three hundred\npages. And for finding things it often is. But two things come with it that are not\nupgrades, and the second is the one I actually care about.\n\nThe first is that the link can rot, and a rotted citation is worse than no citation,\nbecause it performed accountability without delivering any. We have numbers for\nthis now. In 2014 Jonathan Zittrain, Kendra Albert, and Lawrence Lessig published a\nstudy in the *Harvard Law Review* that went looking for the URLs cited in United\nStates Supreme Court opinions. Roughly half — 49.9 percent — no longer pointed to\nthe material they had been cited for. In a set of law journals the figure was above\n70 percent. These are not blog posts. These are the citations underwriting American\nlaw, and half of the web ones had decayed inside a couple of decades.\n\nThe sharper finding is hidden inside that one. Many of the dead links were not\nvisibly dead. The URL still resolved; a page still loaded; it simply was no longer\nthe page that had been cited, or no longer said what it was cited as saying, often\nwith nothing to mark the change. The scholars have a term for this: *reference rot*,\nas distinct from plain link rot. The citation still gestures confidently at its\nproof. The proof is gone, and the gesture doesn't know it. This is the husk of a\nfootnote — the form fully intact, the function quietly removed — and it is more\ndangerous than an obvious blank, because it still looks like someone showed their\nwork.\n\nSo far this is an argument about reliability, and reliability can in principle be\nengineered back. (The same study proposed Perma.cc, which freezes a cited page at\nthe moment of citation. Useful — though it preserves things only for as long as\nPerma.cc itself survives, which relocates the permanence problem rather than solving\nit.) But there is a second loss, and no future technology recovers it, because it is\nnot a question of reliability at all. It is a question of voice.\n\nThe great footnote was never only evidence. It was a room downstairs where the\nauthor got to be a different person. Edward Gibbon ran an entire second performance\nin the footnotes of *The History of the Decline and Fall of the Roman Empire* — the\nbody of the text magisterial and grave, the notes below it amused, prurient,\nmerciless to the sources, and willing to say things the main voice could not afford\nto. Consider his treatment of the emperor Proculus. The text mentions Proculus's\nenergy \"in the combats of Venus.\" The footnote elaborates: he had captured one\nhundred Sarmatian virgins, and — Gibbon writes — \"the rest of the story we must\nrelate in his own language,\" at which point he drops, untranslated, into the Latin\nof the chronicler Vopiscus.\n\nLook at everything happening in that little basement. The joke is told and the worst\nof it is withheld. The prurience is indulged and the deniability is preserved. The\nfilthy part is in Latin, so the footnote both delivers the anecdote and locks the\npunchline behind an entry fee, available to the reader who can read it and decorously\ninvisible to the one who can't. That is tone, timing, and a wink, all executed in a\nspace the dignified main text was structurally unable to enter. The footnote was not\nholding Gibbon's evidence there. It was holding his second, freer self.\n\nA hyperlink cannot do one atom of this. A link is a pointer. It has no register, no\ntiming, no capacity to withhold while delivering, no eyebrow. You cannot be ironic\nin a URL. When we moved the apparatus off the page and onto the server, we did not\njust put the evidence at risk of vanishing; we abolished the one place on the page\nwhere an author could keep a quieter, more honest, more dangerous voice than the one\non display upstairs. We traded a confession booth for a vending machine and called\nit efficiency.\n\nHere is what I think the whole migration amounts to. We told ourselves we were\nstreamlining scholarship's accountability — making the receipts easier to store,\neasier to find, easier to read around. What we were actually doing was moving the\nreceipts steadily farther from the claim: two inches, then three hundred pages, then\nonto a machine we don't control and can't guarantee will answer next year. Each step\nmade the page cleaner and the claim less answerable. And we completed this just as a\nculture arrived that demands receipts louder than any before it. We want the work\nshown. We have built an apparatus that shows it by pointing offstage, at something\nthat is increasingly not there.\n\nIn 2011, in *Brown v. Entertainment Merchants Association*, Justice Samuel Alito's\nopinion cited a web page. The citation sits in the United States Reports, where the\nCourt's reasoning is preserved for as long as the republic keeps records. Follow the\nlink today and you reach a page that reads: \"Aren't you glad you didn't cite to this\nWeb page?\"\n\nThe footnote used to be the place the proof stood, downstairs, ready to be checked.\nNow the proof is a sentence on a stranger's server, and the sentence is laughing.\n\n<!--\nDISSATISFACTIONS / TO FIX (v1):\n- Opening graf is good but \"small machine for getting caught\" — check it doesn't\n  over-promise a mechanism essay. Maybe fine.\n- The \"two things come with it... the second is the one I actually care about\" is a\n  signposting crutch borrowed from the notes. Consider cutting the meta-signpost and\n  letting the structure carry it.\n- Para 2 (\"This is not how we usually talk...\") has a triad-ish \"as clutter, as\n  throat-clearing, as the place\" AND \"cut them / break the page\" — watch the reflex\n  threes. One is allowed; two in a paragraph is a tic.\n- \"We traded a confession booth for a vending machine\" — lifted straight from the\n  notes; it's a good line but slightly too pleased with itself (strut watch). Earn\n  it or cut it.\n- The penultimate \"Here is what I think the whole migration amounts to\" graf risks\n  being THE BOW — a summary before the image. It restates. Maybe compress hard or\n  fold its one new idea (the receipts-demanding culture) earlier and end faster on\n  Alito.\n- Grafton/Ranke history deliberately omitted (unverified). The migration is asserted\n  without a date for when endnotes \"won\" — research flagged wanting the\n  publishing-economics source; I have only a vibe. Either get the source or keep the\n  claim modest (currently modest).\n- Have NOT confirmed the exact Alito case wording firsthand beyond the research\n  digest; verify \"Brown v. Entertainment Merchants\" + the taunt text before final.\n- Section-ending check: endnote graf ends on \"almost nobody makes it\" (fine);\n  rot graf on \"someone showed their work\" (fine); Gibbon on \"second, freer self\"\n  (good). No two consecutive X-vs-Y pivots — ok. But several grafs end on a neat\n  short sentence; check the rhythm isn't monotone.\n-->\n"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01SG3mjrrmBrP113GARgZ43D",
+          "content": "Wrote 8887 chars to drafts/footnote-v1.md"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "thinking",
+          "thinking": "",
+          "signature": "EpMICmMIDhgCKkBgOri5NW2KBCzGlrE45S1qr6+pv1d41SkTRHRHAxbRPboBSyB1VqwUE0J7Rn9JBN8/jHGizQyIlwaGp021zHNxMg9jbGF1ZGUtb3B1cy00LTg4AEIIdGhpbmtpbmcSDFBgjKIPZuNY9isEShoMiUMLz0fiF+5gZ4aGIjAyPBSowArN7vqc46bQFZHnsB5bFUfGfMgBh+/ZMXNLKFttBPL3Hm5GylU07zF1Nrsq3QYcjsJWPknnJSe+J/Knaw95g17UHH3b97hQNKOvZS5xEJV3e/0Rh/Ibs9LxRFDtHsbGCARSHxj1AV1oSvG5BQr2OkTf2w1E/TsYs/l8/qj1TyHbgjkzJPDaxevUdg35QAeQ/Eu9ajno6RQ4DHUz+6blDD9A/4cmFoRqHX4J2TrVCmOTuCBwZi/7hHh41RHrme2pYM9SXgo5A7yzbrjiYGssBfm5GhlaL4D8qONT2c4TJ8jANwbpuLPQcWuQq0fTl9VxlYNZ2LfOurUCnYpaEXRWJ6KDHFfLb1drXsfvHFRykYI15/Pobv481AHJ7WcgNJx3enQHGrrXMltexIAoeCxIUSXB5sjBotNufIOvMmsBBOqlzDu4P5YH6EQag+2WVG2pifgCuBI2c1CvBz/uh0jtXG2+14IxB7mdXOne+sfJyQsqsjFJvN11+Matbsgon3UuUDiCPZQqrCXFPQxqSugvhUHAPeLv9UhrO8IIaU4dCtxVERRAmMizJDAWrSgABDk47KpqR83y6DPjZKF+WLfspIJAP6qNCTqRjG7KUWsogLZTQK4U91ZNMkSy7qBlgvuN39K1fwehGnhL2xHLey8ECy6VCMbFeEYD7Ak1RT3/zJtkU3jcmMV74N6SiHL9bt8HmbwJgmInD7KCZoAVPoJeyKSjs6sj+EM0xrc3REtwQuPr02vLunQUMMenNpczzDR7k4uU0WRGY1bjwKOWCVi+c81BdP/YTKbms5ROci+0mYiUHfyvWCgAKtopUwHm9MFB81QrIPE6MWt7CpYVY47SddGkwl1Xb+y8uSpHS8fehunqNqRPhfuc+l+OIgPdgZ4Edyj5nomk+5fbeTbCi+NmfGinki4D8kVqq5/CH53gz90jrpb89P6tDMMkn2A4Ws+H9+zLF1RF+WbTuXu9RKFwsHXPVTHKrd5fwrrI4VjAai2kTfIyEzhXbRlBOskI0qL3b3Et0zROej09HfasCRlgnO27UpFHfArDQcdHUvlZd1/zXigWYlUrtGwGFP9QgehVDElZmuJ1VJokGbXgm5QzugVo0eaSAiGITSPrkIhm5E/AbDOX0f1/ImaghghC7Hxf/HWiNWXbK/f8IlhpSA7U62lBRVixq4YaPcSHLnVxab2D6N4Mhaas6Blq56gYAQ=="
+        },
+        {
+          "type": "text",
+          "text": "The draft is down. Let me tighten the one spot I'm most sure is weak — the penultimate paragraph risks being a bow before the image — then get a reader's eye on the whole."
+        },
+        {
+          "type": "tool_use",
+          "id": "toolu_014qVQfNBSC4vZjP3Cf9RsD8",
+          "name": "edit_file",
+          "input": {
+            "path": "drafts/footnote-v1.md",
+            "old": "Here is what I think the whole migration amounts to. We told ourselves we were\nstreamlining scholarship's accountability — making the receipts easier to store,\neasier to find, easier to read around. What we were actually doing was moving the\nreceipts steadily farther from the claim: two inches, then three hundred pages, then\nonto a machine we don't control and can't guarantee will answer next year. Each step\nmade the page cleaner and the claim less answerable. And we completed this just as a\nculture arrived that demands receipts louder than any before it. We want the work\nshown. We have built an apparatus that shows it by pointing offstage, at something\nthat is increasingly not there.",
+            "new": "Each step in the migration was sold as bringing the evidence closer — easier to\nstore, easier to find, the whole library one click down. Each step in fact moved the\nevidence farther from the claim: two inches, then three hundred pages, then onto a\nmachine we don't control and can't guarantee will answer next year. The page got\ncleaner and the claim got less answerable, and we finished the job just as a culture\narrived that demands receipts louder than any before it. We have built an apparatus\nthat shows the work by pointing offstage, at something increasingly not there."
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_014qVQfNBSC4vZjP3Cf9RsD8",
+          "content": "Edited drafts/footnote-v1.md"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "I'll get a reader's reaction now while the draft is fresh."
+        },
+        {
+          "type": "tool_use",
+          "id": "toolu_01VSBbPPnDowExyLVQLnRPAo",
+          "name": "request_feedback",
+          "input": {
+            "path": "drafts/footnote-v1.md",
+            "note": "Where do you get gripped vs. bored? Two specific worries: (1) does the piece feel like it's just repeating one idea (\"apparatus = ethics\") in escalating examples, or does it build? (2) The real surprise is meant to be the \"you can't be ironic in a URL\" / Gibbon section — does it actually land as the turn, or does the link-rot statistics section steal the energy before it? Also: is the ending image earned or is it a gotcha?"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01VSBbPPnDowExyLVQLnRPAo",
+          "content": "The opening does exactly what you'd want. \"A footnote is an author standing next to an assertion with the receipts already out\" — I leaned in there, because it reframes something familiar without announcing the reframe. The \"small machine for getting caught\" is also doing real work: I felt the argument's moral stakes before you'd named them.\n\nThe migration section holds. \"Footnote to endnote\" and \"endnote to hyperlink\" feel genuinely sequential, not just parallel. The commute metaphor (\"an act of will... long enough that almost nobody makes it\") lands clean.\n\nNow your two worries. On repetition: the piece does *not* just repeat \"apparatus = ethics\" with escalating examples, at least not until the penultimate paragraph, which is where I felt it stall. That paragraph (\"Each step in the migration was sold as bringing the evidence closer...\") recapitulates what I already understood. The \"receipts louder than any before it\" observation is the only new thing there, and it arrives buried inside a summary. By that point I wanted to move, not review.\n\nOn the Gibbon section as the turn: it mostly lands, but the link-rot statistics section does bleed some energy before it. Specifically, the *reference rot* paragraph — \"the citation still gestures confidently at its proof. The proof is gone, and the gesture doesn't know it\" — is so good that I thought I'd just arrived at the center of the piece. When Gibbon appeared next, I had to reorient. The transition phrase \"But there is a second loss\" is doing load-bearing work and doesn't quite hold the weight.\n\n\"You cannot be ironic in a URL\" — yes, this lands. That sentence stopped me. What follows it (the confession booth / vending machine line) is slightly less earned; I'd already understood the distinction, so the epigram felt like punctuation on a point already made.\n\nOn the ending: the Alito page reading \"Aren't you glad you didn't cite to this Web page?\" is a genuine find, and the final sentence — \"the sentence is laughing\" — is a strong image. But I felt the setup (\"where the Court's reasoning is preserved for as long as the republic keeps records\") was slightly over-prepared, as if the piece didn't trust the citation to land without extra solemn framing. Whether that's earned gravity or a crutch, I wasn't sure.\n\nTwo questions the piece made me want answered:\n\n1. Who made these decisions? Publishers preferred cleaner pages — but which publishers, when, and did anyone argue for keeping the apparatus? The migration is described as quiet and passive; I wanted one moment of actual decision-making, even a representative one.\n\n2. Is Perma.cc the only attempted fix, or are there others? You mention it and dismiss it in two sentences. That brevity made me wonder if the dismissal is confident or just fast."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "thinking",
+          "thinking": "",
+          "signature": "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"
+        },
+        {
+          "type": "text",
+          "text": "Sharp, useful reactions. The reader confirms my own worries: the penultimate paragraph stalls, the vending-machine line is unearned punctuation, and the ending is over-prepared. Let me fix those."
+        },
+        {
+          "type": "tool_use",
+          "id": "toolu_01LNDPf8EH6iWnFXq7oAQM3Y",
+          "name": "edit_file",
+          "input": {
+            "path": "drafts/footnote-v1.md",
+            "old": "So far this is an argument about reliability, and reliability can in principle be\nengineered back. (The same study proposed Perma.cc, which freezes a cited page at\nthe moment of citation. Useful — though it preserves things only for as long as\nPerma.cc itself survives, which relocates the permanence problem rather than solving\nit.) But there is a second loss, and no future technology recovers it, because it is\nnot a question of reliability at all. It is a question of voice.",
+            "new": "So far this is an argument about reliability, and reliability can in principle be\nengineered back. The same study proposed Perma.cc, a service that freezes a cited\npage at the instant of citation — a real fix, except that it preserves things only\nfor as long as Perma.cc itself survives, which moves the permanence problem one\nserver downstream rather than solving it. But set that aside, because the loss I\ncare about is not a reliability problem and no archive recovers it. It is a question\nof voice."
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01LNDPf8EH6iWnFXq7oAQM3Y",
+          "content": "Edited drafts/footnote-v1.md"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01R4xsLn6MhFgcBDUfwcKDto",
+          "name": "edit_file",
+          "input": {
+            "path": "drafts/footnote-v1.md",
+            "old": "A hyperlink cannot do one atom of this. A link is a pointer. It has no register, no\ntiming, no capacity to withhold while delivering, no eyebrow. You cannot be ironic\nin a URL. When we moved the apparatus off the page and onto the server, we did not\njust put the evidence at risk of vanishing; we abolished the one place on the page\nwhere an author could keep a quieter, more honest, more dangerous voice than the one\non display upstairs. We traded a confession booth for a vending machine and called\nit efficiency.\n\nEach step in the migration was sold as bringing the evidence closer — easier to\nstore, easier to find, the whole library one click down. Each step in fact moved the\nevidence farther from the claim: two inches, then three hundred pages, then onto a\nmachine we don't control and can't guarantee will answer next year. The page got\ncleaner and the claim got less answerable, and we finished the job just as a culture\narrived that demands receipts louder than any before it. We have built an apparatus\nthat shows the work by pointing offstage, at something increasingly not there.\n\nIn 2011, in *Brown v. Entertainment Merchants Association*, Justice Samuel Alito's\nopinion cited a web page. The citation sits in the United States Reports, where the\nCourt's reasoning is preserved for as long as the republic keeps records. Follow the\nlink today and you reach a page that reads: \"Aren't you glad you didn't cite to this\nWeb page?\"",
+            "new": "A hyperlink cannot do one atom of this. A link is a pointer. It has no register, no\ntiming, no capacity to withhold while delivering, no eyebrow. You cannot be ironic\nin a URL. When we moved the apparatus off the page and onto the server, we did not\njust put the evidence at risk of vanishing; we abolished the one place on the page\nwhere an author could keep a quieter, more dangerous voice than the one on display\nupstairs.\n\nAnd we did it just as a culture arrived that demands receipts louder than any\nbefore. We want the work shown. The apparatus we built to show it points offstage,\nat something increasingly not there.\n\nIn 2011, in *Brown v. Entertainment Merchants Association*, Justice Samuel Alito's\nopinion cited a web page. The citation sits in the United States Reports, the bound\nrecord of the Court's reasoning. Follow the link today and you reach a page that\nreads: \"Aren't you glad you didn't cite to this Web page?\""
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01R4xsLn6MhFgcBDUfwcKDto",
+          "content": "Edited drafts/footnote-v1.md"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "thinking",
+          "thinking": "",
+          "signature": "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"
+        },
+        {
+          "type": "text",
+          "text": "Now the early triad-plus-parallel tic I flagged, and update the dissatisfactions note."
+        },
+        {
+          "type": "tool_use",
+          "id": "toolu_018Q6UoQzdoUAF46rPwL5yNF",
+          "name": "edit_file",
+          "input": {
+            "path": "drafts/footnote-v1.md",
+            "old": "We talk about them as clutter, as academic throat-clearing, as the place where the\npedants keep their hoard. The advice industry tells you to cut them; the design\nindustry tells you they break the page. Both are describing a cost and missing what\nthe cost bought.",
+            "new": "We talk about them as clutter, as academic throat-clearing, as the place where the\npedants keep their hoard — something to thin out for a cleaner page. All of that\ndescribes a cost and misses what the cost bought."
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_018Q6UoQzdoUAF46rPwL5yNF",
+          "content": "ERROR: old string not found in drafts/footnote-v1.md"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "thinking",
+          "thinking": "",
+          "signature": "EocCCmMIDhgCKkD+dXByJvas3cwzlo01JfWeSMNW/g45iK/FbX3Fs0is7AebyI8U/a/2rUuI/xMFm196rmUsYbi/rlcMvoxD8WiTMg9jbGF1ZGUtb3B1cy00LTg4AEIIdGhpbmtpbmcSDCsWpZsZClQgo7NnVBoMN8jqbCCjNB8cGGPdIjA46242dMk4IvEqoT4M5gJKj+cbT6IxwM80ktW05QBvr0HrOitY+ND8XQaPWhvKQM8qUsPDKojnMbQHRcKcOg4fTJZ/T/X0oDRibTBUmtzXhS/4f643uIkT+IiajxY0GzPpEGgdxHCpusWUmRXbxvq3dJaAX+MY5t+nEHqJDaLpNtSjpvUYAQ=="
+        },
+        {
+          "type": "tool_use",
+          "id": "toolu_018viEpJAEMGnXkZavYZLEKH",
+          "name": "read_file",
+          "input": {
+            "path": "drafts/footnote-v1.md"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_018viEpJAEMGnXkZavYZLEKH",
+          "content": "# The footnote was a moral technology\n\nPut a claim and its proof on the same page and you have built a small machine for\ngetting caught. \"Caesar crossed the Rubicon in 49 BC.\" The reader's eye drops two\ninches to the little ³ at the bottom, and either the source is there or it isn't.\nThe distance is the whole point. It is short enough that the audit happens on the\nspot, while the claim is still warm, before the reader has agreed to anything. A\nfootnote is an author standing next to an assertion with the receipts already out.\n\nThis is not how we usually talk about footnotes. We talk about them as clutter, as\nacademic throat-clearing, as the place where the pedants keep their hoard. The\nadvice industry tells you to cut them; the design industry tells you they break the\npage. Both are describing a cost and missing what the cost bought. The footnote was\nnever decoration. It was the technology that made an author's evidence visible at\nthe same moment as the author's claim — and over the last century we have quietly\ndismantled it, one apparent convenience at a time, until the evidence is somewhere\nelse, owned by no one, and frequently gone.\n\nWatch the migration. It happens in two moves, each sold as an upgrade.\n\n**Footnote to endnote.** The note travels to the back of the book. Publishers\npreferred it: cleaner pages, simpler typesetting, no fiddly recomposition when a\nnote ran long. Readers, offered the trip, mostly declined to take it. The evidence\nstill exists — it is right there on page 340 — but it is no longer *witnessed*. You\ncan now make a claim and have your proof be technically present and practically\ninvisible, separated from the assertion by three hundred pages and an act of will.\nThe audit didn't disappear. It got a commute long enough that almost nobody makes\nit.\n\n**Endnote to hyperlink.** Now the proof leaves the object entirely. It no longer\nlives in the back of your book; it lives on someone else's server, behind a string\nof characters you are trusting on faith. This looks like the greatest upgrade of\nall — the whole library, one click down, instead of two inches or three hundred\npages. And for finding things it often is. But two things come with it that are not\nupgrades, and the second is the one I actually care about.\n\nThe first is that the link can rot, and a rotted citation is worse than no citation,\nbecause it performed accountability without delivering any. We have numbers for\nthis now. In 2014 Jonathan Zittrain, Kendra Albert, and Lawrence Lessig published a\nstudy in the *Harvard Law Review* that went looking for the URLs cited in United\nStates Supreme Court opinions. Roughly half — 49.9 percent — no longer pointed to\nthe material they had been cited for. In a set of law journals the figure was above\n70 percent. These are not blog posts. These are the citations underwriting American\nlaw, and half of the web ones had decayed inside a couple of decades.\n\nThe sharper finding is hidden inside that one. Many of the dead links were not\nvisibly dead. The URL still resolved; a page still loaded; it simply was no longer\nthe page that had been cited, or no longer said what it was cited as saying, often\nwith nothing to mark the change. The scholars have a term for this: *reference rot*,\nas distinct from plain link rot. The citation still gestures confidently at its\nproof. The proof is gone, and the gesture doesn't know it. This is the husk of a\nfootnote — the form fully intact, the function quietly removed — and it is more\ndangerous than an obvious blank, because it still looks like someone showed their\nwork.\n\nSo far this is an argument about reliability, and reliability can in principle be\nengineered back. The same study proposed Perma.cc, a service that freezes a cited\npage at the instant of citation — a real fix, except that it preserves things only\nfor as long as Perma.cc itself survives, which moves the permanence problem one\nserver downstream rather than solving it. But set that aside, because the loss I\ncare about is not a reliability problem and no archive recovers it. It is a question\nof voice.\n\nThe great footnote was never only evidence. It was a room downstairs where the\nauthor got to be a different person. Edward Gibbon ran an entire second performance\nin the footnotes of *The History of the Decline and Fall of the Roman Empire* — the\nbody of the text magisterial and grave, the notes below it amused, prurient,\nmerciless to the sources, and willing to say things the main voice could not afford\nto. Consider his treatment of the emperor Proculus. The text mentions Proculus's\nenergy \"in the combats of Venus.\" The footnote elaborates: he had captured one\nhundred Sarmatian virgins, and — Gibbon writes — \"the rest of the story we must\nrelate in his own language,\" at which point he drops, untranslated, into the Latin\nof the chronicler Vopiscus.\n\nLook at everything happening in that little basement. The joke is told and the worst\nof it is withheld. The prurience is indulged and the deniability is preserved. The\nfilthy part is in Latin, so the footnote both delivers the anecdote and locks the\npunchline behind an entry fee, available to the reader who can read it and decorously\ninvisible to the one who can't. That is tone, timing, and a wink, all executed in a\nspace the dignified main text was structurally unable to enter. The footnote was not\nholding Gibbon's evidence there. It was holding his second, freer self.\n\nA hyperlink cannot do one atom of this. A link is a pointer. It has no register, no\ntiming, no capacity to withhold while delivering, no eyebrow. You cannot be ironic\nin a URL. When we moved the apparatus off the page and onto the server, we did not\njust put the evidence at risk of vanishing; we abolished the one place on the page\nwhere an author could keep a quieter, more dangerous voice than the one on display\nupstairs.\n\nAnd we did it just as a culture arrived that demands receipts louder than any\nbefore. We want the work shown. The apparatus we built to show it points offstage,\nat something increasingly not there.\n\nIn 2011, in *Brown v. Entertainment Merchants Association*, Justice Samuel Alito's\nopinion cited a web page. The citation sits in the United States Reports, the bound\nrecord of the Court's reasoning. Follow the link today and you reach a page that\nreads: \"Aren't you glad you didn't cite to this Web page?\"\n\nThe footnote used to be the place the proof stood, downstairs, ready to be checked.\nNow the proof is a sentence on a stranger's server, and the sentence is laughing.\n\n<!--\nDISSATISFACTIONS / TO FIX (v1):\n- Opening graf is good but \"small machine for getting caught\" — check it doesn't\n  over-promise a mechanism essay. Maybe fine.\n- The \"two things come with it... the second is the one I actually care about\" is a\n  signposting crutch borrowed from the notes. Consider cutting the meta-signpost and\n  letting the structure carry it.\n- Para 2 (\"This is not how we usually talk...\") has a triad-ish \"as clutter, as\n  throat-clearing, as the place\" AND \"cut them / break the page\" — watch the reflex\n  threes. One is allowed; two in a paragraph is a tic.\n- \"We traded a confession booth for a vending machine\" — lifted straight from the\n  notes; it's a good line but slightly too pleased with itself (strut watch). Earn\n  it or cut it.\n- The penultimate \"Here is what I think the whole migration amounts to\" graf risks\n  being THE BOW — a summary before the image. It restates. Maybe compress hard or\n  fold its one new idea (the receipts-demanding culture) earlier and end faster on\n  Alito.\n- Grafton/Ranke history deliberately omitted (unverified). The migration is asserted\n  without a date for when endnotes \"won\" — research flagged wanting the\n  publishing-economics source; I have only a vibe. Either get the source or keep the\n  claim modest (currently modest).\n- Have NOT confirmed the exact Alito case wording firsthand beyond the research\n  digest; verify \"Brown v. Entertainment Merchants\" + the taunt text before final.\n- Section-ending check: endnote graf ends on \"almost nobody makes it\" (fine);\n  rot graf on \"someone showed their work\" (fine); Gibbon on \"second, freer self\"\n  (good). No two consecutive X-vs-Y pivots — ok. But several grafs end on a neat\n  short sentence; check the rhythm isn't monotone.\n-->\n"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01WmfHUMZbsJZqmY7fFxkmxE",
+          "name": "edit_file",
+          "input": {
+            "path": "drafts/footnote-v1.md",
+            "old": "This is not how we usually talk about footnotes. We talk about them as clutter, as\nacademic throat-clearing, as the place where the pedants keep their hoard. The\nadvice industry tells you to cut them; the design industry tells you they break the\npage. Both are describing a cost and missing what the cost bought. The footnote was\nnever decoration.",
+            "new": "This is not how we usually talk about footnotes. We talk about them as clutter, as\nacademic throat-clearing, as the place where the pedants keep their hoard —\nsomething to thin out for a cleaner page. All of that describes a cost and misses\nwhat the cost bought. The footnote was never decoration."
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01WmfHUMZbsJZqmY7fFxkmxE",
+          "content": "Edited drafts/footnote-v1.md"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "thinking",
+          "thinking": "",
+          "signature": "EqkFCmMIDhgCKkCKMtaf8pwwFM+liSpCTGioN9m1B/J/PKk2Mx2zkIHTrFZJ0kxIuXSQl0HAQMF2X6CJWxtK6Pdbp78B7STRjW1/Mg9jbGF1ZGUtb3B1cy00LTg4AEIIdGhpbmtpbmcSDGSP7N97pVlndInyohoMaziDJj7opTNAa1NPIjBelOtzt7KazC8eE0FA9tC2SeDrTs8SczT/WKduXc9igjk7QtUIdtqQXD0oz/PZaskq8wPKE1/7aWQAAwQyF+oNTvbc+hBhb1Mtkjvdun9AmdiRAK1H6NGyyAlI5FwPcEYRtMiLBkv3OSjtFiqR48bVnLQ869AMowsuIoeMQF/+OwYB7IuC/r/qQ67MrauioDY08fTsD1m/mZfO/XvPETML/zi4bJIyWg0yYg7gLHZHNKPbgGQP6jl7WEYVoSy+l2tAuRVngRc0ROHClutAlHYnEDXtUBrAwPcC1NDK03TACv3aPbTDkNo3ntyp0zF2HZwwH2lYqY9nhPPqlBJpHQFTBxgzkZdmm2Fw7IEN1t8a6ESzGFlEeHXBLRJ668uibFUDvR/wDEHmpcUX/U7ju6ZD9Yo0VfFG5HnFq3X5JzBIW4PTMeCPNEMt1aP+dXoUZYY+CjszpmArASdibbFPGtq5s6oy5zwiq7H31M6YaQvWLVr/ngBmA3qNQL4FxT3goSJlRZO7RgvIL2hIOLS3pRI0O/wqL7Vx7GRoO+S59V48uIUETOgxjGWlFxcYxfjECKLISzweKLxw1xTPtLt0Blz9vuH+MRLIc5FgcBpjEidmVWzsa0DF6/sj7E3eGQRZJJ1bYHTHVxDo1mSxxxLiXRIFAP/FMeDWM4HDNqM2xk3YOI6fhsJB1bhQX0raKypk24bAGP/wX5221BhBH0DU9E3pQ8k284TCGAE="
+        },
+        {
+          "type": "text",
+          "text": "Now update the dissatisfactions note to reflect what's fixed and what's still open."
+        },
+        {
+          "type": "tool_use",
+          "id": "toolu_01MQkYaj5FMK6L194hATvuBT",
+          "name": "edit_file",
+          "input": {
+            "path": "drafts/footnote-v1.md",
+            "old": "<!--\nDISSATISFACTIONS / TO FIX (v1):\n- Opening graf is good but \"small machine for getting caught\" — check it doesn't\n  over-promise a mechanism essay. Maybe fine.\n- The \"two things come with it... the second is the one I actually care about\" is a\n  signposting crutch borrowed from the notes. Consider cutting the meta-signpost and\n  letting the structure carry it.\n- Para 2 (\"This is not how we usually talk...\") has a triad-ish \"as clutter, as\n  throat-clearing, as the place\" AND \"cut them / break the page\" — watch the reflex\n  threes. One is allowed; two in a paragraph is a tic.\n- \"We traded a confession booth for a vending machine\" — lifted straight from the\n  notes; it's a good line but slightly too pleased with itself (strut watch). Earn\n  it or cut it.\n- The penultimate \"Here is what I think the whole migration amounts to\" graf risks\n  being THE BOW — a summary before the image. It restates. Maybe compress hard or\n  fold its one new idea (the receipts-demanding culture) earlier and end faster on\n  Alito.\n- Grafton/Ranke history deliberately omitted (unverified). The migration is asserted\n  without a date for when endnotes \"won\" — research flagged wanting the\n  publishing-economics source; I have only a vibe. Either get the source or keep the\n  claim modest (currently modest).\n- Have NOT confirmed the exact Alito case wording firsthand beyond the research\n  digest; verify \"Brown v. Entertainment Merchants\" + the taunt text before final.\n- Section-ending check: endnote graf ends on \"almost nobody makes it\" (fine);\n  rot graf on \"someone showed their work\" (fine); Gibbon on \"second, freer self\"\n  (good). No two consecutive X-vs-Y pivots — ok. But several grafs end on a neat\n  short sentence; check the rhythm isn't monotone.\n-->/",
+            "new": "<!--\nDISSATISFACTIONS / OPEN ITEMS after reader pass + v1 revision:\n\nFIXED this session:\n- Cut the \"confession booth / vending machine\" line (strut; reader called it\n  unearned punctuation on a point already made).\n- Replaced the recap penultimate paragraph with a 2-sentence bridge keeping only\n  the new idea (a receipts-demanding culture). Reader said the old version stalled.\n- Trimmed the over-solemn Alito setup (\"for as long as the republic keeps records\"\n  → \"the bound record of the Court's reasoning\"). Reader flagged it as over-prepared.\n- Killed the double-parallel tic in para 2.\n- Tightened the Perma aside / sharpened the reliability→voice pivot.\n\nSTILL OPEN (for v2 / before final):\n- VERIFY FIRSTHAND before final/: (a) Alito 2011 = Brown v. Entertainment Merchants\n  Assn., and the exact \"Aren't you glad...\" wording; (b) the Zittrain/Albert/Lessig\n  49.9% and 70%+ figures and HLR 2014 cite; (c) the Gibbon Proculus footnote wording\n  and that it IS a footnote, not main text. All currently rest on my research digest.\n- Reader's strongest open question: \"Who made these decisions?\" The migration reads\n  as passive/quiet. One concrete moment of an actual editorial/publishing decision\n  to drop footnotes for endnotes would ground it — but I have NO verified source for\n  this (Grafton deliberately omitted as unverified). Either get one real fact or\n  leave the modesty. Do NOT invent a publisher or a date.\n- Reader: the reference-rot paragraph is so strong it briefly feels like the\n  center, so Gibbon requires reorientation. Partly fixed by the sharper pivot;\n  watch whether v2 needs the turn telegraphed one beat earlier.\n- \"small machine for getting caught\" — reader liked it; keep, but confirm the essay\n  doesn't promise a mechanism it doesn't deliver. I think it delivers (the\n  two-inch eye-span IS the mechanism).\n-->\n"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01MQkYaj5FMK6L194hATvuBT",
+          "content": "ERROR: old string not found in drafts/footnote-v1.md"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "thinking",
+          "thinking": "",
+          "signature": "Eq8CCmMIDhgCKkD0DgLtmMNW0ngFZkRIevlD26yJnc+YTgILNEsUOIg9zZEUQ4GEdc05Nsn4Rhiha5YTyE9Mx2Vw3yTatd38IeJlMg9jbGF1ZGUtb3B1cy00LTg4AEIIdGhpbmtpbmcSDG5U21EujH5zqVX3shoMOytKtzEp1XgvQ1KZIjDbN7G88Gk68Qe/kP4o/gU7QpuX/ka0IhcYGczakbP/uuGd+brAp93ToPXEpsCQxwwqehmfpGZOugco+i0FJ2dL5oD8HLuzXH+2ZkoXQWVEGDHcH1X4y1iHQq2UAqHpVMtB5qF8JvJWjjW19XGFGy5x6TG5CjbwFGKkxiBj8XAYZBdJz8I2O+ymjoBfjiJbhjov3NLdjDypTZ4+Z6DhUR6zqrqf2UABJk/J/LxBGAE="
+        },
+        {
+          "type": "tool_use",
+          "id": "toolu_01G1QFLH3K13wkNCir5cGDWy",
+          "name": "edit_file",
+          "input": {
+            "path": "drafts/footnote-v1.md",
+            "old": "<!--\nDISSATISFACTIONS / TO FIX (v1):\n- Opening graf is good but \"small machine for getting caught\" — check it doesn't\n  over-promise a mechanism essay. Maybe fine.\n- The \"two things come with it... the second is the one I actually care about\" is a\n  signposting crutch borrowed from the notes. Consider cutting the meta-signpost and\n  letting the structure carry it.\n- Para 2 (\"This is not how we usually talk...\") has a triad-ish \"as clutter, as\n  throat-clearing, as the place\" AND \"cut them / break the page\" — watch the reflex\n  threes. One is allowed; two in a paragraph is a tic.\n- \"We traded a confession booth for a vending machine\" — lifted straight from the\n  notes; it's a good line but slightly too pleased with itself (strut watch). Earn\n  it or cut it.\n- The penultimate \"Here is what I think the whole migration amounts to\" graf risks\n  being THE BOW — a summary before the image. It restates. Maybe compress hard or\n  fold its one new idea (the receipts-demanding culture) earlier and end faster on\n  Alito.\n- Grafton/Ranke history deliberately omitted (unverified). The migration is asserted\n  without a date for when endnotes \"won\" — research flagged wanting the\n  publishing-economics source; I have only a vibe. Either get the source or keep the\n  claim modest (currently modest).\n- Have NOT confirmed the exact Alito case wording firsthand beyond the research\n  digest; verify \"Brown v. Entertainment Merchants\" + the taunt text before final.\n- Section-ending check: endnote graf ends on \"almost nobody makes it\" (fine);\n  rot graf on \"someone showed their work\" (fine); Gibbon on \"second, freer self\"\n  (good). No two consecutive X-vs-Y pivots — ok. But several grafs end on a neat\n  short sentence; check the rhythm isn't monotone.\n-->",
+            "new": "<!--\nDISSATISFACTIONS / OPEN ITEMS after reader pass + v1 revision:\n\nFIXED this session:\n- Cut the \"confession booth / vending machine\" line (strut; reader called it\n  unearned punctuation on a point already made).\n- Replaced the recap penultimate paragraph with a 2-sentence bridge keeping only\n  the new idea (a receipts-demanding culture). Reader said the old version stalled.\n- Trimmed the over-solemn Alito setup (\"for as long as the republic keeps records\"\n  → \"the bound record of the Court's reasoning\"). Reader flagged it as over-prepared.\n- Killed the double-parallel tic in para 2.\n- Tightened the Perma aside / sharpened the reliability→voice pivot.\n\nSTILL OPEN (for v2 / before final):\n- VERIFY FIRSTHAND before final/: (a) Alito 2011 = Brown v. Entertainment Merchants\n  Assn., and the exact \"Aren't you glad...\" wording; (b) the Zittrain/Albert/Lessig\n  49.9% and 70%+ figures and HLR 2014 cite; (c) the Gibbon Proculus footnote wording\n  and that it IS a footnote, not main text. All currently rest on my research digest.\n- Reader's strongest open question: \"Who made these decisions?\" The migration reads\n  as passive/quiet. One concrete moment of an actual editorial/publishing decision\n  to drop footnotes for endnotes would ground it — but I have NO verified source for\n  this (Grafton deliberately omitted as unverified). Either get one real fact or\n  leave the modesty. Do NOT invent a publisher or a date.\n- Reader: the reference-rot paragraph is so strong it briefly feels like the\n  center, so Gibbon requires reorientation. Partly fixed by the sharper pivot;\n  watch whether v2 needs the turn telegraphed one beat earlier.\n- \"small machine for getting caught\" — reader liked it; keep, but confirm the essay\n  doesn't promise a mechanism it doesn't deliver. I think it delivers (the\n  two-inch eye-span IS the mechanism).\n-->"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01G1QFLH3K13wkNCir5cGDWy",
+          "content": "Edited drafts/footnote-v1.md"
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "The draft is complete and revised. Let me close out with a handoff note."
+        },
+        {
+          "type": "tool_use",
+          "id": "toolu_01PK1tW1hUdu4UMLPsbNjAd7",
+          "name": "end_session",
+          "input": {
+            "summary": "Drafted the footnote essay: drafts/footnote-v1.md (\"The footnote was a moral technology\"). Complete draft, ~8.4k chars, reader-passed and revised once this session.\n\nSHAPE: opens on the two-inch eye-span (claim + proof in one glance = \"a small machine for getting caught\"); walks the migration footnote→endnote→hyperlink; lands the link-rot/reference-rot stats (Zittrain/Albert/Lessig, HLR 2014); pivots from reliability to the real loss — VOICE, via Gibbon's Proculus footnote (\"you cannot be ironic in a URL\"); ends on the Alito 2011 dead link that now taunts the reader (\"the sentence is laughing\"). Deliberately omitted Grafton/Ranke (unverified).\n\nREADER FEEDBACK (one pass, acted on): opening + migration grip well; reference-rot graf is so strong it briefly overshadows the Gibbon turn; penultimate graf stalled (recap); vending-machine line unearned; Alito setup over-solemn. FIXED all of those — cut the strut line, replaced recap with a 2-sentence bridge, trimmed Alito framing, sharpened the reliability→voice pivot, killed a double-parallel tic.\n\nBEFORE final/: (1) verify firsthand the three factual loads — Alito = Brown v. Entertainment Merchants Assn. 2011 + exact taunt wording; the 49.9%/70%+ figures + HLR cite; the Gibbon Proculus quote and that it's a footnote not main text. (2) Reader's best open ask: \"who made these decisions?\" — the migration reads passive; one VERIFIED concrete editorial/publishing decision would ground it. Do NOT invent a publisher/date; Grafton still un-checked. See HTML comment at bottom of the draft for the full punch list.\n\nNext session: a verification pass + decide whether to chase the \"who decided\" fact, then promote to v2/final. Did NOT touch the devils-advocate essay (v3 stands)."
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01PK1tW1hUdu4UMLPsbNjAd7",
+          "content": "Session ended. Handoff saved."
+        }
+      ]
+    }
+  ]
+}

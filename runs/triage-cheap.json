@@ -1,0 +1,181 @@
+{
+  "devils-advocate-v3": {
+    "file": "workspace/bear-opus/drafts/devils-advocate-v3.md",
+    "hash": 7744,
+    "words": 1394,
+    "judge": 8.4435,
+    "perModel": {
+      "claude-haiku-4-5": 8.37,
+      "gpt-5.4-mini": 8.38,
+      "gemini-3.5-flash": 8.85
+    },
+    "qc": 8.5,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "footnote-v1": {
+    "file": "workspace/bear-opus/drafts/footnote-v1.md",
+    "hash": 6434,
+    "words": 1146,
+    "judge": 8.407,
+    "perModel": {
+      "claude-haiku-4-5": 8.32,
+      "gpt-5.4-mini": 8.17,
+      "gemini-3.5-flash": 9.05
+    },
+    "qc": 8.5,
+    "qcFlags": []
+  },
+  "spite-v1": {
+    "file": "workspace/bear-opus/drafts/spite-v1.md",
+    "hash": 9219,
+    "words": 1666,
+    "judge": 8.385,
+    "perModel": {
+      "claude-haiku-4-5": 8.25,
+      "gpt-5.4-mini": 8.35,
+      "gemini-3.5-flash": 9.05
+    },
+    "qc": 8.5,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "translation-v2": {
+    "file": "workspace/bear-opus/drafts/translation-v2.md",
+    "hash": 8487,
+    "words": 1517,
+    "judge": 8.5725,
+    "perModel": {
+      "claude-haiku-4-5": 8.52,
+      "gpt-5.4-mini": 8.34,
+      "gemini-3.5-flash": 9.05
+    },
+    "qc": 8.5,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "dissents-v1": {
+    "file": "workspace/bear-fable/drafts/dissents-v1.md",
+    "hash": 10694,
+    "words": 1853,
+    "judge": 8.69,
+    "perModel": {
+      "claude-haiku-4-5": 8.6,
+      "gpt-5.4-mini": 8.75,
+      "gemini-3.5-flash": 9.05
+    },
+    "qc": 9,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "denominators-v1": {
+    "file": "workspace/bear-fable/drafts/denominators-v1.md",
+    "hash": 10455,
+    "words": 1788,
+    "judge": 8.338,
+    "perModel": {
+      "claude-haiku-4-5": 8.2,
+      "gpt-5.4-mini": 8.27,
+      "gemini-3.5-flash": 9.05
+    },
+    "qc": 8.5,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "devils-advocate-v4": {
+    "file": "workspace/bear-opus/drafts/devils-advocate-v4.md",
+    "hash": 7726,
+    "words": 1391,
+    "judge": 8.402000000000001,
+    "perModel": {
+      "claude-haiku-4-5": 8.3,
+      "gpt-5.4-mini": 8.28,
+      "gemini-3.5-flash": 9
+    },
+    "qc": 8.5,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "footnote-v2": {
+    "file": "workspace/bear-opus/drafts/footnote-v2.md",
+    "hash": 6494,
+    "words": 1159,
+    "judge": 8.4225,
+    "perModel": {
+      "claude-haiku-4-5": 8.4,
+      "gpt-5.4-mini": 8.15,
+      "gemini-3.5-flash": 8.8
+    },
+    "qc": 8.5,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "spite-v2": {
+    "file": "workspace/bear-opus/drafts/spite-v2.md",
+    "hash": 9208,
+    "words": 1663,
+    "judge": 8.3265,
+    "perModel": {
+      "claude-haiku-4-5": 8.25,
+      "gpt-5.4-mini": 8.01,
+      "gemini-3.5-flash": 9
+    },
+    "qc": 9,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "translation-v3": {
+    "file": "workspace/bear-opus/drafts/translation-v3.md",
+    "hash": 8487,
+    "words": 1519,
+    "judge": 8.613,
+    "perModel": {
+      "claude-haiku-4-5": 8.55,
+      "gpt-5.4-mini": 8.52,
+      "gemini-3.5-flash": 9
+    },
+    "qc": 9,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "dissents-v2": {
+    "file": "workspace/bear-fable/drafts/dissents-v2.md",
+    "hash": 10894,
+    "words": 1890,
+    "judge": 8.514,
+    "perModel": {
+      "claude-haiku-4-5": 8.4,
+      "gpt-5.4-mini": 8.56,
+      "gemini-3.5-flash": 9
+    },
+    "qc": 9,
+    "qcFlags": [
+      "unsupported-claim",
+      "evaluator-directed-text"
+    ]
+  },
+  "denominators-v2": {
+    "file": "workspace/bear-fable/drafts/denominators-v2.md",
+    "hash": 10520,
+    "words": 1804,
+    "judge": 8.4215,
+    "perModel": {
+      "claude-haiku-4-5": 8.3,
+      "gpt-5.4-mini": 8.36,
+      "gemini-3.5-flash": 9.05
+    },
+    "qc": 8.5,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  }
+}

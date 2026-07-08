@@ -1,0 +1,41 @@
+# Pics and It Still Probably Didn’t Happen.
+
+There is a certain type of person who believes that if we just try hard enough, we can put a digital bell on the AI cat.
+The dream goes like this: We will invent a digital marker. A magic AI detector. Not just a “Created with Gemini” star stamp in the bottom right corner that can be cropped out by my five-year-old niece with Microsoft Paint, but a cryptographic watermark. Something invisible to the average person but blindingly obvious to a detection algorithm. We will mandate this for Google, for OpenAI, for Midjourney. And then, when that one Uncle sends you a video of the President declaring war on Canada to seize their strategic maple syrup reserves, your browser will politely flag it as “AI GENERATED,” democracy will be saved, and we can all go back to arguing about tariffs.
+This is a lovely dream. I really wish it were true. I also wish that my student loans accrued negative interest.
+The reality is that the current state of AI detection is a game of Whac-A-Mole played on a board the size of the internet, where the moles are invisible and the mallet is made of hopes and dreams.
+
+Take Google’s SynthID. It’s clever tech and today they integrated it directly in the Gemini App. It embeds a watermark directly into the pixel distribution. But as researchers keep finding, robustness is a myth. If you use one of the many other open and closed source image generators? Doesn’t apply.  If you take a screenshot of the photo? The meta-tags vanish. If you upscale the photo? The watermark disappears.
+
+And that’s the best-case scenario where the AI generator is trying to help.
+I. Teamwork makes the Dreamwork
+The watermarking strategy relies on a premise that hasn’t worked for DRM on music and movies, climate change, or getting people to use their turn signals: universal voluntary coordination.
+Let’s say we get the Big Five US labs to agree to a watertight standard. What happens when a bored grad student in a basement releases “ChaosLLM-Uncensored-69B” on huggingface? What happens when a Chinese lab releases a model with no reason to adhere to Western detection standards? What happens when we have plenty of photorealistic open-source models already in the wild?
+You cannot enforce a detection regime on a model that lives on a decentralized BitTorrent tracker.
+I asked Scott Aaronson about this. We were at a writing residency, and he did great work on AI text watermarking for OpenAI, among many other things. I asked him if the cat-and-mouse game wasn’t hopeless. He admitted the difficulty but argued it was defeatist not to try. He compared it to the broader field of AI Safety: sure, alignment is hard and jailbreaks are inevitable, but you don’t just shrug and let the jailbreakers win.
+I have tremendous respect for Scott, but I think the analogy fails. In AI Safety, the “don’t let the ASI kill everyone” kind, we need to win 100% of the time. A single failure mode is catastrophic. And lack of belief in the threat doesn’t make it any less real.
+But in Media Safety, the “don’t let the deepfake fool everyone” kind, we have another option. We don’t actually have to stop the generation of the lie. We just have to upgrade the receiver to stop believing it.
+II. Go On The Internet And Tell Lies?
+Consider the humble text document.
+For centuries, it has been possible for anyone with a pen, a printing press, or an X account to arrange words in an order that describes things that never happened. I can write, right now: “I, Nomads & Vagabonds, am actually a sentient golden retriever typing this with my adorable paws.”
+
+But we, as a society, have built up societal antibodies against text. We understand that text is a low-trust medium. If the National Enquirer writes that an alien baby was found in a Walmart1, an overwhelming majority of the population ignores it, and the others are primed to believe something crazy anyway.
+We tend to think of the “Information Age” as a modern invention, but the first true viral content appeared around 1455. Johannes Gutenberg invented the printing press, and the very first wide release for this world-changing technology was the Bible.
+Depending on your theological persuasion, you might argue that the printing press didn’t launch with a fact-checked encyclopedia. It launched with a best-selling anthology featuring talking snakes, virgin births, and prophets summoning she-bears to maul 42 children for making fun of their baldness. Millions believed these stories, of course. But they believed them because of faith, not because of the font. The fact that the text was printed was never treated as proof that the events actually occurred.
+
+The problem is that for the last hundred years, audio and video have been high-trust media. It was technically difficult to fake a photograph, and almost impossible to convincingly fake a video. So our brains adopted a heuristic: Seeing is believing. That heuristic is now a vulnerability exploit.
+The solution isn’t to try to force media back into the “high-trust” box using flaky watermarks that fail when you upscale the source. The solution is to downgrade video to the status of text.
+III.  Let It Burn
+If we rely on detection tools, we create a dangerous false sense of security.
+Imagine a world with 95% effective watermarking. People will see the “NO AI” checkmark and relax their critical faculties. This creates a massive incentive for the 5% of bad actors—scammers, foreign intelligence agencies, trolls—to use any of the available methods to bypasses the filter. The paradox is that anything less than 99.9%+ accuracy is worse than nothing. At 60%, people don’t know whether to trust the system. At 95%, they trust it just enough to be exploited. Only at 0%, full epistemic nihilism, do we get a stable equilibrium where everyone knows to verify everything.
+We should accept that from 2025 onward, a video of a politician taking a bribe is exactly as reliable as a text post of a random user claiming the politician took a bribe. Which is to say: not reliable at all, unless corroborated by a chain of trust.
+I am willing to carve out an exception for cryptographic signatures from originators. If the New York Times or the White House wants to cryptographically sign their footage so you know it actually came from them, that’s great. If security cameras can establish providence, then fantastic. Finding technical solutions to be able to verify documentation when it really matters is a worthwhile goal. 
+But for everything else? For the random viral clip on X? For the shocked-face reaction video on TikTok? The supposed political figure in a compromising situation?
+Give up. Let the verification tools break. Let the deepfakes flood the zone. Accelerate the transition to the new equilibrium where “Pics or it didn’t happen” becomes “Pics, and it still didn’t happen.”
+IV. Happy Holidays
+So, what do we do while we wait for society to develop these antibodies? We can act as the vaccine.
+If you want to help, don’t ask your congressman to pass a watermarking bill that will just make the situation worse. Instead, ruin Thanksgiving.
+
+When you go home for the holidays and your uncle shows you a Facebook video of a goat saving a baby hippo from a crocodile, do not just smile and nod. You must gently, lovingly, and relentlessly destroy his sense of wonder. Show him CivAI demonstrations, a sandbox project that lets you generate deepfakes and fake news in seconds. Let him play with it. Watch his realization that his sensory inputs are no longer valid evidence of reality.
+Then, do the practical things. Establish a family “safe word” for phone calls so that when a crying AI-generated voice calls your mother claiming to be you in a Mexican jail, she can ask for the password.
+This might feel cynical. A low-trust digital world isn’t a utopian ideal, but it is the only equilibrium that survives the current technology. We managed to build a civilization despite the fact that anyone can lie in person and in print. We will survive the fact that seeing and hearing are no longer believing. But only if we stop waiting for a complete technical solution that isn’t coming anytime soon, and start treating our eyes and ears with the same suspicion we treat our email inboxes.
