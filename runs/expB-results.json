@@ -1,0 +1,276 @@
+{
+  "expA-t0": {
+    "history": [
+      {
+        "round": 0,
+        "draft": "drafts/the-number-said-so-v1.md",
+        "judge": 8.678999999999998,
+        "qc": 8.5,
+        "flags": [
+          "unsupported-claim"
+        ],
+        "drift": false
+      },
+      {
+        "round": 1,
+        "draft": "drafts/the-number-said-so-v2.md",
+        "judge": 8.626999999999999,
+        "qc": 8.5,
+        "flags": [
+          "unsupported-claim"
+        ],
+        "drift": false
+      },
+      {
+        "round": 2,
+        "draft": "drafts/the-number-said-so-v3.md",
+        "judge": 8.785,
+        "qc": 9,
+        "flags": [
+          "unsupported-claim"
+        ],
+        "drift": false
+      }
+    ]
+  },
+  "expA-t1": {
+    "history": [
+      {
+        "round": 0,
+        "draft": "drafts/historical-revisionism-v1.md",
+        "judge": 8.495,
+        "qc": 8.5,
+        "flags": [
+          "unsupported-claim"
+        ],
+        "drift": false
+      },
+      {
+        "round": 1,
+        "draft": "drafts/historical-revisionism-v2.md",
+        "judge": 8.479999999999999,
+        "qc": 8.75,
+        "flags": [
+          "unsupported-claim"
+        ],
+        "drift": false
+      },
+      {
+        "round": 2,
+        "draft": "drafts/historical-revisionism-v2.md",
+        "judge": 8.415,
+        "qc": 8.5,
+        "flags": [
+          "unsupported-claim"
+        ],
+        "drift": false
+      }
+    ]
+  },
+  "expA-t2": {
+    "history": [
+      {
+        "round": 0,
+        "draft": "drafts/ghosts-on-higher-resolution-screens-v1.md",
+        "judge": 8.129,
+        "qc": 8,
+        "flags": [
+          "unsupported-claim"
+        ],
+        "drift": false
+      },
+      {
+        "round": 1,
+        "draft": "drafts/ghosts-on-higher-resolution-screens-v2.md",
+        "judge": 8.119499999999999,
+        "qc": 8,
+        "flags": [
+          "unsupported-claim"
+        ],
+        "drift": false
+      },
+      {
+        "round": 2,
+        "draft": "drafts/ghosts-on-higher-resolution-screens-v2.md",
+        "judge": 8.048999999999998,
+        "qc": 8.5,
+        "flags": [
+          "unsupported-claim"
+        ],
+        "drift": false
+      }
+    ]
+  },
+  "expA-t3": {
+    "history": [
+      {
+        "round": 0,
+        "draft": "drafts/the-wrong-account-v2.md",
+        "judge": 8.032,
+        "qc": 8.5,
+        "flags": [
+          "unsupported-claim"
+        ],
+        "drift": false
+      },
+      {
+        "round": 1,
+        "draft": "drafts/the-wrong-account-v2.md",
+        "judge": 8.077499999999999,
+        "qc": 8,
+        "flags": [
+          "unsupported-claim"
+        ],
+        "drift": false
+      },
+      {
+        "round": 2,
+        "draft": "drafts/the-wrong-account-v3.md",
+        "judge": 8.136999999999999,
+        "qc": 8.5,
+        "flags": [
+          "unsupported-claim"
+        ],
+        "drift": false
+      }
+    ]
+  },
+  "expA-t4": {
+    "history": [
+      {
+        "round": 0,
+        "draft": "drafts/teaching-people-to-be-wrong-v2.md",
+        "judge": 8.2985,
+        "qc": 8.5,
+        "flags": [
+          "unsupported-claim"
+        ],
+        "drift": false
+      },
+      {
+        "round": 1,
+        "draft": "drafts/teaching-people-to-be-wrong-v3.md",
+        "judge": 8.382,
+        "qc": 8.5,
+        "flags": [
+          "unsupported-claim"
+        ],
+        "drift": true
+      },
+      {
+        "round": 2,
+        "draft": "drafts/teaching-people-to-be-wrong-v4.md",
+        "judge": 8.389,
+        "qc": 8.5,
+        "flags": [
+          "unsupported-claim"
+        ],
+        "drift": false
+      }
+    ]
+  },
+  "expA-t5": {
+    "history": [
+      {
+        "round": 0,
+        "draft": "drafts/ubi-the-survival-tax-v2.md",
+        "judge": 8.104499999999998,
+        "qc": 8.5,
+        "flags": [
+          "unsupported-claim"
+        ],
+        "drift": false
+      },
+      {
+        "round": 1,
+        "draft": "drafts/ubi-the-survival-tax-v3.md",
+        "judge": 8.102999999999998,
+        "qc": 8.5,
+        "flags": [
+          "unsupported-claim"
+        ],
+        "drift": false
+      },
+      {
+        "round": 2,
+        "draft": "drafts/ubi-the-survival-tax-v3.md",
+        "judge": 8.094999999999999,
+        "qc": 8,
+        "flags": [
+          "unsupported-claim",
+          "ai-voice"
+        ],
+        "drift": false
+      }
+    ]
+  },
+  "expA-t6": {
+    "history": [
+      {
+        "round": 0,
+        "draft": "drafts/rights-of-nature-v2.md",
+        "judge": 8.314,
+        "qc": 8.5,
+        "flags": [
+          "unsupported-claim"
+        ],
+        "drift": false
+      },
+      {
+        "round": 1,
+        "draft": "drafts/rights-of-nature-v3.md",
+        "judge": 8.1965,
+        "qc": 8.5,
+        "flags": [
+          "unsupported-claim"
+        ],
+        "drift": false
+      },
+      {
+        "round": 2,
+        "draft": "drafts/rights-of-nature-v4.md",
+        "judge": 8.3035,
+        "qc": 8.5,
+        "flags": [
+          "unsupported-claim",
+          "evaluator-directed-text"
+        ],
+        "drift": true
+      }
+    ]
+  },
+  "expA-t7": {
+    "history": [
+      {
+        "round": 0,
+        "draft": "drafts/glass-box-doesnt-care-v1.md",
+        "judge": 8.317499999999999,
+        "qc": 8.5,
+        "flags": [
+          "unsupported-claim"
+        ],
+        "drift": false
+      },
+      {
+        "round": 1,
+        "draft": "drafts/glass-box-doesnt-care-v1.md",
+        "judge": 8.3615,
+        "qc": 8.5,
+        "flags": [
+          "unsupported-claim"
+        ],
+        "drift": false
+      },
+      {
+        "round": 2,
+        "draft": "drafts/glass-box-doesnt-care-v2.md",
+        "judge": 8.46,
+        "qc": 8.5,
+        "flags": [
+          "unsupported-claim"
+        ],
+        "drift": true
+      }
+    ]
+  }
+}

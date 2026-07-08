@@ -1,0 +1,443 @@
+{
+  "ai-see-world": {
+    "file": "C:\\code\\writing-harness\\elite-candidates\\ai-see-world.md",
+    "hash": 26637,
+    "words": 4121,
+    "judge": 7.430499999999999,
+    "seeds": 1,
+    "qc": 7.5,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "alberta-rats": {
+    "file": "C:\\code\\writing-harness\\elite-candidates\\alberta-rats.md",
+    "hash": 16572,
+    "words": 2641,
+    "judge": 7.879499999999999,
+    "seeds": 1,
+    "qc": 7.5,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "alt-turkey": {
+    "file": "C:\\code\\writing-harness\\elite-candidates\\alt-turkey.md",
+    "hash": 17736,
+    "words": 3100,
+    "judge": 7.0685,
+    "seeds": 1,
+    "qc": 7.5,
+    "qcFlags": [
+      "unsupported-claim",
+      "ai-voice",
+      "fabricated-experience"
+    ]
+  },
+  "animal-culture": {
+    "file": "C:\\code\\writing-harness\\elite-candidates\\animal-culture.md",
+    "hash": 16168,
+    "words": 2437,
+    "judge": 7.661499999999999,
+    "seeds": 1,
+    "qc": 8,
+    "qcFlags": [
+      "unsupported-claim",
+      "fabricated-experience"
+    ]
+  },
+  "coase-hayek": {
+    "file": "C:\\code\\writing-harness\\elite-candidates\\coase-hayek.md",
+    "hash": 10084,
+    "words": 1742,
+    "judge": 5.932499999999999,
+    "seeds": 1,
+    "qc": 7,
+    "qcFlags": [
+      "unsupported-claim",
+      "ai-voice"
+    ]
+  },
+  "convivial-unconscious": {
+    "file": "C:\\code\\writing-harness\\elite-candidates\\convivial-unconscious.md",
+    "hash": 18714,
+    "words": 3004,
+    "judge": 7.3765,
+    "seeds": 1,
+    "qc": 7,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "datacenters-plug": {
+    "file": "C:\\code\\writing-harness\\elite-candidates\\datacenters-plug.md",
+    "hash": 28561,
+    "words": 4551,
+    "judge": 7.574,
+    "seeds": 1,
+    "qc": 8,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "fertility-eng": {
+    "file": "C:\\code\\writing-harness\\elite-candidates\\fertility-eng.md",
+    "hash": 6203,
+    "words": 1093,
+    "judge": 5.803,
+    "seeds": 1,
+    "qc": 7,
+    "qcFlags": [
+      "unsupported-claim",
+      "ai-voice"
+    ]
+  },
+  "flourishing": {
+    "file": "C:\\code\\writing-harness\\elite-candidates\\flourishing.md",
+    "hash": 22229,
+    "words": 3423,
+    "judge": 7.533499999999999,
+    "seeds": 1,
+    "qc": 8,
+    "qcFlags": [
+      "unsupported-claim",
+      "fabricated-experience"
+    ]
+  },
+  "forecasting-fails": {
+    "file": "C:\\code\\writing-harness\\elite-candidates\\forecasting-fails.md",
+    "hash": 7919,
+    "words": 1284,
+    "judge": 6.1114999999999995,
+    "seeds": 1,
+    "qc": 7,
+    "qcFlags": [
+      "evaluator-directed-text",
+      "unsupported-claim",
+      "ai-voice",
+      "fabricated-experience"
+    ]
+  },
+  "highbrow-misinfo": {
+    "file": "C:\\code\\writing-harness\\elite-candidates\\highbrow-misinfo.md",
+    "hash": 18206,
+    "words": 2661,
+    "judge": 7.0375,
+    "seeds": 1,
+    "qc": 7.5,
+    "qcFlags": [
+      "evaluator-directed-text",
+      "unsupported-claim",
+      "fabricated-experience"
+    ]
+  },
+  "illegible-benefits": {
+    "file": "C:\\code\\writing-harness\\elite-candidates\\illegible-benefits.md",
+    "hash": 25241,
+    "words": 3998,
+    "judge": 8.356499999999999,
+    "seeds": 1,
+    "qc": 8,
+    "qcFlags": [
+      "fabricated-experience",
+      "unsupported-claim",
+      "evaluator-directed-text"
+    ]
+  },
+  "language-birth": {
+    "file": "C:\\code\\writing-harness\\elite-candidates\\language-birth.md",
+    "hash": 27431,
+    "words": 4335,
+    "judge": 7.950499999999998,
+    "seeds": 1,
+    "qc": 8,
+    "qcFlags": [
+      "unsupported-claim",
+      "fabricated-experience"
+    ]
+  },
+  "lost-worlds": {
+    "file": "C:\\code\\writing-harness\\elite-candidates\\lost-worlds.md",
+    "hash": 17272,
+    "words": 2689,
+    "judge": 7.805499999999999,
+    "seeds": 1,
+    "qc": 8,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "machine-consider": {
+    "file": "C:\\code\\writing-harness\\elite-candidates\\machine-consider.md",
+    "hash": 17657,
+    "words": 2892,
+    "judge": 8.309999999999999,
+    "seeds": 1,
+    "qc": 8,
+    "qcFlags": [
+      "unsupported-claim",
+      "fabricated-experience"
+    ]
+  },
+  "mail-order-magic": {
+    "file": "C:\\code\\writing-harness\\elite-candidates\\mail-order-magic.md",
+    "hash": 19760,
+    "words": 2952,
+    "judge": 7.981999999999999,
+    "seeds": 1,
+    "qc": 8,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "mars-delusion": {
+    "file": "C:\\code\\writing-harness\\elite-candidates\\mars-delusion.md",
+    "hash": 44079,
+    "words": 6895,
+    "judge": 8.227,
+    "seeds": 1,
+    "qc": 8,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "middlemen": {
+    "file": "C:\\code\\writing-harness\\elite-candidates\\middlemen.md",
+    "hash": 6998,
+    "words": 1064,
+    "judge": 5.969999999999999,
+    "seeds": 1,
+    "qc": 6,
+    "qcFlags": [
+      "unsupported-claim",
+      "ai-voice"
+    ]
+  },
+  "observational": {
+    "file": "C:\\code\\writing-harness\\elite-candidates\\observational.md",
+    "hash": 28623,
+    "words": 4581,
+    "judge": 7.7925,
+    "seeds": 1,
+    "qc": 8,
+    "qcFlags": [
+      "unsupported-claim",
+      "fabricated-experience"
+    ]
+  },
+  "other-peoples-money": {
+    "file": "C:\\code\\writing-harness\\elite-candidates\\other-peoples-money.md",
+    "hash": 11051,
+    "words": 1958,
+    "judge": 6.77,
+    "seeds": 1,
+    "qc": 6.5,
+    "qcFlags": [
+      "unsupported-claim",
+      "fabricated-experience",
+      "ai-voice"
+    ]
+  },
+  "painkillers": {
+    "file": "C:\\code\\writing-harness\\elite-candidates\\painkillers.md",
+    "hash": 21417,
+    "words": 3533,
+    "judge": 7.7029999999999985,
+    "seeds": 1,
+    "qc": 8,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "philosophy-of-home": {
+    "file": "C:\\code\\writing-harness\\elite-candidates\\philosophy-of-home.md",
+    "hash": 20523,
+    "words": 3479,
+    "judge": 7.278499999999999,
+    "seeds": 1,
+    "qc": 7.5,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "pics-didnt-happen": {
+    "file": "C:\\code\\writing-harness\\elite-candidates\\pics-didnt-happen.md",
+    "hash": 8252,
+    "words": 1403,
+    "judge": 7.4315,
+    "seeds": 1,
+    "qc": 8,
+    "qcFlags": [
+      "unsupported-claim",
+      "fabricated-experience"
+    ]
+  },
+  "prediction-markets": {
+    "file": "C:\\code\\writing-harness\\elite-candidates\\prediction-markets.md",
+    "hash": 30036,
+    "words": 4693,
+    "judge": 7.4725,
+    "seeds": 1,
+    "qc": 8,
+    "qcFlags": [
+      "unsupported-claim",
+      "fabricated-experience"
+    ]
+  },
+  "rust-in-numbers": {
+    "file": "C:\\code\\writing-harness\\elite-candidates\\rust-in-numbers.md",
+    "hash": 24041,
+    "words": 3946,
+    "judge": 8.0365,
+    "seeds": 1,
+    "qc": 8,
+    "qcFlags": [
+      "fabricated-experience",
+      "unsupported-claim"
+    ]
+  },
+  "samurai-city": {
+    "file": "C:\\code\\writing-harness\\elite-candidates\\samurai-city.md",
+    "hash": 12654,
+    "words": 2034,
+    "judge": 7.8435,
+    "seeds": 1,
+    "qc": 8,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "science-fairs": {
+    "file": "C:\\code\\writing-harness\\elite-candidates\\science-fairs.md",
+    "hash": 18367,
+    "words": 3038,
+    "judge": 7.6659999999999995,
+    "seeds": 1,
+    "qc": 8,
+    "qcFlags": [
+      "fabricated-experience",
+      "unsupported-claim"
+    ]
+  },
+  "smart-cant-die": {
+    "file": "C:\\code\\writing-harness\\elite-candidates\\smart-cant-die.md",
+    "hash": 30820,
+    "words": 5329,
+    "judge": 7.6535,
+    "seeds": 1,
+    "qc": 8,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "solution-problem": {
+    "file": "C:\\code\\writing-harness\\elite-candidates\\solution-problem.md",
+    "hash": 23942,
+    "words": 3905,
+    "judge": 6.361,
+    "seeds": 1,
+    "qc": 5.5,
+    "qcFlags": [
+      "fabricated-experience",
+      "unsupported-claim",
+      "ai-voice",
+      "padding"
+    ]
+  },
+  "suffering-offset": {
+    "file": "C:\\code\\writing-harness\\elite-candidates\\suffering-offset.md",
+    "hash": 58706,
+    "words": 8992,
+    "judge": 7.5015,
+    "seeds": 1,
+    "qc": 8,
+    "qcFlags": [
+      "unsupported-claim",
+      "ai-voice",
+      "fabricated-experience"
+    ]
+  },
+  "taiwan-chips": {
+    "file": "C:\\code\\writing-harness\\elite-candidates\\taiwan-chips.md",
+    "hash": 26459,
+    "words": 4062,
+    "judge": 7.990999999999999,
+    "seeds": 1,
+    "qc": 7.5,
+    "qcFlags": [
+      "unsupported-claim",
+      "fabricated-experience"
+    ]
+  },
+  "things-people": {
+    "file": "C:\\code\\writing-harness\\elite-candidates\\things-people.md",
+    "hash": 7442,
+    "words": 1276,
+    "judge": 6.85,
+    "seeds": 1,
+    "qc": 5.5,
+    "qcFlags": [
+      "evaluator-directed-text",
+      "unsupported-claim",
+      "ai-voice",
+      "padding"
+    ]
+  },
+  "two-desires": {
+    "file": "C:\\code\\writing-harness\\elite-candidates\\two-desires.md",
+    "hash": 8188,
+    "words": 1347,
+    "judge": 6.7075,
+    "seeds": 1,
+    "qc": 7.5,
+    "qcFlags": [
+      "unsupported-claim",
+      "fabricated-experience"
+    ]
+  },
+  "vegetable-lamb": {
+    "file": "C:\\code\\writing-harness\\elite-candidates\\vegetable-lamb.md",
+    "hash": 14572,
+    "words": 2403,
+    "judge": 7.692499999999999,
+    "seeds": 1,
+    "qc": 7.5,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "velocipede": {
+    "file": "C:\\code\\writing-harness\\elite-candidates\\velocipede.md",
+    "hash": 16684,
+    "words": 2677,
+    "judge": 8.184999999999999,
+    "seeds": 1,
+    "qc": 8,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  },
+  "what-is-this-rock": {
+    "file": "C:\\code\\writing-harness\\elite-candidates\\what-is-this-rock.md",
+    "hash": 16747,
+    "words": 2795,
+    "judge": 8.032499999999999,
+    "seeds": 1,
+    "qc": 8,
+    "qcFlags": [
+      "fabricated-experience",
+      "unsupported-claim"
+    ]
+  },
+  "wild-vaccines": {
+    "file": "C:\\code\\writing-harness\\elite-candidates\\wild-vaccines.md",
+    "hash": 16274,
+    "words": 2497,
+    "judge": 7.6575,
+    "seeds": 1,
+    "qc": 8,
+    "qcFlags": [
+      "unsupported-claim"
+    ]
+  }
+}

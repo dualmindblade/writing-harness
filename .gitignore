@@ -1,0 +1,22 @@
+# Secrets
+.env
+
+# Node
+node_modules/
+dist/
+
+# Python (runs/ analysis scripts)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local Claude Code permissions (personal, not shared config)
+.claude/settings.local.json
+
+# OS/editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp

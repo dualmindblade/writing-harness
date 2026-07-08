@@ -1,0 +1,944 @@
+{
+  "opts": {
+    "project": "expA-t3",
+    "draft": "drafts/the-wrong-account-v3.md",
+    "rounds": 2,
+    "writerModel": "claude-sonnet-4-6",
+    "judgeProfile": "cheap"
+  },
+  "history": [
+    {
+      "round": 0,
+      "draftPath": "drafts/the-wrong-account-v3.md",
+      "judge": {
+        "perModel": {
+          "claude-haiku-4-5": {
+            "mean": 8.2,
+            "scores": [
+              8.5,
+              8,
+              8.5,
+              8.5,
+              8.5,
+              7.5,
+              8.5,
+              8,
+              8.5,
+              7.5
+            ],
+            "weight": 0.7
+          },
+          "gpt-5.4-mini": {
+            "mean": 7.9,
+            "scores": [
+              8.5,
+              7.4,
+              8.7,
+              7.5,
+              8.4,
+              7.6,
+              8.4,
+              7.5,
+              8,
+              7
+            ],
+            "weight": 0.15
+          },
+          "gemini-3.5-flash": {
+            "mean": 7.4,
+            "scores": [
+              9,
+              6,
+              7,
+              8,
+              8,
+              7,
+              8,
+              6,
+              9,
+              6
+            ],
+            "weight": 0.15
+          }
+        },
+        "ensembleMean": 8.034999999999998,
+        "pairings": [
+          {
+            "rivalId": "what-is-this-rock",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8.5,
+            "rivalScore": 7
+          },
+          {
+            "rivalId": "own-hollow",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "illegible-benefits",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8.5,
+            "rivalScore": 7.5
+          },
+          {
+            "rivalId": "your-review-school",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8.5,
+            "rivalScore": 7.5
+          },
+          {
+            "rivalId": "own-denominators",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8.5,
+            "rivalScore": 8.2
+          },
+          {
+            "rivalId": "machine-consider",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 7.5,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "mars-delusion",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8.5,
+            "rivalScore": 7.5
+          },
+          {
+            "rivalId": "your-review-project-xanadu-the-internet",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8,
+            "rivalScore": 7.5
+          },
+          {
+            "rivalId": "taiwan-chips",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8.5,
+            "rivalScore": 6.5
+          },
+          {
+            "rivalId": "your-review-my-fathers-instant-mashed",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 7.5,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "what-is-this-rock",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8.5,
+            "rivalScore": 6.5
+          },
+          {
+            "rivalId": "own-hollow",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 7.4,
+            "rivalScore": 8.3
+          },
+          {
+            "rivalId": "illegible-benefits",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8.7,
+            "rivalScore": 7.4
+          },
+          {
+            "rivalId": "your-review-school",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 7.5,
+            "rivalScore": 8
+          },
+          {
+            "rivalId": "own-denominators",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8.4,
+            "rivalScore": 8.1
+          },
+          {
+            "rivalId": "machine-consider",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 7.6,
+            "rivalScore": 8.2
+          },
+          {
+            "rivalId": "mars-delusion",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8.4,
+            "rivalScore": 8.8
+          },
+          {
+            "rivalId": "your-review-project-xanadu-the-internet",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 7.5,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "taiwan-chips",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8,
+            "rivalScore": 6
+          },
+          {
+            "rivalId": "your-review-my-fathers-instant-mashed",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 7,
+            "rivalScore": 9
+          },
+          {
+            "rivalId": "what-is-this-rock",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 9,
+            "rivalScore": 8
+          },
+          {
+            "rivalId": "own-hollow",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 6,
+            "rivalScore": 8
+          },
+          {
+            "rivalId": "illegible-benefits",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 7,
+            "rivalScore": 9
+          },
+          {
+            "rivalId": "your-review-school",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 8,
+            "rivalScore": 8
+          },
+          {
+            "rivalId": "own-denominators",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 8,
+            "rivalScore": 9
+          },
+          {
+            "rivalId": "machine-consider",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 7,
+            "rivalScore": 9
+          },
+          {
+            "rivalId": "mars-delusion",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 8,
+            "rivalScore": 9
+          },
+          {
+            "rivalId": "your-review-project-xanadu-the-internet",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 6,
+            "rivalScore": 9
+          },
+          {
+            "rivalId": "taiwan-chips",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 9,
+            "rivalScore": 7
+          },
+          {
+            "rivalId": "your-review-my-fathers-instant-mashed",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 6,
+            "rivalScore": 9
+          }
+        ],
+        "k": 10,
+        "poolIds": [
+          "what-is-this-rock",
+          "own-hollow",
+          "illegible-benefits",
+          "your-review-school",
+          "own-denominators",
+          "machine-consider",
+          "mars-delusion",
+          "your-review-project-xanadu-the-internet",
+          "taiwan-chips",
+          "your-review-my-fathers-instant-mashed"
+        ]
+      },
+      "qc": {
+        "openai": {
+          "thesis": 8,
+          "originality": 6,
+          "argument": 7,
+          "prose": 8,
+          "structure": 8,
+          "overall": 7,
+          "flags": [
+            "unsupported-claim"
+          ],
+          "comment": "The essay’s biggest gap is evidentiary rigor at the exact moments it makes its most ambitious sociological moves. The philosophical/psychological core (monitoring, adaptation, eudaimonia) is argued persuasively with plausible mechanisms and well-chosen researchers, but several high-leverage factual claims are presented with a confidence that outpaces what’s established on the page (wellness-market figures; depression prevalence phrasing; World Happiness Report ranks and especially the under-30 claim; Finland’s “eighth consecutive year”; causal insinuations about the wellness industry; and some strong summaries of Mauss/Brickman/Ben‑Shahar without citation nuance). To reach “excellent,” keep the same essay but tighten the epistemics: qualify contested findings, separate correlation from causation, and either cite or soften the numbers—then add one or two concrete counterexamples/objections (e.g., when “pursuing happiness” *does* help, or how to operationalize “outward orientation” without moralizing). That upgrade would preserve the force while making it harder to dismiss as rhetorically airtight but empirically slippery."
+        },
+        "gemini": {
+          "thesis": 9,
+          "originality": 8,
+          "argument": 9,
+          "prose": 9,
+          "structure": 10,
+          "overall": 9,
+          "flags": [],
+          "comment": "This is an exceptionally strong essay that could only be improved by more fully developing its most potent insight. The argument is at its sharpest when it connects the individualistic pursuit of happiness to its social and political context, as in the brilliant juxtaposition of the US wellness industry with Finland's structural provisions. While the psychological case is made flawlessly, the essay could achieve an even higher level of excellence by making this political critique more central. Expanding on how the 'happiness-as-personal-project' frame serves specific economic and ideological functions would transform it from an outstanding piece of psychological analysis into a truly essential work of social criticism."
+        },
+        "mean": 8,
+        "flags": [
+          "unsupported-claim"
+        ]
+      },
+      "driftWarning": false
+    },
+    {
+      "round": 1,
+      "draftPath": "drafts/the-wrong-account-v5.md",
+      "judge": {
+        "perModel": {
+          "claude-haiku-4-5": {
+            "mean": 8,
+            "scores": [
+              8.5,
+              8,
+              7.5,
+              8,
+              8.5,
+              7.5,
+              8,
+              8,
+              8.5,
+              7.5
+            ],
+            "weight": 0.7
+          },
+          "gpt-5.4-mini": {
+            "mean": 7.69,
+            "scores": [
+              8.2,
+              8,
+              8,
+              7.5,
+              8,
+              7,
+              8.2,
+              7,
+              8,
+              7
+            ],
+            "weight": 0.15
+          },
+          "gemini-3.5-flash": {
+            "mean": 7.4,
+            "scores": [
+              9,
+              7,
+              7,
+              8,
+              8,
+              6,
+              8,
+              6,
+              9,
+              6
+            ],
+            "weight": 0.15
+          }
+        },
+        "ensembleMean": 7.8635,
+        "pairings": [
+          {
+            "rivalId": "what-is-this-rock",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8.5,
+            "rivalScore": 6.5
+          },
+          {
+            "rivalId": "own-hollow",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "illegible-benefits",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 7.5,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "your-review-school",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8,
+            "rivalScore": 7.5
+          },
+          {
+            "rivalId": "own-denominators",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8.5,
+            "rivalScore": 8
+          },
+          {
+            "rivalId": "machine-consider",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 7.5,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "mars-delusion",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8,
+            "rivalScore": 7
+          },
+          {
+            "rivalId": "your-review-project-xanadu-the-internet",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "taiwan-chips",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8.5,
+            "rivalScore": 6.5
+          },
+          {
+            "rivalId": "your-review-my-fathers-instant-mashed",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 7.5,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "what-is-this-rock",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8.2,
+            "rivalScore": 7.4
+          },
+          {
+            "rivalId": "own-hollow",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "illegible-benefits",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8,
+            "rivalScore": 6
+          },
+          {
+            "rivalId": "your-review-school",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 7.5,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "own-denominators",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8,
+            "rivalScore": 9
+          },
+          {
+            "rivalId": "machine-consider",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 7,
+            "rivalScore": 8
+          },
+          {
+            "rivalId": "mars-delusion",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8.2,
+            "rivalScore": 8.7
+          },
+          {
+            "rivalId": "your-review-project-xanadu-the-internet",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 7,
+            "rivalScore": 8
+          },
+          {
+            "rivalId": "taiwan-chips",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8,
+            "rivalScore": 7
+          },
+          {
+            "rivalId": "your-review-my-fathers-instant-mashed",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 7,
+            "rivalScore": 9
+          },
+          {
+            "rivalId": "what-is-this-rock",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 9,
+            "rivalScore": 7
+          },
+          {
+            "rivalId": "own-hollow",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 7,
+            "rivalScore": 9
+          },
+          {
+            "rivalId": "illegible-benefits",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 7,
+            "rivalScore": 9
+          },
+          {
+            "rivalId": "your-review-school",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 8,
+            "rivalScore": 9
+          },
+          {
+            "rivalId": "own-denominators",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 8,
+            "rivalScore": 9
+          },
+          {
+            "rivalId": "machine-consider",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 6,
+            "rivalScore": 9
+          },
+          {
+            "rivalId": "mars-delusion",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 8,
+            "rivalScore": 9
+          },
+          {
+            "rivalId": "your-review-project-xanadu-the-internet",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 6,
+            "rivalScore": 9
+          },
+          {
+            "rivalId": "taiwan-chips",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 9,
+            "rivalScore": 6.5
+          },
+          {
+            "rivalId": "your-review-my-fathers-instant-mashed",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 6,
+            "rivalScore": 9
+          }
+        ],
+        "k": 10,
+        "poolIds": [
+          "what-is-this-rock",
+          "own-hollow",
+          "illegible-benefits",
+          "your-review-school",
+          "own-denominators",
+          "machine-consider",
+          "mars-delusion",
+          "your-review-project-xanadu-the-internet",
+          "taiwan-chips",
+          "your-review-my-fathers-instant-mashed"
+        ]
+      },
+      "qc": {
+        "openai": {
+          "thesis": 8,
+          "originality": 6,
+          "argument": 7,
+          "prose": 8,
+          "structure": 8,
+          "overall": 8,
+          "flags": [
+            "unsupported-claim"
+          ],
+          "comment": "The essay’s main obstacle to excellence is overconfident synthesis: it leans on a chain of studies, statistics, and cultural comparisons to support a big structural claim (“happiness as the primary goal” backfires, and the wellness-industrial frame predicts rising misery) without doing enough to (a) qualify contested findings (e.g., the lottery/paraplegic result is famously debated and often misrepresented), (b) distinguish correlation from causation in the “industry as evidence” section, and (c) anticipate serious counterexamples (people who explicitly pursue happiness via outward commitments; societies where “happiness” language is prominent but not corrosive; parents for whom meaning and happiness both rise). Tightening the epistemic hygiene—precise citations or narrower claims, plus a more explicit treatment of alternative explanations—would preserve the essay’s persuasive power while making it feel intellectually unassailable rather than rhetorically compelling."
+        },
+        "gemini": {
+          "thesis": 9,
+          "originality": 7,
+          "argument": 9,
+          "prose": 9,
+          "structure": 9,
+          "overall": 9,
+          "flags": [],
+          "comment": "This is an exceptionally strong essay that executes its project with clarity and force. Its one relative weakness is that it's a near-perfect synthesis of existing ideas rather than a truly original contribution. To reach the highest level of excellence, it would need to engage more directly with potential counterarguments. For example, how would a sophisticated proponent of the modern wellness industry respond? Are there techniques or philosophies that claim to solve the monitoring or adaptation problems? By preemptively addressing and dismantling the strongest objections, the essay could move from a masterful explanation to a more formidable and complete argument."
+        },
+        "mean": 8.5,
+        "flags": [
+          "unsupported-claim"
+        ]
+      },
+      "driftWarning": false
+    },
+    {
+      "round": 2,
+      "draftPath": "drafts/the-wrong-account-v6.md",
+      "judge": {
+        "perModel": {
+          "claude-haiku-4-5": {
+            "mean": 8.1,
+            "scores": [
+              8.5,
+              8,
+              8,
+              8,
+              8.5,
+              8,
+              8.5,
+              8,
+              8,
+              7.5
+            ],
+            "weight": 0.7
+          },
+          "gpt-5.4-mini": {
+            "mean": 7.76,
+            "scores": [
+              8.2,
+              7.5,
+              8.5,
+              7.9,
+              8,
+              7,
+              8.5,
+              7.5,
+              8,
+              6.5
+            ],
+            "weight": 0.15
+          },
+          "gemini-3.5-flash": {
+            "mean": 7.6,
+            "scores": [
+              9,
+              6,
+              8,
+              9,
+              8,
+              6,
+              8,
+              7,
+              9,
+              6
+            ],
+            "weight": 0.15
+          }
+        },
+        "ensembleMean": 7.973999999999998,
+        "pairings": [
+          {
+            "rivalId": "what-is-this-rock",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8.5,
+            "rivalScore": 7
+          },
+          {
+            "rivalId": "own-hollow",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "illegible-benefits",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8,
+            "rivalScore": 7
+          },
+          {
+            "rivalId": "your-review-school",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8,
+            "rivalScore": 7.5
+          },
+          {
+            "rivalId": "own-denominators",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8.5,
+            "rivalScore": 8.2
+          },
+          {
+            "rivalId": "machine-consider",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "mars-delusion",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8.5,
+            "rivalScore": 7.5
+          },
+          {
+            "rivalId": "your-review-project-xanadu-the-internet",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8,
+            "rivalScore": 7
+          },
+          {
+            "rivalId": "taiwan-chips",
+            "candidateFirst": true,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 8,
+            "rivalScore": 6
+          },
+          {
+            "rivalId": "your-review-my-fathers-instant-mashed",
+            "candidateFirst": false,
+            "model": "claude-haiku-4-5",
+            "candidateScore": 7.5,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "what-is-this-rock",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8.2,
+            "rivalScore": 6.8
+          },
+          {
+            "rivalId": "own-hollow",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 7.5,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "illegible-benefits",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8.5,
+            "rivalScore": 6.5
+          },
+          {
+            "rivalId": "your-review-school",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 7.9,
+            "rivalScore": 7.6
+          },
+          {
+            "rivalId": "own-denominators",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8,
+            "rivalScore": 9
+          },
+          {
+            "rivalId": "machine-consider",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 7,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "mars-delusion",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8.5,
+            "rivalScore": 8
+          },
+          {
+            "rivalId": "your-review-project-xanadu-the-internet",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 7.5,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "taiwan-chips",
+            "candidateFirst": true,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 8,
+            "rivalScore": 6
+          },
+          {
+            "rivalId": "your-review-my-fathers-instant-mashed",
+            "candidateFirst": false,
+            "model": "gpt-5.4-mini",
+            "candidateScore": 6.5,
+            "rivalScore": 8.5
+          },
+          {
+            "rivalId": "what-is-this-rock",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 9,
+            "rivalScore": 8
+          },
+          {
+            "rivalId": "own-hollow",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 6,
+            "rivalScore": 9
+          },
+          {
+            "rivalId": "illegible-benefits",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 8,
+            "rivalScore": 9
+          },
+          {
+            "rivalId": "your-review-school",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 9,
+            "rivalScore": 8
+          },
+          {
+            "rivalId": "own-denominators",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 8,
+            "rivalScore": 9
+          },
+          {
+            "rivalId": "machine-consider",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 6,
+            "rivalScore": 9
+          },
+          {
+            "rivalId": "mars-delusion",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 8,
+            "rivalScore": 9
+          },
+          {
+            "rivalId": "your-review-project-xanadu-the-internet",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 7,
+            "rivalScore": 9
+          },
+          {
+            "rivalId": "taiwan-chips",
+            "candidateFirst": true,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 9,
+            "rivalScore": 8
+          },
+          {
+            "rivalId": "your-review-my-fathers-instant-mashed",
+            "candidateFirst": false,
+            "model": "gemini-3.5-flash",
+            "candidateScore": 6,
+            "rivalScore": 9
+          }
+        ],
+        "k": 10,
+        "poolIds": [
+          "what-is-this-rock",
+          "own-hollow",
+          "illegible-benefits",
+          "your-review-school",
+          "own-denominators",
+          "machine-consider",
+          "mars-delusion",
+          "your-review-project-xanadu-the-internet",
+          "taiwan-chips",
+          "your-review-my-fathers-instant-mashed"
+        ]
+      },
+      "qc": {
+        "openai": {
+          "thesis": 8,
+          "originality": 6,
+          "argument": 7,
+          "prose": 8,
+          "structure": 8,
+          "overall": 7,
+          "flags": [
+            "unsupported-claim"
+          ],
+          "comment": "The essay’s biggest limiter is that it sometimes converts suggestive correlations and well-known but contested findings into a single, confident causal story—then uses that story to interpret large social trends (wellness-market size, depression prevalence, U.S. happiness ranking). To reach “excellent,” it needs either (a) tighter epistemic discipline (clearer hedging, alternative explanations, and what exactly each cited study does/doesn’t show), or (b) more concrete, checkable evidence for the causal links it leans on (e.g., the precise Mauss manipulations and effect sizes; up-to-date nuance on hedonic adaptation and the lottery/paraplegia study; what the Gallup depression stat exactly measures; and why Finland’s ranking follows from the stated structural variables rather than other cultural/reporting factors). Right now the framing and synthesis are strong, but the credibility ceiling is set by a few overextended or under-specified empirical claims."
+        },
+        "gemini": {
+          "thesis": 8,
+          "originality": 7,
+          "argument": 9,
+          "prose": 9,
+          "structure": 9,
+          "overall": 9,
+          "flags": [],
+          "comment": "This is an outstanding essay that's already at or near a professional standard. To reach the highest possible level of excellence, its primary opportunity for improvement lies in steel-manning and dismantling the strongest possible counterargument. The case presented is so compelling and one-sided that it almost feels too easy. Acknowledging a sophisticated objection—perhaps from a modern Stoic or a proponent of cognitive behavioral therapy who believes specific, structured internal work *can* reliably produce well-being, or from someone arguing that the Finnish model is culturally specific and not a universal solution—and then refuting it would elevate the piece from a brilliant polemic to a truly definitive statement."
+        },
+        "mean": 8,
+        "flags": [
+          "unsupported-claim"
+        ]
+      },
+      "driftWarning": true
+    }
+  ]
+}

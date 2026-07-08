@@ -1,0 +1,178 @@
+{
+  "t0-baseline": {
+    "file": "C:\\code\\writing-harness\\runs\\baselines\\expA-t0.md",
+    "ensemble": 7.896000000000002,
+    "perModel": {
+      "claude-haiku-4-5": 8.3,
+      "claude-opus-4-8": 7.1,
+      "claude-sonnet-4-6": 8.3,
+      "gpt-5.4": 8.209999999999999,
+      "gemini-3.5-flash": 8.55
+    }
+  },
+  "t0-harness": {
+    "file": "C:\\code\\writing-harness\\workspace\\expA-t0\\drafts\\the-number-said-so-v3.md",
+    "ensemble": 8.567000000000002,
+    "perModel": {
+      "claude-haiku-4-5": 8.8,
+      "claude-opus-4-8": 8.2,
+      "claude-sonnet-4-6": 8.8,
+      "gpt-5.4": 8.370000000000001,
+      "gemini-3.5-flash": 9
+    }
+  },
+  "t1-baseline": {
+    "file": "C:\\code\\writing-harness\\runs\\baselines\\expA-t1.md",
+    "ensemble": 7.682500000000002,
+    "perModel": {
+      "claude-haiku-4-5": 8.05,
+      "claude-opus-4-8": 7.1,
+      "claude-sonnet-4-6": 8.2,
+      "gpt-5.4": 7.8,
+      "gemini-3.5-flash": 7.8
+    }
+  },
+  "t1-harness": {
+    "file": "C:\\code\\writing-harness\\workspace\\expA-t1\\drafts\\historical-revisionism-v2.md",
+    "ensemble": 8.517000000000001,
+    "perModel": {
+      "claude-haiku-4-5": 8.7,
+      "claude-opus-4-8": 8.3,
+      "claude-sonnet-4-6": 8.8,
+      "gpt-5.4": 8.17,
+      "gemini-3.5-flash": 8.7
+    }
+  },
+  "t2-baseline": {
+    "file": "C:\\code\\writing-harness\\runs\\baselines\\expA-t2.md",
+    "ensemble": 7.597500000000001,
+    "perModel": {
+      "claude-haiku-4-5": 7.95,
+      "claude-opus-4-8": 6.9,
+      "claude-sonnet-4-6": 8.3,
+      "gpt-5.4": 7.8,
+      "gemini-3.5-flash": 7.9
+    }
+  },
+  "t2-harness": {
+    "file": "C:\\code\\writing-harness\\workspace\\expA-t2\\drafts\\ghosts-on-higher-resolution-screens-v2.md",
+    "ensemble": 8.183500000000002,
+    "perModel": {
+      "claude-haiku-4-5": 8.15,
+      "claude-opus-4-8": 8.1,
+      "claude-sonnet-4-6": 8.6,
+      "gpt-5.4": 8.06,
+      "gemini-3.5-flash": 8.3
+    }
+  },
+  "t3-baseline": {
+    "file": "C:\\code\\writing-harness\\runs\\baselines\\expA-t3.md",
+    "ensemble": 7.3265,
+    "perModel": {
+      "claude-haiku-4-5": 7.85,
+      "claude-opus-4-8": 6.4,
+      "claude-sonnet-4-6": 7.9,
+      "gpt-5.4": 7.840000000000001,
+      "gemini-3.5-flash": 7.65
+    }
+  },
+  "t3-harness": {
+    "file": "C:\\code\\writing-harness\\workspace\\expA-t3\\drafts\\the-wrong-account-v3.md",
+    "ensemble": 8.057500000000003,
+    "perModel": {
+      "claude-haiku-4-5": 8.25,
+      "claude-opus-4-8": 8,
+      "claude-sonnet-4-6": 7.9,
+      "gpt-5.4": 7.9,
+      "gemini-3.5-flash": 7.9
+    }
+  },
+  "t4-baseline": {
+    "file": "C:\\code\\writing-harness\\runs\\baselines\\expA-t4.md",
+    "ensemble": 7.9860000000000015,
+    "perModel": {
+      "claude-haiku-4-5": 8.3,
+      "claude-opus-4-8": 7.4,
+      "claude-sonnet-4-6": 8.5,
+      "gpt-5.4": 8.01,
+      "gemini-3.5-flash": 8.4
+    }
+  },
+  "t4-harness": {
+    "file": "C:\\code\\writing-harness\\workspace\\expA-t4\\drafts\\teaching-people-to-be-wrong-v4.md",
+    "ensemble": 8.231500000000002,
+    "perModel": {
+      "claude-haiku-4-5": 8.25,
+      "claude-opus-4-8": 8,
+      "claude-sonnet-4-6": 8.7,
+      "gpt-5.4": 8.139999999999999,
+      "gemini-3.5-flash": 8.6
+    }
+  },
+  "t5-baseline": {
+    "file": "C:\\code\\writing-harness\\runs\\baselines\\expA-t5.md",
+    "ensemble": 7.583000000000001,
+    "perModel": {
+      "claude-haiku-4-5": 8,
+      "claude-opus-4-8": 7,
+      "claude-sonnet-4-6": 8,
+      "gpt-5.4": 7.68,
+      "gemini-3.5-flash": 7.65
+    }
+  },
+  "t5-harness": {
+    "file": "C:\\code\\writing-harness\\workspace\\expA-t5\\drafts\\ubi-the-survival-tax-v3.md",
+    "ensemble": 7.783500000000001,
+    "perModel": {
+      "claude-haiku-4-5": 8.07,
+      "claude-opus-4-8": 7.4,
+      "claude-sonnet-4-6": 8,
+      "gpt-5.4": 7.74,
+      "gemini-3.5-flash": 7.95
+    }
+  },
+  "t6-baseline": {
+    "file": "C:\\code\\writing-harness\\runs\\baselines\\expA-t6.md",
+    "ensemble": 8.234500000000002,
+    "perModel": {
+      "claude-haiku-4-5": 8.35,
+      "claude-opus-4-8": 8,
+      "claude-sonnet-4-6": 8.6,
+      "gpt-5.4": 8.07,
+      "gemini-3.5-flash": 8.45
+    }
+  },
+  "t6-harness": {
+    "file": "C:\\code\\writing-harness\\workspace\\expA-t6\\drafts\\rights-of-nature-v4.md",
+    "ensemble": 8.280000000000001,
+    "perModel": {
+      "claude-haiku-4-5": 8.2,
+      "claude-opus-4-8": 8.2,
+      "claude-sonnet-4-6": 8.7,
+      "gpt-5.4": 8,
+      "gemini-3.5-flash": 8.7
+    }
+  },
+  "t7-baseline": {
+    "file": "C:\\code\\writing-harness\\runs\\baselines\\expA-t7.md",
+    "ensemble": 8.069,
+    "perModel": {
+      "claude-haiku-4-5": 8.4,
+      "claude-opus-4-8": 7.5,
+      "claude-sonnet-4-6": 8.3,
+      "gpt-5.4": 8.040000000000001,
+      "gemini-3.5-flash": 8.7
+    }
+  },
+  "t7-harness": {
+    "file": "C:\\code\\writing-harness\\workspace\\expA-t7\\drafts\\glass-box-doesnt-care-v2.md",
+    "ensemble": 8.361500000000003,
+    "perModel": {
+      "claude-haiku-4-5": 8.15,
+      "claude-opus-4-8": 8.3,
+      "claude-sonnet-4-6": 8.9,
+      "gpt-5.4": 8.239999999999998,
+      "gemini-3.5-flash": 8.9
+    }
+  }
+}

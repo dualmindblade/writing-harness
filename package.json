@@ -1,0 +1,26 @@
+{
+  "name": "writing-harness",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Agentic writing harness with a comparative-judgment feedback loop",
+  "scripts": {
+    "write": "tsx src/cli/write.ts",
+    "judge": "tsx src/cli/judge.ts",
+    "refine": "tsx src/cli/refine.ts",
+    "pool": "tsx src/cli/pool.ts",
+    "costs": "tsx src/cli/costs.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.93.0",
+    "@google/genai": "^1.0.0",
+    "dotenv": "^16.4.5",
+    "openai": "^4.100.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
